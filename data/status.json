@@ -1,16 +1,15 @@
 {
- "ran": "2026-11-28T08:02:10+00:00",
+ "ran": "2026-11-28T16:58:34+00:00",
  "sources": {
   "eurlex": {
-   "ok": true,
-   "matched": 885,
-   "backfilled_to": "2026-11-01",
-   "seconds": 98.6
+   "ok": false,
+   "error": "TimeoutError('The read operation timed out')",
+   "seconds": 180.4
   },
   "gwh": {
    "ok": false,
    "error": "NameError(\"name 'f' is not defined\")",
-   "seconds": 8.1
+   "seconds": 5.8
   },
   "codex": {
    "ok": true,
@@ -18,28 +17,28 @@
    "read": 4000,
    "matched": 2688,
    "oldest_date_seen": "2024-01-01",
-   "seconds": 35.7
+   "seconds": 29.1
   },
   "wallex": {
-   "ok": false,
+   "ok": true,
    "probed": 180,
    "matched": 0,
-   "errors": 48,
+   "errors": 0,
    "next_new_id": 142449,
    "known_ids_left": 0,
-   "seconds": 278.1
+   "seconds": 22.6
   },
   "staatsblad": {
    "ok": true,
    "matched": 16,
    "read": 16,
    "backfilled_to": "2026-11-29",
-   "seconds": 9.4
+   "seconds": 8.1
   },
   "council": {
    "ok": true,
    "matched": 1,
-   "seconds": 0.8
+   "seconds": 0.1
   },
   "rvvb": {
    "ok": true,
@@ -69,21 +68,21 @@
     "last_error": "<urlopen error timed out> at 268572",
     "updated": "2026-11-28T01:01:53Z"
    },
-   "seconds": 0.6
+   "seconds": 0.8
   },
   "cass": {
    "ok": true,
    "listed": 145,
    "new": 0,
-   "seconds": 1.2
+   "seconds": 0.9
   },
   "editorial": {
    "ok": true,
    "sites": 7,
-   "reachable": 6,
+   "reachable": 7,
    "articles": 4,
    "new": 0,
-   "seconds": 40.4
+   "seconds": 15.8
   }
  },
  "not_collected": {
