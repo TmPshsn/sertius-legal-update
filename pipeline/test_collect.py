@@ -84,8 +84,9 @@ class Staatsblad(unittest.TestCase):
         today = collect.dt.date(2024, 1, 8)  # a Monday
         res, items = self.run_collect(fake, today, {"sb_next": "2024-01-04"})
         self.assertTrue(res["ok"])
-        # backfill from the cursor, weekend skipped, today read, plus the refresh of the day before the cursor
-        self.assertEqual(sorted(seen), ["2024-01-03", "2024-01-04", "2024-01-05", "2024-01-08"])  # each day once
+        # backfill from the cursor, weekend skipped, today read, the refresh of the day before the cursor,
+        # and the earlier days from which nothing is on file yet (the index publishes late)
+        self.assertEqual(sorted(seen), ["2024-01-01", "2024-01-02", "2024-01-03", "2024-01-04", "2024-01-05", "2024-01-08"])  # each day once
         self.assertEqual(len(items), 3)
         self.assertTrue(items["sb:2023048123"]["title"]["fr"].startswith("Ordonnance modifiant"))
         self.assertNotIn("fr", items["sb:2023205123"]["title"])

@@ -57,6 +57,8 @@ def rule_exclusion(item):
     title = " ".join(item.get("title", {}).values())
     if item.get("rule"):                       # set by the collector, e.g. a regional act also in the regional database
         return item["rule"]
+    if item["src"] == "eurlex" and re.search(r"_(SUM|RES|INF)$", item.get("ref", "") or item["id"]):
+        return "summary of a judgment that is listed itself"
     if item["src"] in ("staatsblad",):
         for name, rx in RULES:
             if rx.search(title):
@@ -160,6 +162,14 @@ def assess(items, log, client, today, limit=1000, rulings=150):
             done += 1
         else:
             rest.append(it)
+    # a rule on the kind of document applies to everything, also to what was assessed before the rule existed
+    for it in scope:
+        a = log["items"].get(it["id"], {})
+        if a.get("v") == VERSION and a.get("verdict") != "excluded":
+            rule = rule_exclusion(it)
+            if rule:
+                log["items"][it["id"]] = {"v": VERSION, "verdict": "excluded", "by": "rule", "reason": rule, "at": today}
+                done += 1
     # a ruling turned down under the earlier, wider test is turned down under the stricter one as well
     for it in scope:
         a = log["items"].get(it["id"], {})

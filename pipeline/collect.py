@@ -285,10 +285,16 @@ def collect_wallex(state, items, budget=420, chunk=90, ahead=180):
         return bad <= len(ids) * 2 // 5
 
     ok = True
-    for start in range(hi, hi + ahead, chunk):  # new acts first
+    # New acts first. Each run looks at the next `ahead` numbers; when those have given nothing for a
+    # while, the following stretches are looked at in turn, in case the numbering has jumped.
+    turn = int(state.get("wallex_turn", 0)) % 4
+    base = hi + turn * ahead
+    before = kept
+    for start in range(base, base + ahead, chunk):
         if time.time() - t0 > budget / 3 or not ok:
             break
         ok = run(list(range(start, start + chunk)))
+    state["wallex_turn"] = 0 if kept > before else turn + 1
     if ok:
         state["wallex_hi"] = top
     # Backfill: data/wallex-ids.json lists act ids known to exist (found once by a full walk).
@@ -524,16 +530,21 @@ def collect_staatsblad(state, items, budget=220):
             cursor += dt.timedelta(days=1)
             state["sb_next"] = cursor.isoformat()
 
-        recent = max(START, TODAY - dt.timedelta(days=5))
+        # The index appears some days after the gazette: every run reads again the last five days, and
+        # the days of the last four weeks from which nothing has come in yet.
+        have = {i["d"] for i in items.values() if i.get("src") == "staatsblad"}
+        recent = max(START, TODAY - dt.timedelta(days=28))
         while recent <= TODAY:
-            if recent.weekday() < 5 and recent not in done:
+            late = recent < TODAY - dt.timedelta(days=5)
+            if recent.weekday() < 5 and recent not in done and not (late and recent.isoformat() in have):
                 try:
                     read_day(recent, timeout=15)
                 except Exception as e:
                     error = error or "refresh %s: %s" % (recent.isoformat(), repr(e)[:250])
             recent += dt.timedelta(days=1)
         result = {"ok": error is None, "matched": matched, "read": read,
-                  "backfilled_to": state.get("sb_next", SCOPE.isoformat())}
+                  "backfilled_to": state.get("sb_next", SCOPE.isoformat()),
+                  "newest_day_with_items": max((i["d"] for i in items.values() if i.get("src") == "staatsblad"), default="")}
         if error:
             result["error"] = error
         return result
@@ -598,9 +609,7 @@ def fetch_text(it):
         _, raw = http(it["url"], timeout=40)
         return strip_html(raw)
     if src == "eurlex":
-        _, raw = http("https://publications.europa.eu/resource/celex/" + urllib.parse.quote(it["ref"]),
-                      headers={"Accept": "text/html, application/xhtml+xml;q=0.9", "Accept-Language": "eng"}, timeout=60)
-        return strip_html(raw)
+        return strip_html(eu_document(it["ref"]))
     if src == "codex":
         did = it["id"].split(":")[1]
         _, raw = http(CODEX + "/" + did + "/VolledigDocument", timeout=40)
@@ -609,6 +618,40 @@ def fetch_text(it):
         except Exception:
             return strip_html(raw)
     return ""
+
+
+def eu_document(celex):
+    """The English text of an EU document from the Publications Office.
+
+    The address answers with the document when one format fits the request and with HTTP 300 and a
+    list of addresses when several do (usual for court judgments), so each format is asked for in
+    turn and, failing that, the first address in the list is followed."""
+    url = "https://publications.europa.eu/resource/celex/" + urllib.parse.quote(celex)
+    last = None
+    for accept in ("application/xhtml+xml", "text/html", "text/html, application/xhtml+xml;q=0.9"):
+        try:
+            _, raw = http(url, headers={"Accept": accept, "Accept-Language": "eng"}, timeout=60)
+            return raw
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code != 300:
+                if e.code in (404, 406):
+                    continue
+                raise
+            body = e.read().decode("utf-8", "replace")
+            links = re.findall(r'href="([^"]+)"', body) + re.findall(r"<(https?://[^>]+)>", e.headers.get("Link", "") or "")
+            links = [l.replace("&amp;", "&") for l in links if "publications.europa.eu" in l or l.startswith("/")]
+            # prefer a web-page format over PDF or Formex
+            links.sort(key=lambda l: 0 if re.search(r"xhtml|html", l, re.I) else (2 if re.search(r"pdf|fmx|xml$", l, re.I) else 1))
+            for l in links[:3]:
+                try:
+                    _, raw = http(urllib.parse.urljoin(url, l), headers={"Accept": "application/xhtml+xml, text/html", "Accept-Language": "eng"}, timeout=60)
+                    if not raw[:5].startswith(b"%PDF"):
+                        return raw
+                except urllib.error.HTTPError as e2:
+                    last = e2
+            last = ValueError("HTTP 300, no usable format; offered: " + re.sub(r"\s+", " ", body)[:160])
+    raise last or ValueError("no text format offered")
 
 
 def _codex_text(doc):
@@ -846,6 +889,7 @@ def save_texts(items, state, per_source=40, budget=240):
     t0 = time.time()
     res = {}
     gave_up = set(state.get("text_failed", []))
+    tries = state.setdefault("text_tries", {})      # failed attempts per item; after three it is left alone
     verdicts = load("assessments.json", {"items": {}}).get("items", {})
     relevant = {k for k, v in verdicts.items() if v.get("verdict") == "relevant"}
     # from the scope date: texts of items assessed as relevant; before it: as filed by keyword
@@ -855,7 +899,7 @@ def save_texts(items, state, per_source=40, budget=240):
     for it in todo:
         r = res.setdefault(it["src"], {"saved": 0, "failed": 0})
         f = tdir / text_name(it["id"])
-        if it["id"] in gave_up or f.exists() or r["saved"] + r["failed"] >= per_source or r["failed"] >= 12 or time.time() - t0 > budget:
+        if it["id"] in gave_up or f.exists() or r["saved"] + r["failed"] >= per_source or time.time() - t0 > budget:
             continue
         try:
             txt = fetch_text(it)
@@ -866,10 +910,12 @@ def save_texts(items, state, per_source=40, budget=240):
         except Exception as e:
             r["failed"] += 1
             r["last_error"] = repr(e)[:200]
-            if "404" in repr(e) or "too short" in repr(e):
+            tries[it["id"]] = tries.get(it["id"], 0) + 1
+            if "404" in repr(e) or "too short" in repr(e) or tries[it["id"]] >= 3:
                 gave_up.add(it["id"])  # no text at this address: do not retry every run
         time.sleep(1 if it["src"] == "staatsblad" else 0.4)
     state["text_failed"] = sorted(gave_up)
+    res["given_up"] = len(gave_up)
     return res
 
 
