@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:39:33Z",
+ "updated": "2026-11-30T20:54:15Z",
  "items": [
   {
    "id": "d-eu-32026r1703",
@@ -44540,6 +44540,251 @@
    ],
    "inbox": [
     "wallex:142782"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-wallex-142771",
+   "d": "2026-10-22",
+   "j": [
+    "WAL"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "permitting",
+    "environmental-law"
+   ],
+   "h": "Wallonia raises administrative fines for aircraft noise breaches at its airports, capped at EUR 10,000",
+   "a": "The Walloon Government has amended its 2004 decree on administrative sanctions for aircraft noise at Walloon-region airports. Fine amounts rise sharply, are capped at EUR 10,000 and become indexed, and several procedural deadlines change.",
+   "b": "The amendments concern persons held liable for breaches of noise limits by aircraft using airports under the Walloon Region, and the administration that fines them. The base fine of EUR 200 becomes EUR 800. The scale for exceedances of the noise value is replaced: from EUR 800 (up to 2 dB over) to EUR 3,250 (more than 6 dB over), with higher amounts for 20 to 100 infringements, up to EUR 10,000. Increased fines for repeat infringements within a year of the last sanction, once appeals are exhausted, are also capped at EUR 10,000. The amounts are indexed under Article 6, § 3 of the decree of 23 June 1994, and noise values are now expressed in dB instead of dB(A). On procedure, the offender has 30 days from receipt of the report to submit observations by registered mail. Two further deadlines in Article 3 are shortened, from sixty days to fifteen and to thirty. The hearing is held in the presence of the Director General or a delegate, and the SPW Mobilité et Infrastructures must send the Minister for Airports an annual report on the system. The order enters into force on 19 November 2026. Breaches committed before that date remain governed by the rules applicable when they were committed.",
+   "nl": [
+    "Wallonië verhoogt de administratieve boetes voor vliegtuiglawaai op zijn luchthavens, met een maximum van 10.000 euro",
+    "De Waalse Regering heeft haar besluit van 2004 over administratieve sancties voor vliegtuiglawaai op de luchthavens van het Waalse Gewest gewijzigd. De boetebedragen stijgen sterk, worden beperkt tot 10.000 euro en geïndexeerd, en meerdere procedurele termijnen veranderen.",
+    "De wijzigingen betreffen personen die verantwoordelijk worden gehouden voor overschrijdingen van de geluidsnormen door luchtvaartuigen die de luchthavens van het Waalse Gewest gebruiken, en de administratie die de boetes oplegt. De basisboete van 200 euro wordt 800 euro. De schaal voor overschrijdingen van de geluidswaarde wordt vervangen: van 800 euro (tot 2 dB overschrijding) tot 3.250 euro (meer dan 6 dB), met hogere bedragen voor 20 tot 100 inbreuken, tot maximaal 10.000 euro. Verhoogde boetes bij herhaling binnen het jaar na de laatste sanctie, nadat de beroepen zijn uitgeput, worden eveneens beperkt tot 10.000 euro. De bedragen worden geïndexeerd overeenkomstig artikel 6, § 3 van het decreet van 23 juni 1994, en de geluidswaarden worden voortaan in dB in plaats van dB(A) uitgedrukt. Procedureel heeft de overtreder 30 dagen na ontvangst van het proces-verbaal om per aangetekende zending opmerkingen in te dienen. Twee andere termijnen in artikel 3 worden ingekort, van zestig dagen naar vijftien en naar dertig. De hoorzitting vindt plaats in aanwezigheid van de directeur-generaal of zijn afgevaardigde, en de SPW Mobiliteit en Infrastructuur bezorgt de minister bevoegd voor de luchthavens jaarlijks een verslag over het stelsel. Het besluit treedt in werking op 19 november 2026. Inbreuken gepleegd vóór die datum blijven onder de toen geldende regels vallen."
+   ],
+   "fr": [
+    "La Wallonie relève les amendes administratives pour le bruit des aéronefs sur ses aéroports, plafonnées à 10.000 euros",
+    "Le Gouvernement wallon a modifié son arrêté de 2004 relatif aux sanctions administratives en matière de bruit des aéronefs sur les aéroports relevant de la Région wallonne. Les montants des amendes augmentent fortement, sont plafonnés à 10.000 euros et indexés, et plusieurs délais de procédure changent.",
+    "Les modifications concernent les personnes tenues responsables de dépassements des normes de bruit par des aéronefs utilisant les aéroports relevant de la Région wallonne, ainsi que l'administration qui sanctionne. L'amende de base de 200 euros passe à 800 euros. Le barème des dépassements de la valeur de bruit est remplacé : de 800 euros (jusqu'à 2 dB de dépassement) à 3.250 euros (plus de 6 dB), avec des montants majorés de 20 à 100 infractions, jusqu'à 10.000 euros. Les amendes majorées en cas de récidive dans l'année suivant la dernière sanction, une fois les recours épuisés, sont aussi plafonnées à 10.000 euros. Les montants sont indexés selon l'article 6, § 3, du décret du 23 juin 1994, et les valeurs de bruit sont désormais exprimées en dB et non plus en dB(A). Sur le plan procédural, le contrevenant dispose de trente jours à compter de la réception du procès-verbal pour présenter ses observations par envoi recommandé. Deux autres délais de l'article 3 sont raccourcis, de soixante jours à quinze et à trente. L'audition se tient en présence du Directeur général ou de son délégué, et le SPW Mobilité et Infrastructures remet chaque année à la ministre des Aéroports un rapport sur le système. L'arrêté entre en vigueur le 19 novembre 2026. Les infractions commises avant cette date restent régies par les dispositions en vigueur au moment des faits."
+   ],
+   "scope": "Arrêté du Gouvernement wallon du 29 janvier 2004 relatif aux sanctions administratives (bruit des aéronefs), articles 1 à 8 modifiés (montants des amendes, indexation, procédure) et disposition transitoire de l'article 9",
+   "dates": {
+    "adopted": "2026-10-22",
+    "published": "2026-11-09",
+    "in_force": "2026-11-19"
+   },
+   "u": [
+    [
+     "Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 29 janvier 2004 relatif aux sanctions administratives dans le cad",
+     "https://wallex.wallonie.be/eli/arrete/2026/10/22/2026008149/2026/11/19"
+    ]
+   ],
+   "inbox": [
+    "wallex:142771"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62025cj0548",
+   "d": "2026-10-22",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting"
+   ],
+   "h": "CJEU: notification-only projects cannot be exempt from Habitats Directive appropriate assessment on fixed thresholds alone",
+   "a": "The Court of Justice rules that Article 6(3) of the Habitats Directive precludes national rules that exempt categories of plans or projects from appropriate assessment on predefined criteria and thresholds, unless significant effects on a special area of conservation can be excluded with certainty on objective data. The ruling concerns the Flemish regime under which small groundwater abstractions are subject to notification only.",
+   "b": "The ruling concerns project developers, permitting and notification authorities and the courts, in particular for notification-only (class 3) activities under Vlarem, such as small groundwater abstractions of up to 5,000 m³ per year, near a special area of conservation (SAC). Article 6(3) of the Habitats Directive precludes a national rule that, on predefined criteria and thresholds, exempts categories of plans or projects from appropriate assessment where those criteria and thresholds do not allow significant effects on an SAC to be excluded with certainty and on objective data, whether alone or in combination with other plans or projects. The Court recalls that plans and projects must in principle be assessed individually, and that a notification scheme can be an exception only if such certainty exists. Small projects can have significant effects in sensitive locations, and the thresholds in the Flemish rules refer only to the characteristics of the project itself and do not account for cumulative effects. The Court, subject to verification by the referring court, finds that this requirement does not appear to be met. Other national measures cannot compensate for this: protective measures under Article 6(2), the authority's power to refuse or attach conditions, and criminal penalties do not replace the prior assessment required at the first stage of Article 6(3). The judgment was delivered on 22 October 2026; the text sets no transitional rules.",
+   "nl": [
+    "HvJ: meldingsplichtige projecten mogen niet louter op basis van drempelwaarden vrijgesteld worden van passende beoordeling",
+    "Het Hof van Justitie oordeelt dat artikel 6, lid 3, van de habitatrichtlijn zich verzet tegen nationale regels die categorieën plannen of projecten op basis van vooraf vastgestelde criteria en drempelwaarden vrijstellen van een passende beoordeling, tenzij significante gevolgen voor een speciale beschermingszone met zekerheid en op grond van objectieve gegevens kunnen worden uitgesloten. Het arrest heeft betrekking op de Vlaamse regeling waarbij kleine grondwaterwinningen enkel meldingsplichtig zijn.",
+    "Het arrest raakt projectontwikkelaars, vergunnings- en meldingsinstanties en rechters, met name voor meldingsplichtige (derde klasse) activiteiten onder Vlarem, zoals kleine grondwaterwinningen tot 5000 m³ per jaar, in de buurt van een speciale beschermingszone (SBZ). Artikel 6, lid 3, van de habitatrichtlijn verzet zich tegen een nationale regeling die op basis van vooraf vastgestelde criteria en drempelwaarden categorieën plannen of projecten vrijstelt van een passende beoordeling, wanneer die criteria en drempelwaarden niet toelaten om met zekerheid en op grond van objectieve gegevens uit te sluiten dat zij, afzonderlijk of in combinatie met andere plannen of projecten, significante gevolgen hebben voor een SBZ. Het Hof herinnert eraan dat plannen en projecten in beginsel individueel moeten worden beoordeeld en dat een meldingsregeling slechts een uitzondering kan zijn als die zekerheid bestaat. Ook kleine projecten kunnen op gevoelige locaties significante gevolgen hebben, en de drempelwaarden in de Vlaamse regeling verwijzen enkel naar de kenmerken van het project zelf en houden geen rekening met cumulatieve effecten. Onder voorbehoud van verificatie door de verwijzende rechter blijkt aan dat vereiste niet te zijn voldaan. Andere nationale maatregelen kunnen dit niet compenseren: beschermingsmaatregelen op grond van artikel 6, lid 2, de bevoegdheid van de overheid om te weigeren of voorwaarden op te leggen en strafrechtelijke sancties vervangen de voorafgaande beoordeling van de eerste fase van artikel 6, lid 3, niet. Het arrest is uitgesproken op 22 oktober 2026; overgangsregels worden in de tekst niet vermeld."
+   ],
+   "fr": [
+    "CJUE : les projets soumis à simple déclaration ne peuvent être dispensés d'évaluation appropriée sur la seule base de seuils",
+    "La Cour de justice juge que l'article 6, paragraphe 3, de la directive « habitats » s'oppose à une réglementation nationale qui dispense des catégories de plans ou projets d'évaluation appropriée sur la base de critères et seuils prédéfinis, sauf s'il est possible d'exclure avec certitude, sur la base de données objectives, des effets significatifs sur une zone spéciale de conservation. L'arrêt concerne le régime flamand dans lequel les petits captages d'eau souterraine sont soumis à simple déclaration.",
+    "L'arrêt concerne les porteurs de projets, les autorités compétentes en matière de permis et de déclaration et les juridictions, notamment pour les activités soumises à simple déclaration (classe 3) en vertu du Vlarem, comme les petits captages d'eau souterraine jusqu'à 5 000 m³ par an, à proximité d'une zone spéciale de conservation (ZSC). L'article 6, paragraphe 3, de la directive « habitats » s'oppose à une réglementation nationale qui dispense des catégories de plans ou projets d'évaluation appropriée sur la base de critères et de seuils prédéfinis, lorsque ceux-ci ne permettent pas d'exclure avec certitude et sur la base de données objectives que ces plans ou projets, seuls ou en combinaison avec d'autres plans ou projets, aient des incidences significatives sur une ZSC. La Cour rappelle que les plans et projets doivent en principe être évalués individuellement et qu'un régime de déclaration ne peut constituer qu'une exception si cette certitude existe. Même de petits projets peuvent avoir des effets significatifs dans des sites sensibles, et les seuils de la réglementation flamande ne se réfèrent qu'aux caractéristiques du projet lui-même, sans tenir compte des effets cumulatifs. Sous réserve de vérification par la juridiction de renvoi, cette exigence ne paraît pas remplie. D'autres mesures nationales ne peuvent y suppléer : les mesures de protection fondées sur l'article 6, paragraphe 2, le pouvoir de l'autorité de refuser ou d'assortir sa décision de conditions et les sanctions pénales ne remplacent pas le contrôle préalable de la première phase de l'article 6, paragraphe 3. L'arrêt a été prononcé le 22 octobre 2026 ; le texte ne prévoit pas de règles transitoires."
+   ],
+   "scope": "Arrest HvJ (Vierde kamer) 22 oktober 2026, zaak C-548/25, Dryade: artikel 6, lid 3, richtlijn 92/43/EEG; meldingsplicht klasse 3 Vlarem (rubriek 53.8) en artikel 36ter Natuurdecreet",
+   "dates": {
+    "adopted": "2026-10-22"
+   },
+   "u": [
+    [
+     "Arrest van het Hof (Vierde kamer) van 22 oktober 2026.#Dryade VZW tegen Stad Peer, vertegenwoordigd door het college van burgemeester en sch",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CJ0548"
+    ]
+   ],
+   "inbox": [
+    "eu:62025CJ0548"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32018l2001r-14",
+   "d": "2026-10-16",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "RED II corrigendum: Article 29(10) GHG-saving thresholds corrected in the Dutch version",
+   "a": "A corrigendum to the Dutch version of Directive (EU) 2018/2001 corrects Article 29(10)(b), (e), (f), (g) and (h) on minimum greenhouse gas savings for biofuels, bioliquids, biogas and biomass fuels. It changes a start date and the wording of the capacity limits, not the savings percentages.",
+   "b": "The correction concerns operators and suppliers of biofuels, biogas, bioliquids and biomass fuels that must meet the greenhouse gas saving criteria of Article 29(10) of the Renewable Energy Directive. In point (b), the 60 % threshold for biofuels, transport biogas and bioliquids now applies to installations operational from 6 October 2015 (instead of 5 October 2015) up to and including 31 December 2020. In points (e) to (h), the capacity limits for electricity, heating and cooling installations are reworded as '10 MW or more' and '10 MW or less', replacing 'at least' and 'at most'. The percentages (60 %, 70 % and 80 %) and the other dates, such as 1 January 2021, 20 November 2023, 1 January 2026 and 31 December 2029, are unchanged. The corrigendum was published on 16 October 2026. It does not state a separate date of entry into force.",
+   "nl": [
+    "Rectificatie RED II: drempels voor broeikasgasemissiereductie in artikel 29, lid 10, gecorrigeerd",
+    "Een rectificatie van de Nederlandse versie van Richtlijn (EU) 2018/2001 corrigeert artikel 29, lid 10, punten b), e), f), g) en h) over de minimale broeikasgasemissiereductie voor biobrandstoffen, vloeibare biomassa, biogas en biomassabrandstoffen. Een begindatum en de formulering van de vermogensgrenzen worden aangepast, de reductiepercentages niet.",
+    "De rectificatie betreft exploitanten en leveranciers van biobrandstoffen, biogas, vloeibare biomassa en biomassabrandstoffen die moeten voldoen aan de criteria voor broeikasgasemissiereductie van artikel 29, lid 10 van de richtlijn hernieuwbare energie. In punt b) geldt de drempel van 60 % voor biobrandstoffen, biogas voor vervoer en vloeibare biomassa nu voor installaties die operationeel zijn vanaf 6 oktober 2015 (in plaats van 5 oktober 2015) tot en met 31 december 2020. In de punten e) tot en met h) worden de vermogensgrenzen voor de productie van elektriciteit, verwarming en koeling herschreven als '10 MW of meer' en '10 MW of minder', in plaats van 'ten minste' en 'ten hoogste'. De percentages (60 %, 70 % en 80 %) en de overige data, zoals 1 januari 2021, 20 november 2023, 1 januari 2026 en 31 december 2029, blijven ongewijzigd. De rectificatie werd gepubliceerd op 16 oktober 2026. Een afzonderlijke datum van inwerkingtreding wordt niet vermeld."
+   ],
+   "fr": [
+    "Rectificatif RED II : seuils de réduction des émissions de GES de l'article 29, paragraphe 10, corrigés",
+    "Un rectificatif à la version néerlandaise de la directive (UE) 2018/2001 corrige l'article 29, paragraphe 10, points b), e), f), g) et h), sur la réduction minimale des émissions de gaz à effet de serre pour les biocarburants, bioliquides, biogaz et combustibles issus de la biomasse. Une date de départ et la formulation des seuils de puissance sont modifiées, mais pas les pourcentages de réduction.",
+    "Le rectificatif concerne les exploitants et fournisseurs de biocarburants, de biogaz, de bioliquides et de combustibles issus de la biomasse qui doivent respecter les critères de réduction des émissions de gaz à effet de serre de l'article 29, paragraphe 10, de la directive sur les énergies renouvelables. Au point b), le seuil de 60 % pour les biocarburants, le biogaz consommé dans les transports et les bioliquides s'applique désormais aux installations opérationnelles à partir du 6 octobre 2015 (au lieu du 5 octobre 2015) jusqu'au 31 décembre 2020 inclus. Aux points e) à h), les seuils de puissance pour la production d'électricité, de chaleur et de froid sont reformulés en « 10 MW ou plus » et « 10 MW ou moins », en remplacement de « au moins » et « au plus ». Les pourcentages (60 %, 70 % et 80 %) et les autres dates, comme le 1er janvier 2021, le 20 novembre 2023, le 1er janvier 2026 et le 31 décembre 2029, restent inchangés. Le rectificatif a été publié le 16 octobre 2026. Aucune date d'entrée en vigueur distincte n'est indiquée."
+   ],
+   "scope": "Rectificatie van Richtlijn (EU) 2018/2001 (hernieuwbare energie), artikel 29, lid 10, punten b), e), f), g) en h)",
+   "dates": {
+    "published": "2026-10-16"
+   },
+   "u": [
+    [
+     "Rectificatie van Richtlijn (EU) 2018/2001 van het Europees Parlement en de Raad van 11 december 2018 ter bevordering van het gebruik van ene",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L2001R(14)"
+    ]
+   ],
+   "inbox": [
+    "eu:32018L2001R(14)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32025r2052r-02",
+   "d": "2026-10-14",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "circular-products"
+   ],
+   "h": "Corrigendum to Regulation 2025/2052 corrects EPS active-mode definition and low-load efficiency scope",
+   "a": "A corrigendum amends the ecodesign Regulation (EU) 2025/2052 on external power supplies, wireless and induction chargers, battery chargers and USB Type-C cables. It corrects the definition of active mode, the scope of the low-load efficiency requirement and several table entries in Annex II.",
+   "b": "The corrigendum concerns manufacturers and importers of external power supplies (EPS) placed on the EU market under Regulation (EU) 2025/2052. In Article 2(16), active mode is now defined as a state in which the primary load is in operation, whereas the published text said it was not in operation. In Annex II, point 1(c), the low-load efficiency values of table 3 apply to adaptive EPS with a nameplate output power above 10 W. The published text applied them to all EPS above 10 W except adaptive ones. Several column headings in tables 1, 2 and 4 of Annex II point 1 now read single-voltage AC-AC EPS instead of AC-DC for the base-voltage and low-voltage categories. The list of EPS types in table 7 (Annex II, point 5(g)(2)) now starts with AC-DC and AC-AC. The title of table 8 (Annex II, point 6(b)(1)) becomes 'Technical documentation for EPS'. The corrigendum was published on 14 October 2025 in the Official Journal; it does not state a separate entry into force.",
+   "nl": [
+    "Rectificatie van Verordening 2025/2052 corrigeert definitie actieve modus en toepassing efficiëntie bij lage belasting",
+    "Een rectificatie wijzigt ecodesignverordening (EU) 2025/2052 over externe voedingen, draadloze en inductieladers, batterijladers en USB-C-kabels. Ze corrigeert de definitie van actieve modus, het toepassingsgebied van de efficiëntie-eis bij lage belasting en enkele tabelvermeldingen in bijlage II.",
+    "De rectificatie betreft fabrikanten en importeurs van externe voedingen (EPS) die onder Verordening (EU) 2025/2052 op de EU-markt worden gebracht. In artikel 2, punt 16, is de actieve modus nu een toestand waarin de primaire belasting in werking is, terwijl de gepubliceerde tekst stelde dat ze niet in werking was. In bijlage II, punt 1, c), gelden de waarden van tabel 3 voor de efficiëntie bij lage belasting voor adaptieve EPS met een nominaal uitgangsvermogen boven 10 W. De gepubliceerde tekst paste ze toe op alle EPS boven 10 W, behalve adaptieve. Enkele kolomhoofden in de tabellen 1, 2 en 4 van bijlage II, punt 1, luiden nu 'EPS met één spanning, AC-AC' in plaats van AC-DC voor de categorieën basisspanning en lage spanning. De lijst van EPS-types in tabel 7 (bijlage II, punt 5, g), 2)) begint nu met AC-DC en AC-AC. De titel van tabel 8 (bijlage II, punt 6, b), 1)) wordt 'Technische documentatie voor EPS'. De rectificatie is op 14 oktober 2025 in het Publicatieblad verschenen; een afzonderlijke inwerkingtreding wordt niet vermeld."
+   ],
+   "fr": [
+    "Le rectificatif au règlement 2025/2052 corrige la définition du mode actif et le champ du rendement à faible charge",
+    "Un rectificatif modifie le règlement (UE) 2025/2052 relatif à l'écoconception des sources d'alimentation externes, chargeurs sans fil, chargeurs à induction, chargeurs de batteries et câbles USB Type-C. Il corrige la définition du mode actif, le champ de l'exigence de rendement à faible charge et plusieurs mentions de tableaux de l'annexe II.",
+    "Le rectificatif concerne les fabricants et importateurs de sources d'alimentation externes (SAE) mises sur le marché de l'UE en vertu du règlement (UE) 2025/2052. À l'article 2, point 16, le mode actif est désormais un état dans lequel la charge primaire est en fonctionnement, alors que le texte publié indiquait qu'elle ne l'était pas. À l'annexe II, point 1, c), les valeurs du tableau 3 relatives au rendement à faible charge s'appliquent aux SAE adaptatives dont la puissance de sortie figurant sur la plaque signalétique est supérieure à 10 W. Le texte publié les appliquait à toutes les SAE de plus de 10 W, à l'exception des SAE adaptatives. Plusieurs intitulés de colonnes des tableaux 1, 2 et 4 de l'annexe II, point 1, indiquent désormais « monotension SAE CA-CA » au lieu de CA-CC pour les catégories tension de base et basse tension. La liste des types de SAE du tableau 7 (annexe II, point 5, g), 2)) commence désormais par CA-CC et CA-CA. Le titre du tableau 8 (annexe II, point 6, b), 1)) devient « Documentation technique des SAE ». Le rectificatif a été publié au Journal officiel le 14 octobre 2025 ; il ne mentionne pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Rectificatif au règlement (UE) 2025/2052 : article 2, point 16, et annexe II, points 1, 5 g) et 6 b) (tableaux 1, 2, 4, 7 et 8)",
+   "dates": {
+    "published": "2026-10-14"
+   },
+   "u": [
+    [
+     "Rectificatif au règlement (UE) 2025/2052 de la Commission du 13 octobre 2025 établissant des exigences en matière d’écoconception applicable",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2052R(02)"
+    ]
+   ],
+   "inbox": [
+    "eu:32025R2052R(02)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-wallex-142729",
+   "d": "2026-09-18",
+   "j": [
+    "WAL"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "Wallonia sets recalculated kECO coefficients for green certificates, retroactive to 1 January 2023",
+   "a": "A ministerial order fixes the recalculated kECO coefficients for Walloon renewable electricity installations for each production period from 2023 to the second half of 2026. The values apply retroactively from 1 January 2023.",
+   "b": "The order concerns producers of renewable electricity in Wallonia (hydroelectric, wind and photovoltaic installations above 10 kW) that receive green certificates under the kECO coefficient system. This includes installations whose kECO was set on a case-by-case basis. It sets the recalculated coefficients in eight annexes: one for 2023, one for each half-year from the first half of 2024 to the second half of 2026, and one for installations with a kECO set on file for 2023–2026. The values come from the methodology in annex 13 of the Walloon Government Order of 30 November 2006. A coefficient is revised only where the Endex electricity price forecast deviates by more than 10% from the applicable price. The new coefficient keeps the support level guaranteed at reservation, and only the electricity sale price is changed. In the annexes, photovoltaic installations both reserved and commissioned in the second half of 2023 keep their initial coefficient for 2023 and the first half of 2024. The order enters into force on the day of its publication in the Moniteur belge, 5 November 2026. Each annex takes effect on the first day of the period it covers: annexes 1 and 8 on 1 January 2023, and annexes 2 to 7 from 1 January 2024 to 1 July 2026.",
+   "nl": [
+    "Wallonië legt herberekende kECO-coëfficiënten voor groenestroomcertificaten vast, met terugwerking tot 1 januari 2023",
+    "Een ministerieel besluit bepaalt de herberekende kECO-coëfficiënten voor Waalse installaties voor hernieuwbare elektriciteit, per productieperiode van 2023 tot en met het tweede semester van 2026. De waarden gelden met terugwerkende kracht vanaf 1 januari 2023.",
+    "Het besluit betreft producenten van hernieuwbare elektriciteit in Wallonië (waterkracht-, wind- en fotovoltaïsche installaties van meer dan 10 kW) die groenestroomcertificaten ontvangen volgens het kECO-coëfficiëntensysteem. Ook installaties met een kECO die op dossier is vastgesteld, vallen eronder. Het legt de herberekende coëfficiënten vast in acht bijlagen: één voor 2023, één per semester van het eerste semester van 2024 tot het tweede semester van 2026, en één voor installaties met een kECO op dossier voor 2023-2026. De waarden volgen uit de methodologie in bijlage 13 van het besluit van de Waalse Regering van 30 november 2006. Een coëfficiënt wordt alleen herzien wanneer de Endex-prijsverwachting met meer dan 10 % afwijkt van de toepasselijke prijs. De nieuwe coëfficiënt behoudt het bij de reservatie gewaarborgde steunniveau en alleen de verkoopprijs van elektriciteit wordt aangepast. Fotovoltaïsche installaties die zowel in het tweede semester van 2023 zijn gereserveerd als in dienst genomen, behouden in de bijlagen hun initiële coëfficiënt voor 2023 en het eerste semester van 2024. Het besluit treedt in werking op de dag van bekendmaking in het Belgisch Staatsblad, 5 november 2026. Elke bijlage heeft uitwerking vanaf de eerste dag van de periode die ze dekt: bijlagen 1 en 8 op 1 januari 2023 en bijlagen 2 tot 7 van 1 januari 2024 tot 1 juli 2026."
+   ],
+   "fr": [
+    "La Wallonie fixe les coefficients kECO recalculés pour les certificats verts, avec effet rétroactif au 1er janvier 2023",
+    "Un arrêté ministériel détermine les coefficients kECO recalculés pour les installations wallonnes de production d'électricité renouvelable, pour chaque période de production de 2023 au second semestre 2026. Les valeurs s'appliquent rétroactivement à partir du 1er janvier 2023.",
+    "L'arrêté concerne les producteurs d'électricité renouvelable en Wallonie (installations hydroélectriques, éoliennes et photovoltaïques de plus de 10 kW) qui perçoivent des certificats verts selon le système du coefficient kECO. Il couvre aussi les installations dont le kECO est déterminé sur dossier. Il fixe les coefficients recalculés dans huit annexes : une pour 2023, une par semestre du premier semestre 2024 au second semestre 2026, et une pour les installations bénéficiant d'un kECO déterminé sur dossier pour 2023-2026. Les valeurs résultent de la méthodologie de l'annexe 13 de l'arrêté du Gouvernement wallon du 30 novembre 2006. Un coefficient n'est révisé que si les prévisions de prix Endex s'écartent de plus de 10 % du prix applicable. Le nouveau coefficient maintient le niveau de soutien garanti lors de la réservation, et seul le prix de vente de l'électricité est modifié. Dans les annexes, les installations photovoltaïques à la fois réservées et mises en service au second semestre 2023 conservent leur coefficient initial pour 2023 et le premier semestre 2024. L'arrêté entre en vigueur le jour de sa publication au Moniteur belge, le 5 novembre 2026. Chaque annexe produit ses effets le premier jour de la période qu'elle couvre : les annexes 1 et 8 au 1er janvier 2023 et les annexes 2 à 7 du 1er janvier 2024 au 1er juillet 2026."
+   ],
+   "scope": "Arrêté ministériel du 18 septembre 2026 déterminant les coefficients kECO recalculés (art. 1er et 2, annexes 1 à 8), pris en exécution de l'art. 15, § 1erbis/1 et de l'annexe 13 de l'AGW du 30 novembre 2006",
+   "dates": {
+    "adopted": "2026-09-18",
+    "published": "2026-11-05",
+    "in_force": "2026-11-05"
+   },
+   "u": [
+    [
+     "Arrêté ministériel déterminant les coefficients kECO recalculés",
+     "https://wallex.wallonie.be/eli/arrete/2026/09/18/2026007621/2026/11/15"
+    ]
+   ],
+   "inbox": [
+    "wallex:142729"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62025cj0377",
+   "d": "2026-09-10",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "environmental-law"
+   ],
+   "h": "CJEU: Slovakia breached Directive 91/271 on secondary and stricter urban waste water treatment",
+   "a": "The Court of Justice found Slovakia in breach of Articles 4 and 5 of Directive 91/271 for 25 agglomerations. Waste water entering collection systems was not given secondary treatment, or the stricter treatment required before discharge into sensitive areas.",
+   "b": "The case concerns the duty of Member States under Directive 91/271 to give urban waste water entering collection systems secondary or equivalent treatment (Article 4). It also covers the duty to give stricter treatment to discharges from agglomerations above 10,000 p.e. into sensitive areas (Article 5). The Court recalls that discharges from treatment plants into sensitive areas prone to eutrophication must meet both Table 1 (secondary treatment) and Table 2 (total phosphorus and nitrogen) of Annex I, point B. It found Slovakia in breach of Article 4(1) and (3) for 17 agglomerations and of Article 5 for 9 agglomerations, one of which falls under both findings. The Court reaffirms that a breach is assessed on the situation at the expiry of the reasoned-opinion deadline, here 28 January 2020. It therefore disregarded later data and works put forward by Slovakia, and it verified the breach even for agglomerations where Slovakia admitted non-compliance. Slovakia was ordered to pay the costs.",
+   "nl": [
+    "HvJ-EU: Slowakije schond Richtlijn 91/271 inzake secundaire en strengere zuivering van stedelijk afvalwater",
+    "Het Hof van Justitie stelde vast dat Slowakije in 25 agglomeraties de artikelen 4 en 5 van Richtlijn 91/271 schond. Het afvalwater dat in de rioleringsstelsels terechtkwam, onderging geen secundaire zuivering of niet de strengere zuivering die vóór lozing in gevoelige gebieden vereist is.",
+    "De zaak betreft de verplichting van de lidstaten op grond van Richtlijn 91/271 om stedelijk afvalwater dat in opvangstelsels terechtkomt, te onderwerpen aan een secundaire of gelijkwaardige zuivering (artikel 4). Ze betreft ook de verplichting om lozingen van agglomeraties van meer dan 10 000 i.e. in gevoelige gebieden strenger te zuiveren (artikel 5). Het Hof herinnert eraan dat lozingen van zuiveringsinstallaties in gevoelige gebieden die gevoelig zijn voor eutrofiëring, moeten voldoen aan zowel tabel 1 (secundaire zuivering) als tabel 2 (totaal fosfor en stikstof) van bijlage I, punt B. Het Hof oordeelde dat Slowakije in 17 agglomeraties artikel 4, leden 1 en 3, en in 9 agglomeraties artikel 5 had geschonden; één agglomeratie valt onder beide vaststellingen. Het Hof herhaalt dat een niet-nakoming wordt beoordeeld op de situatie bij het verstrijken van de termijn van het met redenen omkleed advies, hier 28 januari 2020. Latere gegevens en werken die Slowakije aanvoerde, liet het daarom buiten beschouwing. Het onderzocht de niet-nakoming ook voor agglomeraties waarvoor Slowakije de tekortkoming erkende. Slowakije werd veroordeeld in de kosten."
+   ],
+   "fr": [
+    "CJUE : la Slovaquie a violé la directive 91/271 sur le traitement secondaire et plus rigoureux des eaux urbaines résiduaires",
+    "La Cour de justice a constaté que la Slovaquie a manqué aux articles 4 et 5 de la directive 91/271 pour 25 agglomérations. Les eaux urbaines résiduaires entrant dans les systèmes de collecte n'étaient pas soumises à un traitement secondaire, ni au traitement plus rigoureux exigé avant rejet dans des zones sensibles.",
+    "L'affaire porte sur l'obligation des États membres, au titre de la directive 91/271, de soumettre les eaux urbaines résiduaires qui entrent dans les systèmes de collecte à un traitement secondaire ou équivalent (article 4). Elle porte aussi sur l'obligation de soumettre à un traitement plus rigoureux les rejets d'agglomérations de plus de 10 000 EH dans des zones sensibles (article 5). La Cour rappelle que les rejets des stations d'épuration dans des zones sensibles sujettes à eutrophisation doivent répondre aux prescriptions du tableau 1 (traitement secondaire) et du tableau 2 (phosphore total et azote total) de l'annexe I, point B. Elle a constaté que la Slovaquie a manqué à l'article 4, paragraphes 1 et 3, pour 17 agglomérations et à l'article 5 pour 9 agglomérations, dont une relève des deux constats. La Cour rappelle que le manquement s'apprécie selon la situation à l'expiration du délai fixé dans l'avis motivé, ici le 28 janvier 2020. Elle a donc écarté les données et travaux postérieurs invoqués par la Slovaquie. Elle a aussi vérifié le manquement pour les agglomérations pour lesquelles la Slovaquie le reconnaissait. La Slovaquie est condamnée aux dépens."
+   ],
+   "scope": "Directive 91/271/CEE, article 4, paragraphes 1 et 3, et article 5, lus en combinaison avec l'annexe I, point B – arrêt de la Cour, affaire C-377/25, Commission/Slovaquie",
+   "dates": {
+    "adopted": "2026-09-10"
+   },
+   "u": [
+    [
+     "Judgment of the Court (Ninth Chamber) of 10 September 2026.#European Commission v Slovak Republic.#Case C-377/25.",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CJ0377"
+    ]
+   ],
+   "inbox": [
+    "eu:62025CJ0377"
    ],
    "by": "claude-sonnet-5-5",
    "written": "2026-11-30"
