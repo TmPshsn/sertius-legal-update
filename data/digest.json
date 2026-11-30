@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:54:15Z",
+ "updated": "2026-11-30T21:07:50Z",
  "items": [
   {
    "id": "d-eu-32026r1703",
@@ -44785,6 +44785,448 @@
    ],
    "inbox": [
     "eu:62025CJ0377"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32026r1782r-01",
+   "d": "2026-08-24",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "environmental-safety"
+   ],
+   "h": "ECHA Board of Appeal: corrigendum adds notification rule for decisions correcting its rulings",
+   "a": "A corrigendum to Implementing Regulation (EU) 2026/1782 completes the new Article 26 of Regulation (EC) No 771/2008 on the ECHA Board of Appeal. Decisions correcting an appeal ruling must now be notified to the parties and interveners under Article 22.",
+   "b": "The change concerns parties and interveners in appeal proceedings before the ECHA Board of Appeal, such as companies contesting ECHA decisions. Under the new Article 26, the Board of Appeal may correct clerical errors, miscalculations and obvious mistakes in its decision, on its own initiative or at a party's or intervener's request made within one month of notification. Where a correction touches the operative part or a ground supporting it, the parties and interveners may submit written observations within a period set by the Registrar. The corrigendum adds a sentence to the end of the article: the decision to correct is notified to the parties and interveners in accordance with Article 22. This sentence had been omitted from the text published on 24 July 2026. The corrigendum was published in the Official Journal on 24 August 2026; the text does not state a separate date of entry into force.",
+   "nl": [
+    "Kamer van beroep van ECHA: rectificatie voegt betekeningsregel toe voor correctiebeslissingen",
+    "Een rectificatie van Uitvoeringsverordening (EU) 2026/1782 vult het nieuwe artikel 26 van Verordening (EG) nr. 771/2008 over de kamer van beroep van ECHA aan. De beslissing tot correctie van een uitspraak moet voortaan overeenkomstig artikel 22 aan partijen en interveniënten worden betekend.",
+    "De wijziging betreft partijen en interveniënten in beroepsprocedures voor de kamer van beroep van ECHA, zoals bedrijven die een beslissing van ECHA betwisten. Volgens het nieuwe artikel 26 kan de kamer van beroep schrijffouten, foute berekeningen en kennelijke vergissingen in haar uitspraak corrigeren, ambtshalve of op verzoek van een partij of interveniënt dat uiterlijk één maand na de betekening van de beslissing is ingediend. Wanneer de correctie het dispositief of een van de overwegingen die het dispositief ondersteunen raakt, kunnen partijen en interveniënten binnen een door de griffier bepaalde termijn schriftelijke opmerkingen indienen. De rectificatie voegt aan het einde van het artikel een zin toe: de beslissing tot correctie wordt aan partijen en interveniënten betekend overeenkomstig artikel 22. Die zin ontbrak in de op 24 juli 2026 bekendgemaakte tekst. De rectificatie is op 24 augustus 2026 in het Publicatieblad verschenen; een afzonderlijke datum van inwerkingtreding wordt in de tekst niet vermeld."
+   ],
+   "fr": [
+    "Chambre de recours de l'ECHA : un rectificatif ajoute une règle de notification des décisions de correction",
+    "Un rectificatif au règlement d'exécution (UE) 2026/1782 complète le nouvel article 26 du règlement (CE) n° 771/2008 relatif à la chambre de recours de l'ECHA. La décision de correction d'une décision de la chambre de recours doit désormais être notifiée aux parties et aux intervenants conformément à l'article 22.",
+    "La modification concerne les parties et les intervenants dans les procédures de recours devant la chambre de recours de l'ECHA, par exemple les entreprises qui contestent une décision de l'ECHA. Selon le nouvel article 26, la chambre de recours peut corriger les fautes de plume, les erreurs de calcul et les inexactitudes manifestes de sa décision, d'office ou à la demande d'une partie ou d'un intervenant introduite au plus tard un mois après la notification de la décision. Lorsque la correction touche le dispositif ou l'un des motifs qui le soutiennent, les parties et les intervenants peuvent présenter des observations écrites dans un délai fixé par le greffier. Le rectificatif ajoute une phrase à la fin de l'article : la décision de correction est notifiée aux parties et aux intervenants conformément à l'article 22. Cette phrase manquait dans le texte publié le 24 juillet 2026. Le rectificatif a été publié au Journal officiel le 24 août 2026 ; le texte ne mentionne pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Rectificatie van Uitvoeringsverordening (EU) 2026/1782 – artikel 1, punt 17 (artikel 26 van Verordening (EG) nr. 771/2008, kamer van beroep van ECHA)",
+   "dates": {
+    "published": "2026-08-24"
+   },
+   "u": [
+    [
+     "Rectificatie van Uitvoeringsverordening (EU) 2026/1782 van de Commissie van 23 juli 2026 tot wijziging van Verordening (EG) nr. 771/2008 tot",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1782R(01)"
+    ]
+   ],
+   "inbox": [
+    "eu:32026R1782R(01)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32025r1176r-01",
+   "d": "2026-07-29",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "Corrigendum to Regulation 2025/1176: threat actors acting 'from' a third country, not 'outside' it",
+   "a": "A corrigendum amends the wording of Implementing Regulation (EU) 2025/1176 on prequalification and award criteria for renewable energy auctions. Threat actors are now described as operating from the territory of a third country, instead of outside it.",
+   "b": "The corrigendum concerns Implementing Regulation (EU) 2025/1176, which specifies prequalification and award criteria for auctions for the deployment of renewable energy. Authorities organising such auctions and bidders taking part in them are the parties concerned. Two passages are corrected: the fourth sentence of recital 5 and Article 5, point (b). In both, the phrase 'threat actors operating outside the territory of that third country' is replaced by 'threat actors operating from the territory of that third country'. This reverses the geographical reference in the original text. The corrigendum was published in the Official Journal on 29 July 2026. It gives no separate date of entry into force and makes no other change to the Regulation.",
+   "nl": [
+    "Rectificatie Uitvoeringsverordening 2025/1176: dreigingsactoren actief 'vanuit' het derde land, niet 'buiten'",
+    "Een rectificatie wijzigt de formulering van Uitvoeringsverordening (EU) 2025/1176 over de voorselectie- en gunningscriteria bij veilingen voor hernieuwbare energie. Dreigingsactoren worden nu omschreven als actief vanuit het grondgebied van een derde land, in plaats van buiten dat grondgebied.",
+    "De rectificatie betreft Uitvoeringsverordening (EU) 2025/1176, die de voorselectie- en gunningscriteria bij veilingen voor de uitrol van energie uit hernieuwbare bronnen nader specificeert. Betrokken zijn de overheden die dergelijke veilingen organiseren en de bieders die eraan deelnemen. Twee passages worden gecorrigeerd: de vierde zin van overweging 5 en artikel 5, punt b). In beide wordt 'dreigingsactoren die actief zijn buiten het grondgebied van dat derde land' vervangen door 'dreigingsactoren die actief zijn vanuit het grondgebied van dat derde land'. De geografische verwijzing in de oorspronkelijke tekst wordt dus omgekeerd. De rectificatie is op 29 juli 2026 in het Publicatieblad verschenen. Ze vermeldt geen afzonderlijke datum van inwerkingtreding en brengt verder geen wijzigingen aan de verordening aan."
+   ],
+   "fr": [
+    "Rectificatif au règlement 2025/1176: acteurs de la menace actifs «depuis» le territoire du pays tiers",
+    "Un rectificatif modifie le libellé du règlement d'exécution (UE) 2025/1176 sur les critères de préqualification et d'attribution des enchères pour les énergies renouvelables. Les acteurs de la menace sont désormais décrits comme actifs depuis le territoire d'un pays tiers, et non plus en dehors de celui-ci.",
+    "Le rectificatif concerne le règlement d'exécution (UE) 2025/1176, qui précise les critères de préqualification et d'attribution applicables aux enchères pour le déploiement de l'énergie produite à partir de sources renouvelables. Sont concernés les pouvoirs publics qui organisent ces enchères et les soumissionnaires qui y participent. Deux passages sont corrigés: la quatrième phrase du considérant 5 et l'article 5, point b). Dans les deux cas, les termes «acteurs de la menace actifs en dehors du territoire de ce pays tiers» sont remplacés par «acteurs de la menace actifs depuis le territoire de ce pays tiers». La référence géographique du texte initial est donc inversée. Le rectificatif a été publié au Journal officiel le 29 juillet 2026. Il n'indique pas de date d'entrée en vigueur distincte et ne modifie pas d'autres éléments du règlement."
+   ],
+   "scope": "Rectification of Uitvoeringsverordening (EU) 2025/1176 van de Commissie: overweging 5 (vierde zin) en artikel 5, punt b)",
+   "dates": {
+    "published": "2026-07-29"
+   },
+   "u": [
+    [
+     "Rectificatie van Uitvoeringsverordening (EU) 2025/1176 van de Commissie van 23 mei 2025 tot nadere specificering van de voorselectie- en gun",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1176R(01)"
+    ]
+   ],
+   "inbox": [
+    "eu:32025R1176R(01)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32024r1328r-03",
+   "d": "2026-07-22",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "environmental-safety"
+   ],
+   "h": "REACH D4, D5, D6: corrigendum removes 'or used' from the opening wording of point 1 of entry 70, Annex XVII",
+   "a": "A corrigendum to Regulation (EU) 2024/1328 amends the introductory wording of point 1 of the restriction on D4, D5 and D6 (entry 70 of REACH Annex XVII). The wording now covers only placing on the market and no longer refers to use.",
+   "b": "The corrigendum concerns the restriction on octamethylcyclotetrasiloxane (D4), decamethylcyclopentasiloxane (D5) and dodecamethylcyclohexasiloxane (D6) in entry 70 of Annex XVII to REACH, as replaced by Regulation (EU) 2024/1328. It affects manufacturers, importers, downstream users and authorities that apply this entry. In the second column, point 1, introductory part, the French text 'Ne peut être mis sur le marché, ni utilisé' is replaced by 'Ne peut être mis sur le marché'. The opening wording of point 1 therefore refers only to placing on the market and no longer to use. The corrigendum was published in the Official Journal on 22 July 2026. It does not state a separate date of entry into force or any transitional rule.",
+   "nl": [
+    "REACH D4, D5, D6: rectificatie schrapt 'of gebruikt' in de inleiding van punt 1 van aanhangsel 70, bijlage XVII",
+    "Een rectificatie op Verordening (EU) 2024/1328 wijzigt de inleidende zin van punt 1 van de beperking voor D4, D5 en D6 (vermelding 70 van bijlage XVII bij REACH). De zin heeft nu alleen betrekking op het in de handel brengen en niet meer op het gebruik.",
+    "De rectificatie betreft de beperking voor octamethylcyclotetrasiloxaan (D4), decamethylcyclopentasiloxaan (D5) en dodecamethylcyclohexasiloxaan (D6) in vermelding 70 van bijlage XVII bij REACH, zoals vervangen door Verordening (EU) 2024/1328. Zij raakt fabrikanten, importeurs, downstreamgebruikers en overheden die deze vermelding toepassen. In de tweede kolom, punt 1, inleidend deel, wordt in de Franse tekst 'Ne peut être mis sur le marché, ni utilisé' vervangen door 'Ne peut être mis sur le marché'. De inleiding van punt 1 verwijst dus alleen nog naar het in de handel brengen en niet meer naar het gebruik. De rectificatie is op 22 juli 2026 in het Publicatieblad verschenen. Zij vermeldt geen afzonderlijke datum van inwerkingtreding en geen overgangsregeling."
+   ],
+   "fr": [
+    "REACH D4, D5, D6 : un rectificatif supprime « ni utilisé » dans l'introduction du point 1 de l'entrée 70, annexe XVII",
+    "Un rectificatif au règlement (UE) 2024/1328 modifie la partie introductive du point 1 de la restriction relative au D4, au D5 et au D6 (entrée 70 de l'annexe XVII de REACH). Le texte ne vise plus que la mise sur le marché et ne mentionne plus l'utilisation.",
+    "Le rectificatif concerne la restriction relative à l'octaméthylcyclotétrasiloxane (D4), au décaméthylcyclopentasiloxane (D5) et au dodécaméthylcyclohexasiloxane (D6) à l'entrée 70 de l'annexe XVII de REACH, telle que remplacée par le règlement (UE) 2024/1328. Il touche les fabricants, importateurs, utilisateurs en aval et autorités qui appliquent cette entrée. Dans la deuxième colonne, point 1, partie introductive, la formule « Ne peut être mis sur le marché, ni utilisé » est remplacée par « Ne peut être mis sur le marché ». La partie introductive du point 1 ne vise donc plus que la mise sur le marché et ne mentionne plus l'utilisation. Le rectificatif a été publié au Journal officiel le 22 juillet 2026. Il ne précise ni date d'entrée en vigueur distincte ni mesure transitoire."
+   ],
+   "scope": "Règlement (UE) 2024/1328 – annexe, entrée 70 de l'annexe XVII du règlement (CE) no 1907/2006 (REACH), deuxième colonne, point 1, partie introductive",
+   "dates": {
+    "published": "2026-07-22"
+   },
+   "u": [
+    [
+     "Rectificatif au règlement (UE) 2024/1328 de la Commission du 16 mai 2024 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1328R(03)"
+    ]
+   ],
+   "inbox": [
+    "eu:32024R1328R(03)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62025cj0166",
+   "d": "2026-07-09",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting",
+    "environmental-safety"
+   ],
+   "h": "CJEU: Portugal failed to correctly transpose key provisions of the Industrial Emissions Directive",
+   "a": "In Case C-166/25 the Court of Justice found that Portugal had not correctly or completely transposed several provisions of Directive 2010/75/EU on industrial emissions. It held that a forthcoming amending directive, later national amendments and domestic political circumstances do not excuse non-transposition.",
+   "b": "The judgment concerns the transposition of Directive 2010/75/EU (industrial emissions), which binds every Member State and so shapes the rules that apply to operators and permitting authorities. The Court found that Portugal had not correctly or completely transposed Article 3(18) (hazardous substances), Article 7(a), Article 8(2)(a), Article 17(1), Article 21(2) second subparagraph, Article 26(4), Article 45(1)(d) and (2), Article 46(4) second subparagraph, Article 49 read with Annex VI, Part 8, point 1.3, and Article 57(1). Portugal had referred to Article 2(7) and (8) of Regulation 1272/2008 for the definition of hazardous substances, whereas the directive has referred to Article 3 of that regulation since the 2015 corrigendum. The Court restated that an infringement is assessed at the expiry of the deadline in the Commission's reasoned opinion, so later national amendments are not taken into account. It also held that the planned transposition of Directive (EU) 2024/1785 and national political instability, including successive elections, do not prevent a finding of infringement. The relevant date was 28 November 2023, the expiry of the two-month deadline after the reasoned opinion of 28 September 2023. Portugal was ordered to pay the costs.",
+   "nl": [
+    "HvJ-EU: Portugal heeft kernbepalingen van de richtlijn industriële emissies niet correct omgezet",
+    "In zaak C-166/25 oordeelde het Hof van Justitie dat Portugal verschillende bepalingen van richtlijn 2010/75/EU inzake industriële emissies niet correct of niet volledig heeft omgezet. Een aanstaande wijzigingsrichtlijn, latere nationale wijzigingen en de binnenlandse politieke context rechtvaardigen die niet-omzetting niet.",
+    "Het arrest betreft de omzetting van richtlijn 2010/75/EU (industriële emissies), die alle lidstaten bindt en dus bepalend is voor de regels voor exploitanten en vergunningverlenende overheden. Het Hof stelde vast dat Portugal artikel 3, punt 18 (gevaarlijke stoffen), artikel 7, onder a), artikel 8, lid 2, onder a), artikel 17, lid 1, artikel 21, lid 2, tweede alinea, artikel 26, lid 4, artikel 45, lid 1, onder d), en lid 2, artikel 46, lid 4, tweede alinea, artikel 49 gelezen in samenhang met bijlage VI, deel 8, punt 1.3, en artikel 57, punt 1, niet correct of niet volledig heeft omgezet. Portugal verwees voor de definitie van gevaarlijke stoffen naar artikel 2, leden 7 en 8, van verordening 1272/2008, terwijl de richtlijn sinds de rectificatie van 2015 naar artikel 3 van die verordening verwijst. Het Hof herhaalde dat een niet-nakoming wordt beoordeeld op het tijdstip waarop de in het met redenen omkleed advies gestelde termijn verstrijkt, zodat latere nationale wijzigingen buiten beschouwing blijven. Het oordeelde ook dat de geplande omzetting van richtlijn (EU) 2024/1785 en de politieke instabiliteit in Portugal, met opeenvolgende verkiezingen, een vaststelling van niet-nakoming niet in de weg staan. Het relevante tijdstip was 28 november 2023, het einde van de termijn van twee maanden na het met redenen omkleed advies van 28 september 2023. Portugal werd veroordeeld in de kosten."
+   ],
+   "fr": [
+    "CJUE : le Portugal n'a pas transposé correctement des dispositions clés de la directive relative aux émissions industrielles",
+    "Dans l'affaire C-166/25, la Cour de justice a jugé que le Portugal n'avait pas transposé correctement ou complètement plusieurs dispositions de la directive 2010/75/UE relative aux émissions industrielles. Une directive modificative à venir, des modifications nationales ultérieures et le contexte politique interne ne justifient pas cette absence de transposition.",
+    "L'arrêt concerne la transposition de la directive 2010/75/UE (émissions industrielles), qui lie tous les États membres et détermine donc les règles applicables aux exploitants et aux autorités délivrant les autorisations. La Cour a constaté que le Portugal n'avait pas transposé correctement ou complètement l'article 3, point 18 (substances dangereuses), l'article 7, sous a), l'article 8, paragraphe 2, sous a), l'article 17, paragraphe 1, l'article 21, paragraphe 2, second alinéa, l'article 26, paragraphe 4, l'article 45, paragraphe 1, sous d), et paragraphe 2, l'article 46, paragraphe 4, deuxième alinéa, l'article 49 lu en combinaison avec l'annexe VI, partie 8, point 1.3, et l'article 57, point 1. Pour définir les substances dangereuses, le Portugal renvoyait à l'article 2, paragraphes 7 et 8, du règlement 1272/2008, alors que la directive renvoie à l'article 3 de ce règlement depuis le rectificatif de 2015. La Cour a rappelé que le manquement s'apprécie à la date d'expiration du délai fixé dans l'avis motivé, de sorte que les modifications nationales ultérieures ne sont pas prises en compte. Elle a aussi jugé que la transposition prévue de la directive (UE) 2024/1785 et l'instabilité politique nationale, avec des élections successives, ne font pas obstacle au constat d'un manquement. La date pertinente était le 28 novembre 2023, soit l'expiration du délai de deux mois suivant l'avis motivé du 28 septembre 2023. Le Portugal a été condamné aux dépens."
+   ],
+   "scope": "Directive 2010/75/UE (émissions industrielles) : art. 3, point 18, 7 a), 8 §2 a), 17 §1, 21 §2 second alinéa, 26 §4, 45, 46 §4, 49 avec annexe VI partie 8 point 1.3, 57 point 1 – arrêt C-166/25",
+   "dates": {
+    "adopted": "2026-07-09"
+   },
+   "u": [
+    [
+     "Judgment of the Court (Sixth Chamber) of 9 July 2026.#European Commission v Portuguese Republic.#Infringement proceedings – Directive 2010/7",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CJ0166"
+    ]
+   ],
+   "inbox": [
+    "eu:62025CJ0166"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32025l1892r-02",
+   "d": "2026-06-25",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "permitting",
+    "circular-products"
+   ],
+   "h": "Corrigendum to Directive 2025/1892: textile EPR collection duty now includes free containers to and from collection points",
+   "a": "A corrigendum rewords Article 22c(8)(a) of the Waste Framework Directive, as inserted by Directive 2025/1892, on the collection duties of producer responsibility organisations for used and discarded textile, textile-related and footwear products. The free supply of collection and transport containers is now expressed as part of the practical arrangements for collection and transport.",
+   "b": "The correction concerns producer responsibility organisations for textile, textile-related and footwear products, and the actors and collection points in their collection systems. It amends point (a) of paragraph 8 of the article on textile extended producer responsibility inserted into Directive 2008/98/EC (numbered 22 quater in the Dutch version). Under the corrected wording, the organisation offers collection to the actors referred to in paragraph 9(a) and provides the practical arrangements needed for collection and transport. Those arrangements now expressly include the free provision of suitable collection and transport containers, respectively at and to the collection points that form part of the organisation's collection system. The earlier wording listed the free supply of containers to the collection points as a separate element. The corrigendum was published in the Official Journal on 25 June 2026 and does not state a separate date of application.",
+   "nl": [
+    "Rectificatie van Richtlijn 2025/1892: inzamelplicht textiel omvat kosteloze containers bij en naar inzamelpunten",
+    "Een rectificatie herformuleert artikel 22 quater, lid 8, punt a), van Richtlijn 2008/98/EG, zoals ingevoegd door Richtlijn 2025/1892, over de inzamelverplichtingen van organisaties voor producentenverantwoordelijkheid voor gebruikte en afgedankte textiel-, textielgerelateerde en schoeiselproducten. De kosteloze terbeschikkingstelling van inzamelings- en transportcontainers wordt nu uitgedrukt als onderdeel van de praktische regelingen voor inzameling en vervoer.",
+    "De rectificatie betreft organisaties voor producentenverantwoordelijkheid voor textiel-, textielgerelateerde en schoeiselproducten, en de actoren en inzamelpunten binnen hun inzamelingssysteem. Zij wijzigt punt a) van lid 8 van het artikel over uitgebreide producentenverantwoordelijkheid voor textiel dat in Richtlijn 2008/98/EG is ingevoegd (in de Nederlandse versie artikel 22 quater). Volgens de gecorrigeerde tekst biedt de organisatie de in lid 9, punt a), bedoelde actoren inzameling aan en voorziet zij in de praktische regelingen die nodig zijn voor inzameling en vervoer. Die regelingen omvatten uitdrukkelijk de kosteloze terbeschikkingstelling van geschikte inzamelings- en transportcontainers, respectievelijk bij en naar de inzamelpunten die deel uitmaken van het inzamelingssysteem van de organisatie. In de eerdere tekst stond de kosteloze terbeschikkingstelling van containers aan de inzamelpunten als afzonderlijk onderdeel. De rectificatie is op 25 juni 2026 in het Publicatieblad verschenen en vermeldt geen afzonderlijke datum van toepassing."
+   ],
+   "fr": [
+    "Rectificatif à la directive 2025/1892 : la collecte des textiles inclut des conteneurs gratuits vers et aux points de collecte",
+    "Un rectificatif reformule l'article 22 quater, paragraphe 8, point a), de la directive 2008/98/CE, tel qu'inséré par la directive 2025/1892, sur les obligations de collecte des organisations de responsabilité des producteurs pour les produits textiles, apparentés et chaussants usagés et mis au rebut. La mise à disposition gratuite de conteneurs de collecte et de transport est désormais présentée comme faisant partie des modalités pratiques de collecte et de transport.",
+    "Le rectificatif concerne les organisations de responsabilité des producteurs de produits textiles, apparentés et chaussants, ainsi que les acteurs et les points de collecte de leur système de collecte. Il modifie le point a) du paragraphe 8 de l'article sur la responsabilité élargie des producteurs de textiles inséré dans la directive 2008/98/CE (article 22 quater dans la version néerlandaise). Selon le texte corrigé, l'organisation propose la collecte aux acteurs visés au paragraphe 9, point a), et prévoit les modalités pratiques nécessaires à la collecte et au transport. Ces modalités comprennent expressément la mise à disposition gratuite de conteneurs de collecte et de transport adaptés, respectivement aux points de collecte et vers ceux-ci, qui font partie du système de collecte de l'organisation. Dans l'ancienne rédaction, la mise à disposition gratuite de conteneurs aux points de collecte figurait comme élément distinct. Le rectificatif a été publié au Journal officiel le 25 juin 2026 et ne mentionne pas de date d'application distincte."
+   ],
+   "scope": "Rectificatie van Richtlijn (EU) 2025/1892 – artikel 1, punt 7), ingevoegd artikel 22 quater, lid 8, punt a), van Richtlijn 2008/98/EG (afvalstoffen)",
+   "dates": {
+    "published": "2026-06-25"
+   },
+   "u": [
+    [
+     "Rectificatie van Richtlijn (EU) 2025/1892 van het Europees Parlement en de Raad van 10 september 2025 tot wijziging van Richtlijn 2008/98/EG",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L1892R(02)"
+    ]
+   ],
+   "inbox": [
+    "eu:32025L1892R(02)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62024cj0754",
+   "d": "2026-06-18",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "circular-products"
+   ],
+   "h": "CJEU upholds chromium and vanadium limits for EU fertilisers containing ferrous slags",
+   "a": "The Court of Justice dismissed the appeal against the General Court's judgment upholding the limits of 400 mg/kg chromium and 600 mg/kg vanadium for EU fertilisers containing ferrous slags. It held that the 'normal conditions of use' criterion applies only to amendments under Article 42(8) of Regulation 2019/1009, not to acts under Article 42(7).",
+   "b": "The judgment concerns producers and traders of ferrous slags and of EU fertilisers containing them, such as calcareous fertilisers. They are subject to Article 2(3)(a) and (c) of Delegated Regulation 2022/973, which caps total chromium at 400 mg/kg dry matter and vanadium at 600 mg/kg dry matter in such fertilisers. The Court dismissed the appeal against the General Court's judgment in T-560/22, which had rejected the challenge to these limits, so the limits stand. It held that paragraphs 7 and 8 of Article 42 of Regulation 2019/1009 have different objects and conditions. The criterion of 'normal conditions of use' appears only in paragraph 8, which covers amendments to the annexes, and so does not govern delegated acts adopted under paragraph 7, such as Regulation 2022/973. The Court confirmed that the Commission has a wide margin of discretion on highly complex scientific and technical matters, and that judicial review is limited to manifest error. It found no error in the Commission relying on JRC opinions that assumed intensive fertiliser use to assess chromium and vanadium build-up in soils. Challenges to the factual findings, such as whether the application rate was realistic, were inadmissible on appeal, since no distortion of the evidence was alleged. On proportionality, the Court found no error of law in the General Court's weighing of the economic interests of slag-based fertiliser producers against the protection of health and the environment. The judgment was delivered on 18 June 2026, and the appellant bears the costs.",
+   "nl": [
+    "Hof van Justitie bevestigt grenswaarden voor chroom en vanadium in EU-meststoffen met ijzerslakken",
+    "Het Hof van Justitie heeft de hogere voorziening verworpen tegen het arrest van het Gerecht dat de grenswaarden van 400 mg/kg chroom en 600 mg/kg vanadium voor EU-meststoffen met ijzerslakken in stand liet. Het Hof oordeelde dat het criterium 'normale gebruiksomstandigheden' enkel geldt voor wijzigingen op grond van artikel 42, lid 8, van Verordening 2019/1009 en niet voor handelingen op grond van lid 7.",
+    "Het arrest treft producenten en handelaars van ijzerslakken en van EU-meststoffen die deze bevatten, zoals kalkmeststoffen. Voor hen gelden artikel 2, lid 3, a) en c), van Gedelegeerde Verordening 2022/973, dat het gehalte aan totaal chroom beperkt tot 400 mg/kg droge stof en dat aan vanadium tot 600 mg/kg droge stof in dergelijke meststoffen. Het Hof verwierp de hogere voorziening tegen het arrest van het Gerecht in zaak T-560/22, dat het beroep tegen deze grenswaarden had verworpen, zodat de grenswaarden blijven bestaan. Het oordeelde dat de leden 7 en 8 van artikel 42 van Verordening 2019/1009 een verschillend voorwerp en verschillende voorwaarden hebben. Het criterium 'normale gebruiksomstandigheden' komt enkel voor in lid 8, over wijzigingen van de bijlagen, en geldt dus niet voor gedelegeerde handelingen op grond van lid 7, zoals Verordening 2022/973. Het Hof bevestigde dat de Commissie een ruime beoordelingsmarge heeft bij zeer complexe wetenschappelijke en technische kwesties en dat de rechterlijke toetsing beperkt blijft tot kennelijke beoordelingsfouten. Het zag geen fout in het feit dat de Commissie zich baseerde op JRC-adviezen die uitgingen van intensief meststoffengebruik om de ophoping van chroom en vanadium in bodems te beoordelen. Betwistingen van feitelijke vaststellingen, zoals de vraag of de toepassingsdosis realistisch was, waren niet ontvankelijk in hogere voorziening, aangezien geen vervorming van het bewijsmateriaal werd aangevoerd. Wat de evenredigheid betreft, zag het Hof geen rechtsfout in de afweging door het Gerecht tussen de economische belangen van producenten van meststoffen op basis van slakken en de bescherming van gezondheid en milieu. Het arrest werd uitgesproken op 18 juni 2026 en de verzoekende partij draagt de kosten."
+   ],
+   "fr": [
+    "La Cour de justice confirme les valeurs limites de chrome et de vanadium dans les fertilisants UE à base de scories ferreuses",
+    "La Cour de justice a rejeté le pourvoi contre l'arrêt du Tribunal qui avait maintenu les valeurs limites de 400 mg/kg de chrome et de 600 mg/kg de vanadium pour les fertilisants UE contenant des scories ferreuses. Elle juge que le critère des « conditions normales d'utilisation » ne vaut que pour les modifications fondées sur l'article 42, paragraphe 8, du règlement 2019/1009, et non pour les actes fondés sur le paragraphe 7.",
+    "L'arrêt concerne les producteurs et les commerçants de scories ferreuses et de fertilisants UE qui en contiennent, tels que les fertilisants calcaires. Ils sont soumis à l'article 2, paragraphe 3, points a) et c), du règlement délégué 2022/973, qui plafonne le chrome total à 400 mg/kg de matière sèche et le vanadium à 600 mg/kg de matière sèche dans ces fertilisants. La Cour a rejeté le pourvoi dirigé contre l'arrêt du Tribunal dans l'affaire T-560/22, qui avait rejeté le recours contre ces valeurs limites, de sorte que celles-ci demeurent. Elle juge que les paragraphes 7 et 8 de l'article 42 du règlement 2019/1009 ont des objets et des conditions distincts. Le critère des « conditions normales d'utilisation » ne figure qu'au paragraphe 8, relatif à la modification des annexes, et ne s'applique donc pas aux actes délégués fondés sur le paragraphe 7, tels que le règlement 2022/973. La Cour confirme que la Commission dispose d'une large marge d'appréciation pour les éléments factuels scientifiques et techniques hautement complexes et que le contrôle juridictionnel se limite à l'erreur manifeste. Elle ne relève aucune erreur dans le fait que la Commission s'est appuyée sur des avis du JRC retenant un scénario d'utilisation intensive des fertilisants pour évaluer l'accumulation de chrome et de vanadium dans les sols. Les contestations portant sur les constatations de fait, comme le caractère réaliste du taux d'épandage, sont irrecevables dans le cadre d'un pourvoi, aucune dénaturation des éléments de preuve n'étant alléguée. S'agissant de la proportionnalité, la Cour ne constate aucune erreur de droit dans la mise en balance opérée par le Tribunal entre les intérêts économiques des producteurs de fertilisants à base de scories et la protection de la santé et de l'environnement. L'arrêt a été rendu le 18 juin 2026 et la requérante supporte les dépens."
+   ],
+   "scope": "Arrêt C-754/24 P (CJUE) – règlement délégué (UE) 2022/973, art. 2, par. 3, points a) et c) (chrome et vanadium, scories ferreuses) ; règlement (UE) 2019/1009, art. 42, par. 7 et 8",
+   "dates": {
+    "adopted": "2026-06-18"
+   },
+   "u": [
+    [
+     "Judgment of the Court (Ninth Chamber) of 18 June 2026.#Fachverband Eisenhüttenschlacken eV v European Commission.#Case C-754/24 P.",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0754"
+    ]
+   ],
+   "inbox": [
+    "eu:62024CJ0754"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62024tj0659",
+   "d": "2026-06-17",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting"
+   ],
+   "h": "General Court: Mediterranean towed-gear ban in Natura 2000 sites covers only the protected seabed habitats",
+   "a": "The General Court dismissed an NGO's challenge to the Commission's refusal to review the French 'gangui' trawling derogation. It held that Article 4(4) of Regulation 1967/2006 bans towed gear only above seagrass, coralligenous and maerl habitats in protected sites, not across whole sites.",
+   "b": "The judgment concerns Mediterranean fisheries using towed gear (trawls, dredges), the authorities that regulate them, and NGOs using the Aarhus internal review procedure. The Court held that Article 4(4) of Regulation 1967/2006 extends the ban on towed gear to Natura 2000 sites, special protection areas and SPAMIs designated for seagrass, coralligenous or maerl habitats. The ban applies only above those habitats and not to the protected sites as a whole. The Court found that it applied from the entry into force of the Regulation, even where the habitats had not yet been mapped, because designating a site for these habitats already implied that they could be located. It stressed that social and economic considerations must be weighed alongside environmental ones, so small-scale fishers may use towed gear in parts of such sites that contain no such habitats. It read Implementing Regulation 2024/1382 (derogation for 'gangui' trawlers in Provence-Alpes-Côte d'Azur, extended from 12 May 2024 to 11 May 2025) as applying only above Posidonia meadows, not other seagrass meadows. On admissibility, the Court confirmed that, in an action against a refusal of internal review under Regulation 1367/2006, the applicant may rely on grounds raised in its review request. It may not directly challenge the underlying act. The action was dismissed in full by judgment of 17 June 2026, and the applicant bears its own costs and those of the Commission.",
+   "nl": [
+    "Gerecht: verbod op gesleept vistuig in Natura 2000-gebieden in de Middellandse Zee geldt enkel boven beschermde habitats",
+    "Het Gerecht heeft het beroep van een ngo tegen de weigering van de Commissie om de Franse afwijking voor 'gangui'-trawlers te herzien verworpen. Artikel 4, lid 4, van verordening 1967/2006 verbiedt gesleept vistuig enkel boven zeegras-, koraligene en kalkwierhabitats in beschermde gebieden, niet in die gebieden in hun geheel.",
+    "Het arrest betreft de visserij met gesleept vistuig (trawlnetten, dreggen) in de Middellandse Zee, de autoriteiten die deze visserij reguleren en ngo's die de interne herzieningsprocedure van het Verdrag van Aarhus gebruiken. Het Gerecht oordeelde dat artikel 4, lid 4, van verordening 1967/2006 het verbod op gesleept vistuig uitbreidt tot Natura 2000-gebieden, speciale beschermingszones en SPAMI's die zijn aangewezen voor zeegras-, koraligene of kalkwierhabitats. Het verbod geldt enkel boven die habitats en niet voor de beschermde gebieden in hun geheel. Volgens het Gerecht gold het vanaf de inwerkingtreding van de verordening, ook wanneer de habitats nog niet in kaart waren gebracht, omdat de aanwijzing van een gebied voor deze habitats al impliceerde dat zij konden worden gelokaliseerd. Het benadrukte dat sociale en economische overwegingen evenwichtig naast milieuoverwegingen moeten worden meegewogen, zodat kleinschalige vissers gesleept vistuig mogen gebruiken in delen van dergelijke gebieden zonder die habitats. Uitvoeringsverordening 2024/1382 (afwijking voor 'gangui'-trawlers in Provence-Alpes-Côte d'Azur, verlengd van 12 mei 2024 tot en met 11 mei 2025) werd aldus gelezen dat zij enkel geldt boven Posidonia-velden en niet boven andere zeegrasvelden. Wat de ontvankelijkheid betreft, bevestigde het Gerecht dat een verzoeker bij een beroep tegen de weigering van interne herziening krachtens verordening 1367/2006 de gronden uit zijn herzieningsverzoek mag aanvoeren. Hij mag de onderliggende handeling echter niet rechtstreeks betwisten. Het beroep werd bij arrest van 17 juni 2026 volledig verworpen en de verzoekster draagt haar eigen kosten en die van de Commissie."
+   ],
+   "fr": [
+    "Tribunal de l'UE : l'interdiction des arts traînants dans les sites Natura 2000 en Méditerranée ne vise que les habitats protégés",
+    "Le Tribunal a rejeté le recours d'une ONG contre le refus de la Commission de réexaminer la dérogation française pour les chalutiers « gangui ». L'article 4, paragraphe 4, du règlement 1967/2006 interdit les arts traînants uniquement au-dessus des habitats d'herbiers, coralligènes et de maërl dans les sites protégés, et non dans ces sites dans leur ensemble.",
+    "L'arrêt concerne la pêche aux arts traînants (chaluts, dragues) en Méditerranée, les autorités qui la réglementent et les ONG qui recourent à la procédure de réexamen interne de la convention d'Aarhus. Le Tribunal a jugé que l'article 4, paragraphe 4, du règlement 1967/2006 étend l'interdiction des arts traînants aux sites Natura 2000, aux zones de protection spéciale et aux ASPIM désignés pour des habitats d'herbiers, coralligènes ou de maërl. L'interdiction ne vaut qu'au-dessus de ces habitats et non pour les sites protégés dans leur ensemble. Selon le Tribunal, elle s'appliquait dès l'entrée en vigueur du règlement, même lorsque les habitats n'avaient pas encore été cartographiés, car la désignation d'un site pour ces habitats impliquait déjà qu'ils puissent être localisés. Il a souligné que les considérations sociales et économiques doivent être prises en compte de manière équilibrée avec les considérations environnementales, de sorte que les petits pêcheurs peuvent utiliser des arts traînants dans les parties de tels sites dépourvues de ces habitats. Le règlement d'exécution 2024/1382 (dérogation pour les chalutiers « gangui » en Provence-Alpes-Côte d'Azur, prolongée du 12 mai 2024 au 11 mai 2025) a été lu comme ne valant qu'au-dessus des herbiers de posidonies et non d'autres herbiers. Sur la recevabilité, le Tribunal a confirmé que, dans un recours contre le refus de réexamen interne au titre du règlement 1367/2006, le requérant peut invoquer les griefs soulevés dans sa demande de réexamen. Il ne peut en revanche pas contester directement l'acte sous-jacent. Le recours a été rejeté dans son intégralité par arrêt du 17 juin 2026, et la requérante supporte ses propres dépens ainsi que ceux de la Commission."
+   ],
+   "scope": "Verordening (EG) nr. 1967/2006, artikel 4, leden 1, 2, 4 en 5; uitvoeringsverordening (EU) 2024/1382; verordening (EG) nr. 1367/2006, artikelen 10 en 12 (zaak T-659/24)",
+   "dates": {
+    "adopted": "2026-06-17"
+   },
+   "u": [
+    [
+     "Judgment of the General Court (Eighth Chamber) of 17 June 2026.#Bloom v European Commission.#Case T-659/24.",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0659"
+    ]
+   ],
+   "inbox": [
+    "eu:62024TJ0659"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62024cj0841",
+   "d": "2026-06-04",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting"
+   ],
+   "h": "CJEU: individual systems replace collecting systems only if a collecting system is shown unjustified (Dir. 91/271)",
+   "a": "In an infringement case against Greece, the Court of Justice found breaches of Directive 91/271 on urban waste water in 153 agglomerations lacking collecting systems. It also found breaches of the treatment obligations in further agglomerations. The judgment confirms that individual systems are a narrow derogation which the Member State must justify.",
+   "b": "The judgment concerns Member States and the authorities responsible for urban waste water in agglomerations above 2,000 population equivalents. The Court recalls that Article 3(1) of Directive 91/271 requires every such agglomeration to have a collecting system. Individual or other appropriate systems are allowed only as a derogation, subject to two cumulative conditions: the Member State must show that a collecting system is not justified, either because it would bring no environmental benefit or because its cost would be excessive, and that the alternative gives an identical level of environmental protection. Failure to prove the first condition is enough to establish a breach, without examining the second. The Court treats ongoing construction of a collecting system as an implicit acknowledgment that one is justified. Compliance is assessed as at the expiry of the reasoned opinion deadline (2 February 2022), and later changes are disregarded. The Court declared breaches of Article 3 and Annex I, point A in 153 agglomerations, of Articles 4 and 10 and Annex I, point B in 143, of Articles 5 and 10 in one, and of Articles 7 and 10 in 13 agglomerations, and ordered Greece to pay the costs.",
+   "nl": [
+    "HvJ: individuele systemen vervangen een rioleringsstelsel enkel als dat niet gerechtvaardigd blijkt (Richtlijn 91/271)",
+    "In een niet-nakomingsprocedure tegen Griekenland stelde het Hof van Justitie schendingen vast van Richtlijn 91/271 inzake stedelijk afvalwater in 153 agglomeraties zonder inzamelingssysteem. Ook de zuiveringsverplichtingen werden in andere agglomeraties geschonden. Het arrest bevestigt dat individuele systemen een strikte afwijking zijn die de lidstaat moet verantwoorden.",
+    "Het arrest betreft de lidstaten en de overheden die bevoegd zijn voor stedelijk afvalwater in agglomeraties van meer dan 2 000 inwonerequivalenten. Het Hof herinnert eraan dat artikel 3, lid 1, van Richtlijn 91/271 vereist dat elke dergelijke agglomeratie over een inzamelingssysteem beschikt. Individuele of andere passende systemen zijn enkel toegestaan als afwijking, onder twee cumulatieve voorwaarden: de lidstaat moet aantonen dat een inzamelingssysteem niet gerechtvaardigd is, omdat het geen milieuvoordeel oplevert of buitensporig duur is, en dat het alternatief een identiek beschermingsniveau voor het milieu biedt. Wanneer de eerste voorwaarde niet is bewezen, volstaat dat om een schending vast te stellen, zonder onderzoek van de tweede. Het Hof beschouwt de aanleg van een inzamelingssysteem die nog aan de gang is als een impliciete erkenning dat dit systeem gerechtvaardigd is. De naleving wordt beoordeeld op het tijdstip waarop de termijn van het met redenen omklede advies verstreek (2 februari 2022); latere wijzigingen blijven buiten beschouwing. Het Hof stelde schendingen vast van artikel 3 en bijlage I, punt A in 153 agglomeraties, van de artikelen 4 en 10 en bijlage I, punt B in 143, van de artikelen 5 en 10 in één en van de artikelen 7 en 10 in 13 agglomeraties, en veroordeelde Griekenland in de kosten."
+   ],
+   "fr": [
+    "CJUE : les systèmes individuels ne remplacent un système de collecte que si celui-ci n'est pas justifié (dir. 91/271)",
+    "Dans un recours en manquement contre la Grèce, la Cour de justice a constaté des violations de la directive 91/271 relative aux eaux urbaines résiduaires dans 153 agglomérations dépourvues de système de collecte. Les obligations de traitement ont aussi été violées dans d'autres agglomérations. L'arrêt confirme que les systèmes individuels constituent une dérogation stricte que l'État membre doit justifier.",
+    "L'arrêt concerne les États membres et les autorités compétentes en matière d'eaux urbaines résiduaires dans les agglomérations de plus de 2 000 équivalents habitants. La Cour rappelle que l'article 3, paragraphe 1, de la directive 91/271 impose à toute agglomération de ce type d'être équipée d'un système de collecte. Les systèmes individuels ou autres systèmes appropriés ne sont admis qu'à titre de dérogation, sous deux conditions cumulatives : l'État membre doit établir que l'installation d'un système de collecte n'est pas justifiée, faute d'intérêt pour l'environnement ou en raison d'un coût excessif, et que l'alternative assure un niveau identique de protection de l'environnement. L'absence de preuve de la première condition suffit à établir le manquement, sans examen de la seconde. La Cour voit dans la poursuite de travaux d'installation d'un système de collecte une reconnaissance implicite de ce que celui-ci est justifié. Le respect de la directive s'apprécie à l'expiration du délai de l'avis motivé (2 février 2022), les changements ultérieurs n'étant pas pris en compte. La Cour a constaté des manquements à l'article 3 et à l'annexe I, point A dans 153 agglomérations, aux articles 4 et 10 et à l'annexe I, point B dans 143, aux articles 5 et 10 dans une agglomération et aux articles 7 et 10 dans 13 agglomérations, et a condamné la Grèce aux dépens."
+   ],
+   "scope": "Directive 91/271/CEE relative au traitement des eaux urbaines résiduaires, articles 3, 4, 5, 7 et 10 et annexe I, points A et B – arrêt C‑841/24, Commission/Grèce",
+   "dates": {
+    "adopted": "2026-06-04"
+   },
+   "u": [
+    [
+     "Judgment of the Court (Eighth Chamber) of 4 June 2026.#European Commission v Hellenic Republic.#Failure of a Member State to fulfil obligati",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0841"
+    ]
+   ],
+   "inbox": [
+    "eu:62024CJ0841"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32018r2066r-09",
+   "d": "2026-05-27",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "EU ETS Monitoring Regulation 2018/2066: Article 19 corrected from 'five reporting months' to 'five reporting years'",
+   "a": "A corrigendum to Implementing Regulation (EU) 2018/2066 on greenhouse gas monitoring and reporting replaces 'five reporting months' with 'five reporting years' in Article 19. The correction applies to the second subparagraph of paragraphs 2, 3 and 4.",
+   "b": "The corrigendum concerns Implementing Regulation (EU) 2018/2066 on the monitoring and reporting of greenhouse gas emissions under Directive 2003/87/EC, which applies to operators of installations in the EU ETS and to the competent authorities. It changes the wording of Article 19 in three places: the second subparagraph of paragraph 2, of paragraph 3 and of paragraph 4. In each, the period of 'five reporting months' (in the Dutch version, 'vijf verslagmaanden') is replaced by 'five reporting years' ('vijf verslagjaren'). The period in these provisions is therefore to be read in years, not months. The corrigendum was published in the Official Journal on 27 May 2026 and does not state a separate date of entry into force or transitional rules.",
+   "nl": [
+    "Verordening 2018/2066 (monitoring ETS): in artikel 19 'vijf verslagmaanden' gecorrigeerd tot 'vijf verslagjaren'",
+    "Een rectificatie van Uitvoeringsverordening (EU) 2018/2066 over de monitoring en rapportage van broeikasgasemissies vervangt in artikel 19 'vijf verslagmaanden' door 'vijf verslagjaren'. De correctie geldt voor de tweede alinea van de leden 2, 3 en 4.",
+    "De rectificatie betreft Uitvoeringsverordening (EU) 2018/2066 over de monitoring en rapportage van broeikasgasemissies overeenkomstig Richtlijn 2003/87/EG. Die verordening geldt voor exploitanten van installaties onder het EU-ETS en voor de bevoegde autoriteiten. De formulering van artikel 19 wordt op drie plaatsen aangepast: de tweede alinea van lid 2, van lid 3 en van lid 4. Telkens wordt de termijn van 'vijf verslagmaanden' vervangen door 'vijf verslagjaren'. De termijn in deze bepalingen moet dus in jaren worden gelezen, niet in maanden. De rectificatie werd op 27 mei 2026 in het Publicatieblad bekendgemaakt en vermeldt geen afzonderlijke datum van inwerkingtreding of overgangsregeling."
+   ],
+   "fr": [
+    "Règlement 2018/2066 (monitoring SEQE) : à l'article 19, « cinq mois de déclaration » corrigé en « cinq années de déclaration »",
+    "Un rectificatif au règlement d'exécution (UE) 2018/2066 relatif à la surveillance et à la déclaration des émissions de gaz à effet de serre remplace, à l'article 19, « cinq mois de déclaration » par « cinq années de déclaration ». La correction vise le deuxième alinéa des paragraphes 2, 3 et 4.",
+    "Le rectificatif concerne le règlement d'exécution (UE) 2018/2066 relatif à la surveillance et à la déclaration des émissions de gaz à effet de serre au titre de la directive 2003/87/CE, applicable aux exploitants d'installations relevant du SEQE-UE et aux autorités compétentes. Il modifie le libellé de l'article 19 à trois endroits : le deuxième alinéa du paragraphe 2, du paragraphe 3 et du paragraphe 4. Dans chacun, le délai de « cinq mois de déclaration » (dans la version néerlandaise, « vijf verslagmaanden ») est remplacé par « cinq années de déclaration » (« vijf verslagjaren »). Le délai prévu par ces dispositions doit donc se lire en années et non en mois. Le rectificatif a été publié au Journal officiel le 27 mai 2026 et ne mentionne ni date d'entrée en vigueur distincte ni régime transitoire."
+   ],
+   "scope": "Rectificatie van Uitvoeringsverordening (EU) 2018/2066 – artikel 19, leden 2, 3 en 4, tweede alinea",
+   "dates": {
+    "published": "2026-05-27"
+   },
+   "u": [
+    [
+     "Rectificatie van Uitvoeringsverordening (EU) 2018/2066 van de Commissie van 19 december 2018 inzake de monitoring en rapportage van de emiss",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R2066R(09)"
+    ]
+   ],
+   "inbox": [
+    "eu:32018R2066R(09)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32024r1244r-02",
+   "d": "2026-05-20",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "environmental-safety"
+   ],
+   "h": "Corrigendum to Regulation 2024/1244: Annex II pollutant no 52 corrected from PFOS to PFHxS",
+   "a": "A corrigendum corrects the pollutant named in row 52 of Annex II to the Industrial Emissions Portal Regulation (EU) 2024/1244. The entry now reads perfluorohexane sulfonic acid (PFHxS) and its salts, instead of PFOS.",
+   "b": "The corrigendum concerns operators of industrial installations that report environmental data under Regulation (EU) 2024/1244, and the authorities that collect those data. It changes only one pollutant entry in Annex II, row 52, third column (\"Pollutant\"). The French version as published named perfluorohexane sulfonic acid (PFOS) and its salts. The corrected entry reads perfluorohexane sulfonic acid (PFHxS) and its salts. No other provision of the Regulation is touched. The corrigendum was published in the Official Journal on 20 May 2026 and does not state a separate date of application.",
+   "nl": [
+    "Rectificatie van Verordening 2024/1244: stof nr. 52 in bijlage II gewijzigd van PFOS in PFHxS",
+    "Een rectificatie verbetert de verontreinigende stof in rij 52 van bijlage II bij Verordening (EU) 2024/1244 over het industrieel emissieportaal. De vermelding luidt nu perfluorhexaansulfonzuur (PFHxS) en zouten ervan, in plaats van PFOS.",
+    "De rectificatie betreft exploitanten van industriële installaties die op grond van Verordening (EU) 2024/1244 milieugegevens rapporteren, en de autoriteiten die deze gegevens verzamelen. Alleen één vermelding van een verontreinigende stof in bijlage II, rij 52, derde kolom (\"Verontreinigende stof\"), wordt gewijzigd. In de bekendgemaakte Franse versie stond perfluorhexaansulfonzuur (PFOS) en zouten ervan. De verbeterde vermelding luidt perfluorhexaansulfonzuur (PFHxS) en zouten ervan. Geen enkele andere bepaling van de verordening wordt aangeraakt. De rectificatie werd op 20 mei 2026 in het Publicatieblad bekendgemaakt en vermeldt geen afzonderlijke datum van toepassing."
+   ],
+   "fr": [
+    "Rectificatif au règlement 2024/1244 : polluant n° 52 de l'annexe II corrigé de PFOS en PFHxS",
+    "Un rectificatif corrige le polluant mentionné à la ligne 52 de l'annexe II du règlement (UE) 2024/1244 sur le portail sur les émissions industrielles. La mention se lit désormais acide perfluorohexane sulfonique (PFHxS) et ses sels, et non plus PFOS.",
+    "Le rectificatif concerne les exploitants d'installations industrielles qui notifient des données environnementales en vertu du règlement (UE) 2024/1244, ainsi que les autorités qui collectent ces données. Il ne modifie qu'une seule mention de polluant, à l'annexe II, ligne 52, troisième colonne (« Polluant »). La version française publiée indiquait l'acide perfluorohexane sulfonique (PFOS) et ses sels. La mention corrigée se lit acide perfluorohexane sulfonique (PFHxS) et ses sels. Aucune autre disposition du règlement n'est touchée. Le rectificatif a été publié au Journal officiel le 20 mai 2026 et ne précise pas de date d'application distincte."
+   ],
+   "scope": "Règlement (UE) 2024/1244 (portail sur les émissions industrielles), annexe II, ligne n° 52, colonne « Polluant »",
+   "dates": {
+    "published": "2026-05-20"
+   },
+   "u": [
+    [
+     "Rectificatif au règlement (UE) 2024/1244 du Parlement européen et du Conseil du 24 avril 2024 concernant la notification des données environ",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1244R(02)"
+    ]
+   ],
+   "inbox": [
+    "eu:32024R1244R(02)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32026r0078r-02",
+   "d": "2026-05-19",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "environmental-safety"
+   ],
+   "h": "Corrigendum to Regulation 2026/78: body care products added to cosmetics entry 380 for children under 3",
+   "a": "A corrigendum corrects entry 380 in Annex III to the Cosmetics Regulation (EC) No 1223/2009, as added by Regulation (EU) 2026/78. Point f) of the product-type column now also covers body care products for children under 3.",
+   "b": "The correction concerns manufacturers, importers and responsible persons placing cosmetic products on the EU market, and the authorities supervising them. It affects only point f) of the 'type of product, body parts' column for entry 380 in Annex III to Regulation (EC) No 1223/2009. That point lists the products for children under 3: shower gels/bath products, hand-washing products, shampoos, conditioners, face and hand (skin) care products, lipsticks/lip balms and perfumes. The corrected wording now reads 'body, face and hand (skin) care products', so body care products are expressly included. The rest of Regulation (EU) 2026/78 is left unchanged. The corrigendum was published in the Official Journal on 19 May 2026. It does not state a separate date of entry into force.",
+   "nl": [
+    "Rectificatie van Verordening 2026/78: lichaamsverzorgingsproducten voor kinderen onder 3 jaar toegevoegd aan cosmetica-item 380",
+    "Een rectificatie corrigeert item 380 in bijlage III bij de Cosmeticaverordening (EG) nr. 1223/2009, zoals toegevoegd door Verordening (EU) 2026/78. Punt f) van de kolom productsoort omvat nu ook lichaamsverzorgingsproducten voor kinderen jonger dan 3 jaar.",
+    "De correctie betreft fabrikanten, importeurs en verantwoordelijke personen die cosmetische producten in de EU op de markt brengen, en de toezichthoudende autoriteiten. Ze heeft alleen betrekking op punt f) van de kolom 'productsoort, lichaamsdelen' bij item 380 in bijlage III bij Verordening (EG) nr. 1223/2009. Dat punt somt de producten voor kinderen jonger dan 3 jaar op: douchegels/badproducten, handwasproducten, shampoos, conditioners, verzorgingsproducten voor gezicht en handen (huid), lippenstiften/lippenbalsems en parfums. De gecorrigeerde tekst luidt 'verzorgingsproducten voor lichaam, gezicht en handen (huid)', zodat lichaamsverzorgingsproducten er uitdrukkelijk onder vallen. De rest van Verordening (EU) 2026/78 blijft ongewijzigd. De rectificatie is op 19 mei 2026 in het Publicatieblad verschenen. Een afzonderlijke datum van inwerkingtreding wordt niet vermeld."
+   ],
+   "fr": [
+    "Rectificatif au règlement 2026/78 : produits de soin pour le corps ajoutés à l'entrée 380 des produits cosmétiques pour enfants de moins de 3 ans",
+    "Un rectificatif corrige l'entrée 380 de l'annexe III du règlement (CE) n° 1223/2009 sur les produits cosmétiques, telle qu'ajoutée par le règlement (UE) 2026/78. Le point f) de la colonne type de produit couvre désormais aussi les produits de soin pour le corps destinés aux enfants de moins de 3 ans.",
+    "La correction concerne les fabricants, importateurs et personnes responsables qui mettent des produits cosmétiques sur le marché de l'UE, ainsi que les autorités de contrôle. Elle porte uniquement sur le point f) de la colonne « type de produit, parties du corps » de l'entrée 380 de l'annexe III du règlement (CE) n° 1223/2009. Ce point énumère les produits destinés aux enfants de moins de 3 ans : gels de douche/produits de bain, produits pour le lavage des mains, shampoings, après-shampoings, produits de soin pour le visage et les mains (peau), rouges à lèvres/baumes à lèvres et parfums. Le texte corrigé mentionne « produits de soin pour le corps, le visage et les mains (peau) », ce qui inclut expressément les produits de soin pour le corps. Le reste du règlement (UE) 2026/78 reste inchangé. Le rectificatif a été publié au Journal officiel le 19 mai 2026. Il ne précise pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Rectificatif au règlement (UE) 2026/78 : annexe, point 2, entrée 380 de l'annexe III du règlement (CE) n° 1223/2009, sixième colonne, point f)",
+   "dates": {
+    "published": "2026-05-19"
+   },
+   "u": [
+    [
+     "Rectificatif au règlement (UE) 2026/78 de la Commission du 12 janvier 2026 modifiant le règlement (CE) no 1223/2009 du Parlement européen et",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0078R(02)"
+    ]
+   ],
+   "inbox": [
+    "eu:32026R0078R(02)"
    ],
    "by": "claude-sonnet-5-5",
    "written": "2026-11-30"

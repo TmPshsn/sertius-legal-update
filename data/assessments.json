@@ -17716,7 +17716,8 @@
 ],
 "reason": "Corrects ECHA appeal board procedural rules under chemicals legislation.",
 "confidence": "medium",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32026r1782r-01"
 },
 "eu:32026D0022": {
 "v": 4,
@@ -18800,7 +18801,8 @@
 ],
 "reason": "Corrigendum to EU renewable energy auction implementing regulation.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32025r1176r-01"
 },
 "eu:52026PC0401": {
 "v": 4,
@@ -19743,7 +19745,8 @@
 ],
 "reason": "Corrigendum to REACH Annex XVII restriction on siloxanes D4 and D5.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32024r1328r-03"
 },
 "eu:32024R0399R(01)": {
 "v": 4,
@@ -21163,7 +21166,9 @@
 ],
 "reason": "Corrigendum to a directive that includes outdoor noise emission rules.",
 "confidence": "medium",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Purely linguistic correction of the Dutch wording of the transposition clause; the 28 November 2025 deadline and the obligations are unchanged."
 },
 "eu:32021R1139R(04)": {
 "v": 4,
@@ -22713,7 +22718,8 @@
 ],
 "reason": "Duplicate: Commission infringement on Industrial Emissions Directive transposition.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-62025cj0166"
 },
 "eu:62024CJ0888_SUM": {
 "v": 4,
@@ -25267,7 +25273,8 @@
 ],
 "reason": "Corrigendum to the amended Waste Framework Directive, which is a relevant act.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32025l1892r-02"
 },
 "eu:62024TJ0077_RES": {
 "v": 4,
@@ -26065,7 +26072,8 @@
 ],
 "reason": "Slag case may concern waste or substance status; title too vague.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-62024cj0754"
 },
 "eu:62024CJ0658": {
 "v": 4,
@@ -26285,7 +26293,8 @@
 ],
 "reason": "Same case as item 4 (Bloom v Commission) on habitat-protection fishing derogation.",
 "confidence": "medium",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-62024tj0659"
 },
 "eu:62024TJ0428": {
 "v": 4,
@@ -28461,7 +28470,8 @@
 ],
 "reason": "Infringement ruling on urban waste water treatment directive 91/271/EEC; water.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-62024cj0841"
 },
 "eu:62024CJ0837_RES": {
 "v": 4,
@@ -29848,7 +29858,8 @@
 ],
 "reason": "Corrigendum to the EU ETS greenhouse gas monitoring and reporting regulation.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32018r2066r-09"
 },
 "codex:1042058": {
 "v": 4,
@@ -30794,7 +30805,8 @@
 ],
 "reason": "Corrigendum to Waste Framework Directive amendment on EPR and waste.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"write_error": "missing b"
 },
 "eu:32019R0807R(01)": {
 "v": 4,
@@ -30805,7 +30817,9 @@
 ],
 "reason": "Corrigendum to renewable energy delegated rule on high ILUC-risk feedstocks.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Corrigendum to Dutch language version only; replaces 'grondstof' with 'basismateriaal' terminologically, with no change to obligations or scope."
 },
 "codex:1042048": {
 "v": 4,
@@ -31000,7 +31014,8 @@
 ],
 "reason": "Corrigendum to industrial emissions data reporting and portal regulation.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32024r1244r-02"
 },
 "codex:1042030": {
 "v": 4,
@@ -31036,7 +31051,8 @@
 ],
 "reason": "Corrigendum to cosmetics rules restricting CMR substances; chemical substance restriction.",
 "confidence": "medium",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32026r0078r-02"
 },
 "eu:32026D1190": {
 "v": 4,
@@ -89221,27 +89237,27 @@
 "relevant": 645,
 "not_relevant": 7121,
 "excluded_by_rule": 972,
-"this_run": 2,
+"this_run": 0,
 "api": {
-"calls": 1,
-"input_tokens": 1001,
-"output_tokens": 127,
-"usd": 0.0002
+"calls": 0,
+"input_tokens": 0,
+"output_tokens": 0,
+"usd": 0.0
 },
 "key_present": true,
 "updated": "2026-11-30",
 "rulings_to_rescreen": 0
 },
 "writer": {
-"this_run": 6,
-"found_not_relevant_on_reading": 8,
-"failed": 0,
-"waiting": 29,
+"this_run": 11,
+"found_not_relevant_on_reading": 2,
+"failed": 1,
+"waiting": 16,
 "api": {
 "calls": 14,
-"input_tokens": 139708,
-"output_tokens": 22890,
-"usd": 0.5083
+"input_tokens": 91548,
+"output_tokens": 35604,
+"usd": 0.5391
 },
 "updated": "2026-11-30"
 },
