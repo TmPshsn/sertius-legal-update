@@ -18,6 +18,7 @@ UA = "Mozilla/5.0 (compatible; SertiusLegalUpdate/1.0; +https://timpashuysen.git
 DELAY = 10
 SCOPE = "2026-01-01"   # rulings dated from here are all kept (unless a mere withdrawal); pipeline/assess.py qualifies them
 LAST_PAGE_GUESS = 1000
+RELIST_DAYS = 3
 NAME = re.compile(r"^(RVVB|HHC)\.(?:(UDN|S|A)\.)?(\d{2})(\d{2})\.(\d{4})(?:_\d+)?\.pdf$", re.I)
 MONTHS = {m: i + 1 for i, m in enumerate(
     "januari februari maart april mei juni juli augustus september oktober november december".split())}
@@ -60,6 +61,7 @@ def walk_list(idx, deadline):
         names = [n for _, n in links if NAME.match(n) or re.match(r"^[A-Z]", n)]
         if not links or not names or st["page"] > LAST_PAGE_GUESS:
             st["done"] = True
+            st["walked_at"] = time.time()
             break
         hits = [(u, n) for u, n in links if recent(n)]
         if hits and st["jump"]:
@@ -141,13 +143,15 @@ def main():
     ap.add_argument("--minutes", type=float, default=9)
     deadline = time.time() + ap.parse_args().minutes * 60 - 45
     idx = json.loads(INDEX.read_text("utf-8")) if INDEX.exists() else {"rulings": {}}
-    # rulings from RVVB.2627.0166 on are read by the digest stage itself
+    # The list is walked again every few days, so that new rulings are found: names already known are kept.
+    st = idx.setdefault("list", {"page": 0, "jump": 0, "done": False})
+    if st.get("done") and time.time() - st.get("walked_at", 0) > RELIST_DAYS * 86400:
+        st.update({"page": 0, "jump": 0, "done": False, "walk": 0})
     done = walk_list(idx, deadline)
-    for n in list(idx["rulings"]):
-        m = NAME.match(n)
-        if m and m.group(1).upper() == "RVVB" and not m.group(2) and (m.group(3), m.group(5)) >= ("26", "0166"):
-            idx["rulings"][n].setdefault("kept", 0)
-            idx["rulings"][n].setdefault("why", "read by the digest stage")
+    for r in idx["rulings"].values():          # an earlier arrangement left the newest rulings to another step, which no longer exists
+        if r.get("why") == "read by the digest stage":
+            r.pop("kept", None)
+            r.pop("why", None)
     finished = done and fetch_rulings(idx, deadline)
     rs = idx["rulings"].values()
     idx["summary"] = {"names": len(idx["rulings"]), "read": sum("kept" in r for r in rs), "kept": sum(r.get("kept", 0) for r in rs),

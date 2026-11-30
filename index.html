@@ -199,6 +199,7 @@ header.site .langs button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .flag{display:inline-flex;align-self:center;vertical-align:middle;line-height:0}
 .flag img{height:18px !important;width:27px !important}
 .flag img{width:24px;height:16px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);display:block}
+.also{font-size:13px;color:var(--muted,#5b6770);margin:2px 0 6px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 18px;margin:6px 0 16px;padding:12px 14px;background:var(--sky-20);border-radius:8px;font-size:14px}
 .facts b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
 </style>
@@ -415,6 +416,7 @@ var ITEMS = [
  b:"Member states must set up soil districts and soil units, monitor soil health against common descriptors, and take a risk-based approach to contaminated sites. The directive sets no uniform EU thresholds for contamination. Flemish, Brussels and Walloon soil legislation will each have to be aligned, which is the backdrop to several 2026 items here, including the Flemish guide-value amendment and the Walloon soil index.",
  u:[["European Commission","https://environment.ec.europa.eu/topics/soil-health/soil-monitoring-law_en"],["EUR-Lex","https://eur-lex.europa.eu/eli/dir/2025/2360"]]}
 ];
+
 
 
 
@@ -689,6 +691,23 @@ function loadSources(){ function upd(){ var e = document.getElementById("edlist"
   fetch("data/sources.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){ if (d && d.sources) { EDSRC = d.sources; upd(); } }).catch(function(){});
   fetch("data/editorial.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){ if (d) { EDIDX = d; upd(); } }).catch(function(){}); }
 var QUAL = null;
+var GL = {en:{also:"Same point of law applied in", n:"+{n} rulings on the same point"}, nl:{also:"Zelfde rechtspunt toegepast in", n:"+{n} uitspraken over hetzelfde rechtspunt"}, fr:{also:"Même point de droit appliqué dans", n:"+{n} décisions sur le même point"}};
+function alsoHTML(it){ if (!it.also || !it.also.length) return ""; return '<h3>'+GL[state.lang].also+'</h3><ul>'+it.also.map(function(m){ return '<li><a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.ref)+'</a> · '+fmt(m.d)+'</li>'; }).join("")+'</ul>'; }
+function alsoTag(it){ return it.also && it.also.length ? '<p class="also">'+GL[state.lang].n.replace("{n}", it.also.length)+'</p>' : ""; }
+// rulings that decide the same point of law are shown once: the leading ruling, with the others listed under it
+function applyGroups(g){
+  if (!g || !g.groups) return;
+  var by = {}; ITEMS.forEach(function(it){ (it.inbox || []).forEach(function(id){ by[id] = it; }); });
+  var drop = {};
+  g.groups.forEach(function(gr){
+    var have = (gr.members || []).filter(function(m){ return by[m.id]; });
+    if (!have.length || (gr.members || []).length < 2) return;
+    var lead = by[have[0].id];
+    lead.also = gr.members.filter(function(m){ return m.id !== have[0].id; });
+    have.slice(1).forEach(function(m){ if (by[m.id] !== lead) drop[by[m.id].id] = 1; });
+  });
+  for (var i = ITEMS.length - 1; i >= 0; i--) if (drop[ITEMS[i].id]) ITEMS.splice(i, 1);
+}
 var DL = {en:{scope:"Scope",adopted:"Adopted",published:"Published",in_force:"In force"}, nl:{scope:"Scope",adopted:"Afkondiging",published:"Publicatie",in_force:"Inwerkingtreding"}, fr:{scope:"Objet",adopted:"Promulgation",published:"Publication",in_force:"Entrée en vigueur"}};
 function factsHTML(it){ var d = DL[state.lang], o = []; if (it.scope) o.push('<div><b>'+d.scope+'</b><span>'+esc(it.scope)+'</span></div>');
   ["adopted","published","in_force"].forEach(function(k){ if (it.dates && it.dates[k]) o.push('<div><b>'+d[k]+'</b><span>'+fmt(it.dates[k])+'</span></div>'); });
@@ -745,7 +764,7 @@ function itemHTML(it){
   if (state.len === "micro")
     return '<article class="item micro"><div class="date">'+parseInt(p[2],10)+' '+m3+' '+p[0]+'</div><div><span class="tags">'+tags(it,false)+'</span><h3><a href="#'+it.id+'">'+esc(x.h)+'</a></h3></div></article>';
   return '<article class="item"><div class="date"><b>'+parseInt(p[2],10)+'</b><span>'+m3+' '+p[0]+'</span></div><div>'+
-    '<div class="tags">'+tags(it,true)+'</div><h3><a href="#'+it.id+'">'+esc(x.h)+'</a></h3><p>'+esc(x.a)+'</p>'+
+    '<div class="tags">'+tags(it,true)+'</div><h3><a href="#'+it.id+'">'+esc(x.h)+'</a></h3><p>'+esc(x.a)+'</p>'+alsoTag(it)+
     (state.len === "long" ? '<div class="long"><p>'+esc(x.b)+'</p>'+srcLine(it)+'</div>'
       : '<div class="rowact"><a class="linkbtn" href="#'+it.id+'">'+T().more+'</a></div>')+
     '</div></article>';
@@ -789,7 +808,7 @@ function viewItem(it){
   var x = tx(it);
   return '<main><div class="panel detail"><a class="linkbtn" href="#'+(state.topic||"latest")+'">'+T().back+'</a>'+
   '<div class="tags">'+tags(it,true)+'</div><h2>'+esc(x.h)+'</h2><p class="when">'+fmt(it.d)+' · '+it.k.map(function(k){return esc(T().topics[k][0]);}).join(", ")+'</p>'+
-  factsHTML(it)+'<p class="lead">'+esc(x.a)+'</p><p>'+esc(x.b)+'</p>'+(function(){ var sp = split(it); return (sp.o.length ? '<h3>'+XT().offH+'</h3><ul>'+sp.o.map(function(u){return '<li>'+aOff(u)+'</li>';}).join("")+'</ul>' : '')+(sp.c.length ? '<div class="combox"><h3>'+HAT+XT().comH+'</h3><div>'+sp.c.map(aCom).join("")+'</div></div>' : ''); })()+'</div></main>';
+  factsHTML(it)+'<p class="lead">'+esc(x.a)+'</p><p>'+esc(x.b)+'</p>'+alsoHTML(it)+(function(){ var sp = split(it); return (sp.o.length ? '<h3>'+XT().offH+'</h3><ul>'+sp.o.map(function(u){return '<li>'+aOff(u)+'</li>';}).join("")+'</ul>' : '')+(sp.c.length ? '<div class="combox"><h3>'+HAT+XT().comH+'</h3><div>'+sp.c.map(aCom).join("")+'</div></div>' : ''); })()+'</div></main>';
 }
 function ftitle(i){ var t = i.title || {}; return t[state.lang] || t.en || t.nl || t.fr || ""; }
 function fmatch(i){
@@ -842,6 +861,7 @@ function loadDigest(){
       for (var i = ITEMS.length - 1; i >= 0; i--) { var it = ITEMS[i];
         if (!(it.inbox && it.inbox.some(function(id){ return ok[id]; }))) ITEMS.splice(i, 1); }
       QUAL = q; render();
+      fetch("data/ruling-groups.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(g){ applyGroups(g); render(); }).catch(function(){});
     }).catch(function(){});
   }).catch(function(){}); } catch(e){}
 }
