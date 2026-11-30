@@ -621,36 +621,38 @@ def fetch_text(it):
 
 
 def eu_document(celex):
-    """The English text of an EU document from the Publications Office.
+    """The text of an EU document from the Publications Office: English, else Dutch, else French.
 
     The address answers with the document when one format fits the request and with HTTP 300 and a
     list of addresses when several do (usual for court judgments), so each format is asked for in
-    turn and, failing that, the first address in the list is followed."""
+    turn and, failing that, the first address in the list is followed. Corrigenda often exist in
+    some languages only, hence the other two languages."""
     url = "https://publications.europa.eu/resource/celex/" + urllib.parse.quote(celex)
     last = None
-    for accept in ("application/xhtml+xml", "text/html", "text/html, application/xhtml+xml;q=0.9"):
-        try:
-            _, raw = http(url, headers={"Accept": accept, "Accept-Language": "eng"}, timeout=60)
-            return raw
-        except urllib.error.HTTPError as e:
-            last = e
-            if e.code != 300:
-                if e.code in (404, 406):
-                    continue
-                raise
-            body = e.read().decode("utf-8", "replace")
-            links = re.findall(r'href="([^"]+)"', body) + re.findall(r"<(https?://[^>]+)>", e.headers.get("Link", "") or "")
-            links = [l.replace("&amp;", "&") for l in links if "publications.europa.eu" in l or l.startswith("/")]
-            # prefer a web-page format over PDF or Formex
-            links.sort(key=lambda l: 0 if re.search(r"xhtml|html", l, re.I) else (2 if re.search(r"pdf|fmx|xml$", l, re.I) else 1))
-            for l in links[:3]:
-                try:
-                    _, raw = http(urllib.parse.urljoin(url, l), headers={"Accept": "application/xhtml+xml, text/html", "Accept-Language": "eng"}, timeout=60)
-                    if not raw[:5].startswith(b"%PDF"):
-                        return raw
-                except urllib.error.HTTPError as e2:
-                    last = e2
-            last = ValueError("HTTP 300, no usable format; offered: " + re.sub(r"\s+", " ", body)[:160])
+    for lang in ("eng", "nld", "fra"):
+        for accept in ("application/xhtml+xml", "text/html", "text/html, application/xhtml+xml;q=0.9"):
+            try:
+                _, raw = http(url, headers={"Accept": accept, "Accept-Language": lang}, timeout=60)
+                return raw
+            except urllib.error.HTTPError as e:
+                last = e
+                if e.code != 300:
+                    if e.code in (404, 406):
+                        continue
+                    raise
+                body = e.read().decode("utf-8", "replace")
+                links = re.findall(r'href="([^"]+)"', body) + re.findall(r"<(https?://[^>]+)>", e.headers.get("Link", "") or "")
+                links = [l.replace("&amp;", "&") for l in links if "publications.europa.eu" in l or l.startswith("/")]
+                # prefer a web-page format over PDF or Formex
+                links.sort(key=lambda l: 0 if re.search(r"xhtml|html", l, re.I) else (2 if re.search(r"pdf|fmx|xml$", l, re.I) else 1))
+                for l in links[:3]:
+                    try:
+                        _, raw = http(urllib.parse.urljoin(url, l), headers={"Accept": "application/xhtml+xml, text/html", "Accept-Language": lang}, timeout=60)
+                        if not raw[:5].startswith(b"%PDF"):
+                            return raw
+                    except urllib.error.HTTPError as e2:
+                        last = e2
+                last = ValueError("HTTP 300, no usable format; offered: " + re.sub(r"\s+", " ", body)[:160])
     raise last or ValueError("no text format offered")
 
 
@@ -895,6 +897,10 @@ def save_texts(items, state, per_source=40, budget=240):
         state["text_v"] = TEXT_V
     t0 = time.time()
     res = {}
+    if state.get("text_eu_method") != 2:           # the way EU texts are fetched changed: try again those given up on
+        state["text_failed"] = [i for i in state.get("text_failed", []) if not i.startswith("eu:")]
+        state["text_tries"] = {k: v for k, v in state.get("text_tries", {}).items() if not k.startswith("eu:")}
+        state["text_eu_method"] = 2
     gave_up = set(state.get("text_failed", []))
     tries = state.setdefault("text_tries", {})      # failed attempts per item; after three it is left alone
     verdicts = load("assessments.json", {"items": {}}).get("items", {})
