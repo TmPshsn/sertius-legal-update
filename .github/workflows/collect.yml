@@ -54,7 +54,13 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Nightly collection $(date -u +%F)"
-          git pull --rebase -q origin main
+          # if another run has pushed data in the meantime, drop this run's data: the next run redoes it
+          if ! git pull --rebase -q origin main; then
+            git rebase --abort || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            echo "::warning::data from this run was dropped because another run had pushed first"
+            exit 0
+          fi
           git push -q origin HEAD:main
       - name: Run again while there is a backlog
         if: github.ref == 'refs/heads/main'
