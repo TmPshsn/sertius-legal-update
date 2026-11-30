@@ -90323,22 +90323,103 @@
 "reason": "Broadcasting rights for events of major public importance; media law.",
 "confidence": "high",
 "at": "2026-11-28"
+},
+"eu:32018L0957R(02)": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Corrigendum on posted workers; labour law, not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:52026PC0965": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Quantum technology ecosystem proposal; no environmental compliance content.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:32026R2646": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Combined Nomenclature tariff classification; customs matter.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:32026R2640": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Sandy ray fishing prohibition; fisheries quota measure.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:32026R2631": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Geographical indication registration for cheese; food product rules.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:32026R2630": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Geographical indication registration for meat product; food product rules.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:32026D2627": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Financial assistance to Hungary for defence; not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:32026D2577": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Security rules for EU classified information; not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"eu:32026D2591": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Australia participation in EU research programmes; not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
 }
 },
 "summary": {
 "scope_from": "2026-01-01",
-"in_scope": 8718,
-"assessed": 8718,
+"in_scope": 8727,
+"assessed": 8727,
 "waiting": 0,
 "relevant": 667,
-"not_relevant": 7725,
+"not_relevant": 7734,
 "excluded_by_rule": 326,
-"this_run": 0,
+"this_run": 9,
 "api": {
-"calls": 0,
-"input_tokens": 0,
-"output_tokens": 0,
-"usd": 0.0
+"calls": 1,
+"input_tokens": 2095,
+"output_tokens": 746,
+"usd": 0.0006
 },
 "key_present": true,
 "updated": "2026-11-30",
