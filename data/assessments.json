@@ -89103,37 +89103,80 @@
 "reason": "Court ruling on income tax provisions; tax law, not environmental.",
 "confidence": "high",
 "at": "2026-11-30"
+},
+"wallex:142782": {
+"v": 4,
+"verdict": "relevant",
+"by": "claude-haiku-5-5",
+"topics": [
+"permitting"
+],
+"reason": "Sets noise quota assessment and exemption procedure at Charleroi airport, a noise rule.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"wallex:142771": {
+"v": 4,
+"verdict": "relevant",
+"by": "claude-haiku-5-5",
+"topics": [
+"permitting",
+"environmental-law"
+],
+"reason": "Amends administrative sanctions for aircraft noise at Walloon airports, an enforcement rule.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"wallex:142722": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Organic production labelling annex; food and agriculture rules, not environmental compliance.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"wallex:142729": {
+"v": 4,
+"verdict": "relevant",
+"by": "claude-haiku-5-5",
+"topics": [
+"energy-climate"
+],
+"reason": "Recalculated kECO coefficients may be an energy-performance rule; title alone is vague.",
+"confidence": "low",
+"at": "2026-11-30"
 }
 },
 "summary": {
 "scope_from": "2026-01-01",
-"in_scope": 8732,
-"assessed": 8732,
+"in_scope": 8736,
+"assessed": 8736,
 "waiting": 0,
-"relevant": 642,
-"not_relevant": 7118,
+"relevant": 645,
+"not_relevant": 7119,
 "excluded_by_rule": 972,
-"this_run": 646,
+"this_run": 4,
 "api": {
-"calls": 0,
-"input_tokens": 0,
-"output_tokens": 0,
-"usd": 0.0
+"calls": 1,
+"input_tokens": 1125,
+"output_tokens": 960,
+"usd": 0.0006
 },
 "key_present": true,
 "updated": "2026-11-30",
 "rulings_to_rescreen": 0
 },
 "writer": {
-"this_run": 8,
-"found_not_relevant_on_reading": 4,
+"this_run": 0,
+"found_not_relevant_on_reading": 0,
 "failed": 0,
-"waiting": 54,
+"waiting": 57,
 "api": {
-"calls": 12,
-"input_tokens": 131635,
-"output_tokens": 33948,
-"usd": 0.6028
+"calls": 0,
+"input_tokens": 0,
+"output_tokens": 0,
+"usd": 0.0
 },
 "updated": "2026-11-30"
 },
