@@ -106,5 +106,7 @@
  "sb_rules": 4,
  "text_v": 6,
  "eu_wide": 1,
- "sb_next": "2026-11-30"
+ "sb_next": "2026-11-30",
+ "wallex_turn": 1,
+ "text_tries": {}
 }
