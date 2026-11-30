@@ -167,7 +167,7 @@ def collect_gwh(state, items, cap=150):
             dm = re.search(r"van (\d{1,2}) (\w+) (%d)" % year, txt)
             date = "%d-%02d-%02d" % (year, NL_MONTHS.get(dm.group(2).lower(), 1), int(dm.group(1))) if dm else "%d-01-01" % year
             topics = classify(subject)
-            if state.get("text_v", 0) < 4 or (state.get("text_v", 0) < 5 and f.name.startswith("codex_")) or f.name.startswith("gwh_"):
+            if True:                              # every judgment is taken in; pipeline/assess.py qualifies it
                 title = {"nl": "Grondwettelijk Hof, arrest nr. %d/%d: %s" % (n, year, subject)}
                 try:
                     if not topics:
