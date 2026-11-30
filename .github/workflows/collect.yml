@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest main, not the commit that started the run: data may have been pushed since
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
