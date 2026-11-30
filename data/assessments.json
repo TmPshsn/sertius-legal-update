@@ -90404,22 +90404,67 @@
 "reason": "Australia participation in EU research programmes; not environmental.",
 "confidence": "high",
 "at": "2026-11-30"
+},
+"gwh:144/2026": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Court ruling on public access to administration and education budget decrees; not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"gwh:143/2026": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Court ruling on civil code filiation and family law questions; not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"gwh:142/2026": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Court ruling on income tax provisions; tax law, not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"gwh:141/2026": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Court ruling on aliens' residence and removal rules; immigration law, not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"gwh:140/2026": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Court ruling on income tax provisions; tax law, not environmental.",
+"confidence": "high",
+"at": "2026-11-30"
 }
 },
 "summary": {
 "scope_from": "2026-01-01",
-"in_scope": 8727,
-"assessed": 8727,
+"in_scope": 8732,
+"assessed": 8732,
 "waiting": 0,
 "relevant": 667,
-"not_relevant": 7734,
+"not_relevant": 7739,
 "excluded_by_rule": 326,
-"this_run": 9,
+"this_run": 5,
 "api": {
 "calls": 1,
-"input_tokens": 2095,
-"output_tokens": 746,
-"usd": 0.0006
+"input_tokens": 1612,
+"output_tokens": 337,
+"usd": 0.0003
 },
 "key_present": true,
 "updated": "2026-11-30",
