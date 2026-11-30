@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:27:21Z",
+ "updated": "2026-11-30T21:45:31Z",
  "items": [
   {
    "id": "d-eu-32026r1703",
@@ -45711,6 +45711,170 @@
    ],
    "inbox": [
     "eu:32024R1834R(02)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-wallex-143125",
+   "d": "2026-11-10",
+   "j": [
+    "WAL"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "Wallonia corrects error: Renopack paragraphs of Art. 36 of the 31 March 2025 ministerial order repealed, effective 14 Feb 2025",
+   "a": "A Walloon ministerial order repeals the third and fourth paragraphs of Article 36 of the ministerial order of 31 March 2025 on the home audit and energy-saving renovation premium scheme. It corrects a material error in the order of 24 September 2026 and takes effect retroactively on 14 February 2025.",
+   "b": "The order concerns the Walloon premium scheme for home audits and energy-saving investments and renovation, as implemented by the ministerial orders of 27 May 2019, 29 June 2023 and 31 March 2025. The ministerial order of 24 September 2026 was meant to repeal the Renopack provisions of the 31 March 2025 order, because they do not belong in a ministerial order. The repeal of the third and fourth paragraphs of Article 36 was in the draft submitted to the Council of State but was left out of the adopted order through a material error. This order now repeals those two paragraphs. It takes effect on 14 February 2025, the date from which the corrected order applies. The preamble states that this retroactivity affects neither the acquired rights of beneficiaries nor legal certainty. The order is dated 10 November 2026 and was published in the Moniteur belge of 23 November 2026.",
+   "nl": [
+    "Wallonië corrigeert materiële fout: Renopack-leden van art. 36 van het ministerieel besluit van 31 maart 2025 opgeheven, met ingang van 14 februari 2025",
+    "Een Waals ministerieel besluit heft het derde en vierde lid van artikel 36 van het ministerieel besluit van 31 maart 2025 over het premiestelsel voor woningaudit en energiebesparende renovatie op. Het corrigeert een materiële fout in het besluit van 24 september 2026 en werkt terug tot 14 februari 2025.",
+    "Het besluit betreft het Waalse premiestelsel voor woningaudits en energiebesparende investeringen en renovatie, uitgevoerd door de ministeriële besluiten van 27 mei 2019, 29 juni 2023 en 31 maart 2025. Het ministerieel besluit van 24 september 2026 moest de Renopack-bepalingen van het besluit van 31 maart 2025 opheffen, omdat die niet thuishoren in een ministerieel besluit. De opheffing van het derde en vierde lid van artikel 36 stond in het ontwerp dat aan de Raad van State werd voorgelegd, maar ontbrak in het aangenomen besluit door een materiële fout. Dit besluit heft die twee leden nu op. Het heeft uitwerking met ingang van 14 februari 2025, de datum vanaf wanneer het verbeterde besluit geldt. Volgens de aanhef doet die terugwerking geen afbreuk aan de verworven rechten van de begunstigden of aan de rechtszekerheid. Het besluit is gedateerd op 10 november 2026 en verscheen in het Belgisch Staatsblad van 23 november 2026."
+   ],
+   "fr": [
+    "La Wallonie corrige une erreur matérielle : alinéas Renopack de l'art. 36 de l'AM du 31 mars 2025 abrogés, avec effet au 14 février 2025",
+    "Un arrêté ministériel wallon abroge les alinéas 3 et 4 de l'article 36 de l'arrêté ministériel du 31 mars 2025 relatif au régime de primes pour l'audit et la rénovation énergétique des logements. Il corrige une erreur matérielle de l'arrêté du 24 septembre 2026 et rétroagit au 14 février 2025.",
+    "L'arrêté concerne le régime wallon de primes pour l'audit logement et les investissements économiseurs d'énergie et de rénovation, mis en oeuvre par les arrêtés ministériels du 27 mai 2019, du 29 juin 2023 et du 31 mars 2025. L'arrêté ministériel du 24 septembre 2026 devait abroger les dispositions relatives au Renopack de l'arrêté du 31 mars 2025, car elles ne relèvent pas d'un arrêté ministériel. L'abrogation des alinéas 3 et 4 de l'article 36 figurait dans le projet soumis au Conseil d'Etat, mais elle a été omise de l'arrêté adopté par suite d'une erreur matérielle. Le présent arrêté abroge désormais ces deux alinéas. Il produit ses effets le 14 février 2025, date à partir de laquelle s'applique l'arrêté corrigé. Selon le préambule, cette rétroactivité ne porte atteinte ni aux droits acquis des bénéficiaires ni à la sécurité juridique. L'arrêté est daté du 10 novembre 2026 et a été publié au Moniteur belge du 23 novembre 2026."
+   ],
+   "scope": "Arrêté ministériel du 10 novembre 2026 modifiant l'article 36 (alinéas 3 et 4) de l'arrêté ministériel du 31 mars 2025 – régime de primes audit et investissements économiseurs d'énergie, logement (Wallonie)",
+   "dates": {
+    "adopted": "2026-11-10",
+    "published": "2026-11-23",
+    "in_force": "2025-02-14"
+   },
+   "u": [
+    [
+     "Arrêté ministériel modifiant l'article 36 de l'arrêté ministériel du 31 mars 2025 modifiant l'arrêté ministériel du 29 juin 2023 modifiant l",
+     "https://wallex.wallonie.be/eli/arrete/2026/11/10/2026008538/2025/02/14"
+    ]
+   ],
+   "inbox": [
+    "wallex:143125"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-wallex-143026",
+   "d": "2026-10-23",
+   "j": [
+    "WAL"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "permitting"
+   ],
+   "h": "Hautes Fagnes: fire-zone closure narrowed, unaffected areas reopen, exemptions for defined groups",
+   "a": "A ministerial order replaces the 31 August 2026 closure of forests and nature reserves in the Hautes Fagnes with a smaller perimeter covering the compartments hit by the August 2026 fire. The closure applies until further notice and sets exemptions for defined categories of persons.",
+   "b": "The order affects the public and the operators, hunters, scientists and event organisers who work in the forests and nature reserves of the Verviers, Malmedy and Elsenborn cantonments. Public access is prohibited until further notice inside the perimeter shown on the annexed map, which covers the compartments wholly or partly burnt in the August 2026 fire. Paths forming or running along the outer boundary stay open, and areas not touched by the fire, notably in the Elsenborn cantonment, are reopened. The ban does not apply to emergency and public-safety services. It also does not apply to forestry and to securing, restoration, monitoring or management works carried out by or for the Nature and Forests Department (DNF). Scientific monitoring by DEMNA staff is exempt on simple notification to the head of cantonment. Holders of hunting rights and their guests are exempt for hunts outside the burnt perimeter. Activities held in the presence of a DNF officer, and those expressly authorised by the head of cantonment, are also exempt. Persons admitted must follow practices that prevent a renewed fire, and smoking or using any open-flame device is prohibited in all circumstances. The authorisations for exempt categories 2° to 6° can be suspended, amended or withdrawn at any time. The ban is signposted with the Forest Code sign or with the notices agreed in the provincial crisis committee. The order repeals the ministerial order of 31 August 2026 and took effect on the day of signature, 23 October 2026.",
+   "nl": [
+    "Hoge Venen: verbod op betreden beperkt tot brandzone, ontsloten gebieden heropend, uitzonderingen voor bepaalde groepen",
+    "Een ministerieel besluit vervangt het verbod van 31 augustus 2026 op het betreden van de bossen en natuurreservaten van de Hoge Venen door een kleinere perimeter rond de compartimenten die door de brand van augustus 2026 zijn getroffen. Het verbod geldt tot nader order en voorziet in uitzonderingen voor bepaalde categorieën van personen.",
+    "Het besluit treft het publiek en de uitbaters, jagers, wetenschappers en organisatoren van activiteiten in de bossen en natuurreservaten van de cantonnementen Verviers, Malmedy en Elsenborn. Het betreden door het publiek is verboden tot nader order binnen de perimeter op de bijgevoegde kaart, die de compartimenten omvat die geheel of gedeeltelijk door de brand van augustus 2026 zijn getroffen. De wegen die de buitengrens vormen of erlangs lopen, blijven open, en de gebieden die niet door de brand zijn getroffen, onder meer in het cantonnement Elsenborn, worden heropend. Het verbod geldt niet voor de hulp- en veiligheidsdiensten. Het geldt evenmin voor bosexploitatie en voor werken tot beveiliging, herstel, toezicht, beheer of heropbouw van het gebied die door of in opdracht van het Departement Natuur en Bossen (DNF) worden uitgevoerd. Wetenschappelijke monitoring door personeel van het DEMNA is vrijgesteld mits eenvoudige kennisgeving aan het hoofd van het cantonnement. Houders van jachtrecht en hun gasten zijn vrijgesteld voor jachtacties buiten de verbrande perimeter. Ook activiteiten in aanwezigheid van een DNF-ambtenaar en activiteiten die door het hoofd van het cantonnement uitdrukkelijk zijn toegestaan, zijn vrijgesteld. Toegelaten personen moeten de goede praktijken volgen om een nieuwe brand te voorkomen, en roken of het gebruik van een toestel met open vlam is in alle omstandigheden verboden. De toelatingen voor de categorieën 2° tot 6° kunnen op elk moment worden geschorst, gewijzigd of ingetrokken. Het verbod wordt aangekondigd met het bord van het Boswetboek of met de in het provinciaal crisiscomité overeengekomen affichering. Het besluit heft het ministerieel besluit van 31 augustus 2026 op en heeft uitwerking op de dag van de ondertekening, 23 oktober 2026."
+   ],
+   "fr": [
+    "Hautes Fagnes : interdiction limitée au périmètre incendié, secteurs épargnés rouverts, dérogations par catégories",
+    "Un arrêté ministériel remplace l'interdiction du 31 août 2026 de circuler dans les forêts et réserves naturelles des Hautes Fagnes par un périmètre réduit couvrant les compartiments touchés par l'incendie d'août 2026. L'interdiction vaut jusqu'à nouvel ordre et prévoit des exceptions pour certaines catégories de personnes.",
+    "L'arrêté concerne le public ainsi que les exploitants, chasseurs, scientifiques et organisateurs d'activités dans les forêts et réserves naturelles des cantonnements de Verviers, Malmedy et Elsenborn. La circulation du public est interdite jusqu'à nouvel ordre à l'intérieur du périmètre figurant sur la carte annexée, qui comprend les compartiments totalement ou partiellement parcourus par l'incendie d'août 2026. Les chemins qui forment la limite extérieure ou la longent restent ouverts, et les secteurs non touchés par l'incendie, notamment sur le cantonnement d'Elsenborn, sont rouverts. L'interdiction ne s'applique pas aux services de secours et aux autorités chargées de la sécurité publique. Elle ne vise pas non plus l'exploitation forestière ni les travaux de sécurisation, de restauration, de surveillance, de gestion ou de remise en état réalisés par le Département de la Nature et des Forêts (DNF) ou à sa demande et sous son contrôle. Le suivi scientifique par les agents du DEMNA est dispensé d'autorisation, sur simple notification au chef de cantonnement. Les titulaires de droit de chasse et leurs invités sont exemptés pour les actions de chasse en dehors du périmètre incendié. Sont aussi exemptées les activités organisées en présence d'un agent du DNF et celles expressément autorisées par le chef de cantonnement. Les personnes admises doivent adopter les bonnes pratiques pour prévenir une reprise de feu, et fumer ou utiliser tout dispositif à flamme vive est interdit en toutes circonstances. Les autorisations des catégories 2° à 6° peuvent être suspendues, modifiées ou retirées à tout moment. L'interdiction est signalée par le panneau du Code forestier ou par l'affichage convenu au sein du Comité de crise provincial. L'arrêté abroge l'arrêté ministériel du 31 août 2026 et produit ses effets le jour de sa signature, le 23 octobre 2026."
+   ],
+   "scope": "Arrêté ministériel du 23 octobre 2026 interdisant temporairement la circulation du public dans les forêts et réserves naturelles des Hautes Fagnes (cantonnements de Verviers, Malmedy et Elsenborn), art. 1 à 5",
+   "dates": {
+    "adopted": "2026-10-23",
+    "published": "2026-11-19",
+    "in_force": "2026-10-23"
+   },
+   "u": [
+    [
+     "Arrêté ministériel interdisant temporairement la circulation du public dans les forêts et réserves naturelles des Hautes Fagnes, sur une par",
+     "https://wallex.wallonie.be/eli/arrete/2026/10/23/2026008343/2026/10/23"
+    ]
+   ],
+   "inbox": [
+    "wallex:143026"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32009l0029r-07",
+   "d": "2026-01-21",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "ETS Directive Annex I: corrigendum replaces 'household waste' with 'municipal waste' in combustion exclusions",
+   "a": "A corrigendum to the Dutch text of Annex I to the EU ETS Directive replaces the wording 'huishoudelijk afval' with 'stedelijk afval' in two places. Both concern the exclusion of waste incineration units from the permit rule and from the combustion activity above 20 MW.",
+   "b": "The correction concerns operators of fuel combustion installations and the authorities issuing greenhouse gas emissions permits under the EU Emissions Trading System. It amends the Dutch text of Annex I to Directive 2003/87/EC, as inserted by Directive 2009/29/EC. In point 5, which requires all fuel combustion units to be covered by the permit once a capacity threshold of any listed activity is exceeded, the exception for units burning hazardous waste or 'household waste' now refers to 'municipal waste' (stedelijk afval). The same change is made in point 6, in the activity 'combustion of fuels in installations with a total rated thermal input exceeding 20 MW', where installations burning hazardous or municipal waste are excluded. The corrigendum was published in the Official Journal on 21 January 2026. It states no separate date of entry into force or transitional rules.",
+   "nl": [
+    "ETS-richtlijn, bijlage I: rectificatie vervangt 'huishoudelijk afval' door 'stedelijk afval' in de uitzonderingen voor verbranding",
+    "Een rectificatie van de Nederlandse tekst van bijlage I bij de ETS-richtlijn vervangt op twee plaatsen 'huishoudelijk afval' door 'stedelijk afval'. Beide betreffen de uitsluiting van afvalverbrandingseenheden uit de vergunningsregel en uit de verbrandingsactiviteit boven 20 MW.",
+    "De rectificatie betreft exploitanten van brandstofverbrandingsinstallaties en de autoriteiten die vergunningen voor broeikasgasemissie afgeven in het kader van het Europese emissiehandelssysteem. Ze wijzigt de Nederlandse tekst van bijlage I bij Richtlijn 2003/87/EG, zoals ingevoegd door Richtlijn 2009/29/EG. In punt 5, dat bepaalt dat alle eenheden waarin brandstoffen worden verbrand in de vergunning voor broeikasgasemissie worden opgenomen zodra de capaciteitsdrempel van een vermelde activiteit wordt overschreden, verwijst de uitzondering voor eenheden voor de verbranding van gevaarlijke afvalstoffen of 'huishoudelijk afval' nu naar 'stedelijk afval'. Dezelfde wijziging wordt doorgevoerd in punt 6, bij de activiteit 'verbranden van brandstof in installaties met een totaal nominaal thermisch ingangsvermogen van meer dan 20 MW', waarvan installaties voor het verbranden van gevaarlijke of stedelijke afvalstoffen zijn uitgesloten. De rectificatie is op 21 januari 2026 in het Publicatieblad verschenen. Ze vermeldt geen afzonderlijke datum van inwerkingtreding en geen overgangsregeling."
+   ],
+   "fr": [
+    "Directive SEQE, annexe I : un rectificatif remplace « déchets ménagers » par « déchets municipaux » dans les exclusions",
+    "Un rectificatif au texte néerlandais de l'annexe I de la directive SEQE remplace en deux endroits « huishoudelijk afval » (déchets ménagers) par « stedelijk afval » (déchets municipaux). Les deux passages concernent l'exclusion des unités d'incinération de déchets de la règle relative au permis et de l'activité de combustion supérieure à 20 MW.",
+    "Le rectificatif concerne les exploitants d'installations de combustion de combustibles et les autorités qui délivrent les permis d'émission de gaz à effet de serre dans le cadre du système européen d'échange de quotas d'émission. Il modifie le texte néerlandais de l'annexe I de la directive 2003/87/CE, telle qu'insérée par la directive 2009/29/CE. Au point 5, qui prévoit que toutes les unités de combustion de combustibles sont incluses dans le permis d'émission de gaz à effet de serre dès que le seuil de capacité d'une activité listée est dépassé, l'exception pour les unités d'incinération de déchets dangereux ou de « déchets ménagers » renvoie désormais aux « déchets municipaux » (stedelijk afval). La même modification est apportée au point 6, pour l'activité « combustion de combustibles dans des installations d'une puissance calorifique de combustion totale supérieure à 20 MW », dont les installations d'incinération de déchets dangereux ou municipaux sont exclues. Le rectificatif a été publié au Journal officiel le 21 janvier 2026. Il ne mentionne ni date d'entrée en vigueur distincte ni régime transitoire."
+   ],
+   "scope": "Richtlijn 2003/87/EG, bijlage I, punten 5 en 6 (zoals ingevoegd bij Richtlijn 2009/29/EG) – rectificatie van de Nederlandse tekst",
+   "dates": {
+    "published": "2026-01-21"
+   },
+   "u": [
+    [
+     "Rectificatie van Richtlijn 2009/29/EG van het Europees Parlement en de Raad van 23 april 2009 tot wijziging van Richtlijn 2003/87/EG teneind",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0029R(07)"
+    ]
+   ],
+   "inbox": [
+    "eu:32009L0029R(07)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32023l0959r-09",
+   "d": "2026-01-09",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "ETS Directive 2023/959 corrigendum: 'municipal waste' replaces 'household waste' in the Dutch text",
+   "a": "A corrigendum to the Dutch-language version of Directive (EU) 2023/959 replaces 'huishoudelijk afval' (household waste) with 'stedelijk afval' (municipal waste). The change affects recital 98 and the exclusion in the fuel-combustion activity in the Annex.",
+   "b": "The correction concerns operators of fuel-combustion installations above 20 MW total rated thermal input and operators of waste incinerators under the EU ETS. In the Dutch text of the Annex (point 1(c)(i), first row of the table), the exclusion for installations incinerating hazardous waste or 'huishoudelijk afval' now refers to 'stedelijk afval'. The same replacement is made in the second sentence of recital 98, on including municipal waste incinerators in the EU ETS. No other provisions are changed. The corrigendum was published in the Official Journal on 9 January 2026; it does not state a separate date of entry into force.",
+   "nl": [
+    "Rectificatie ETS-richtlijn 2023/959: 'stedelijk afval' vervangt 'huishoudelijk afval' in de Nederlandse tekst",
+    "Een rectificatie van de Nederlandse versie van Richtlijn (EU) 2023/959 vervangt 'huishoudelijk afval' door 'stedelijk afval'. De wijziging betreft overweging 98 en de uitsluiting in de bijlage bij de activiteit brandstofverbranding.",
+    "De rectificatie betreft exploitanten van brandstofverbrandingsinstallaties met een totaal nominaal thermisch ingangsvermogen van meer dan 20 MW en exploitanten van afvalverbrandingsinstallaties onder het EU-ETS. In de Nederlandse tekst van de bijlage (punt 1, c), i), eerste rij van de tabel) verwijst de uitsluiting voor installaties voor het verbranden van gevaarlijke afvalstoffen of 'huishoudelijk afval' nu naar 'stedelijk afval'. Dezelfde vervanging gebeurt in de tweede zin van overweging 98, over de opneming van verbrandingsinstallaties voor stedelijk afval in het EU-ETS. Andere bepalingen worden niet gewijzigd. De rectificatie is op 9 januari 2026 in het Publicatieblad verschenen; een aparte datum van inwerkingtreding wordt niet vermeld."
+   ],
+   "fr": [
+    "Rectificatif à la directive SEQE 2023/959 : « déchets municipaux » remplace « déchets ménagers » dans le texte néerlandais",
+    "Un rectificatif à la version néerlandaise de la directive (UE) 2023/959 remplace « huishoudelijk afval » (déchets ménagers) par « stedelijk afval » (déchets municipaux). Il concerne le considérant 98 et l'exclusion prévue dans l'annexe pour l'activité de combustion de combustibles.",
+    "Le rectificatif concerne les exploitants d'installations de combustion de combustibles d'une puissance thermique nominale totale supérieure à 20 MW et les exploitants d'installations d'incinération de déchets relevant du SEQE-UE. Dans le texte néerlandais de l'annexe (point 1, c), i), première ligne du tableau), l'exclusion des installations d'incinération de déchets dangereux ou de « huishoudelijk afval » vise désormais le « stedelijk afval ». Le même remplacement est opéré dans la deuxième phrase du considérant 98, relatif à l'inclusion des installations d'incinération de déchets municipaux dans le SEQE-UE. Aucune autre disposition n'est modifiée. Le rectificatif a été publié au Journal officiel le 9 janvier 2026 ; il ne mentionne pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Rectificatie van Richtlijn (EU) 2023/959: overweging 98 (tweede zin) en bijlage, punt 1, c), i), eerste rij van de tabel (Nederlandse versie)",
+   "dates": {
+    "published": "2026-01-09"
+   },
+   "u": [
+    [
+     "Rectificatie van Richtlijn (EU) 2023/959 van het Europees Parlement en de Raad van 10 mei 2023 tot wijziging van Richtlijn 2003/87/EG tot va",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0959R(09)"
+    ]
+   ],
+   "inbox": [
+    "eu:32023L0959R(09)"
    ],
    "by": "claude-sonnet-5-5",
    "written": "2026-11-30"
