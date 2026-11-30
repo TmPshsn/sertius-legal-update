@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:45:31Z",
+ "updated": "2026-11-30T22:00:01Z",
  "items": [
   {
    "id": "d-eu-32026r1703",
@@ -45875,6 +45875,48 @@
    ],
    "inbox": [
     "eu:32023L0959R(09)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-wallex-143192",
+   "d": "2026-11-12",
+   "j": [
+    "WAL"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "permitting"
+   ],
+   "h": "Wallonia corrects 2026 nitrogen derogation: Water Code art. R.223 no longer limited to grassland",
+   "a": "A Walloon Government decree deletes the words \"en prairie\" from the third paragraph of art. R.223 of the Water Code, which had been inserted by mistake by the decree of 10 September 2026. The derogation in R.223 therefore matches its intended scope.",
+   "b": "The decree concerns the 2026 derogation from the storage and spreading periods in arts. R.192 §1 4°, R.203 §4 and R.223 of the Water Code, and therefore the farmers and operators subject to those nitrogen management rules in Wallonia. It amends only the third paragraph of art. R.223, inserted by the decree of 10 September 2026, by deleting the words \"en prairie\". The Government states that these words were added by error and that the correction is needed so that the derogation covers its intended scope rather than grassland only. The decree takes effect retroactively on 1 August 2026 and ceases to be in force on 15 December 2026. It was adopted on 12 November 2026 and published in the Moniteur belge on 24 November 2026.",
+   "nl": [
+    "Wallonië corrigeert de stikstofafwijking 2026: art. R.223 Waterwetboek niet langer beperkt tot grasland",
+    "Een besluit van de Waalse Regering schrapt de woorden \"en prairie\" (op grasland) uit het derde lid van art. R.223 van het Waterwetboek. Die woorden waren per vergissing ingevoegd door het besluit van 10 september 2026. De afwijking in R.223 stemt zo overeen met het beoogde toepassingsgebied.",
+    "Het besluit betreft de afwijking voor 2026 op de opslag- en bemestingsperiodes van de artt. R.192 §1, 4°, R.203 §4 en R.223 van het Waterwetboek, en dus de landbouwers en exploitanten die in Wallonië onder deze regels voor stikstofbeheer vallen. Het wijzigt enkel het derde lid van art. R.223, ingevoegd bij het besluit van 10 september 2026, door de woorden \"en prairie\" te schrappen. Volgens de Regering waren die woorden per vergissing toegevoegd en moet de correctie ervoor zorgen dat de afwijking het beoogde toepassingsgebied dekt en niet alleen grasland. Het besluit heeft uitwerking met ingang van 1 augustus 2026 en houdt op van kracht te zijn op 15 december 2026. Het werd aangenomen op 12 november 2026 en gepubliceerd in het Belgisch Staatsblad op 24 november 2026."
+   ],
+   "fr": [
+    "Wallonie : correction de la dérogation azote 2026, l'art. R.223 du Code de l'Eau n'est plus limité aux prairies",
+    "Un arrêté du Gouvernement wallon supprime les mots « en prairie » à l'article R.223, alinéa 3, du Code de l'Eau, insérés par erreur par l'arrêté du 10 septembre 2026. La dérogation de l'article R.223 correspond ainsi au champ d'application voulu.",
+    "L'arrêté concerne la dérogation 2026 aux périodes de stockage et d'épandage prévues aux articles R.192, § 1er, 4°, R.203, § 4, et R.223 du Code de l'Eau, et donc les agriculteurs et exploitants soumis en Wallonie à ces règles de gestion de l'azote. Il ne modifie que l'alinéa 3 de l'article R.223, inséré par l'arrêté du 10 septembre 2026, en supprimant les mots « en prairie ». Le Gouvernement indique que ces mots ont été ajoutés par erreur et que la correction vise à ce que la dérogation couvre le champ d'application voulu, et non les seules prairies. L'arrêté produit ses effets le 1er août 2026 et cesse d'être en vigueur le 15 décembre 2026. Il a été adopté le 12 novembre 2026 et publié au Moniteur belge le 24 novembre 2026."
+   ],
+   "scope": "Code de l'Eau (Livre II du Code de l'Environnement), art. R.223, alinéa 3 : dérogation 2026 aux périodes de stockage et d'épandage (arrêté du GW du 10 septembre 2026)",
+   "dates": {
+    "adopted": "2026-11-12",
+    "published": "2026-11-24",
+    "in_force": "2026-08-01"
+   },
+   "u": [
+    [
+     "Arrêté du Gouvernement wallon modifiant le Livre II du Code de l'Environnement, constituant le Code de l'Eau, en ce qui concerne la gestion ",
+     "https://wallex.wallonie.be/eli/arrete/2026/11/12/2026008608/2026/08/01"
+    ]
+   ],
+   "inbox": [
+    "wallex:143192"
    ],
    "by": "claude-sonnet-5-5",
    "written": "2026-11-30"
