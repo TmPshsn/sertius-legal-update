@@ -2495,7 +2495,9 @@
 "topics": [],
 "reason": "Commission infringement case against Hungary; subject not stated in the title.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Infringement ruling on the independence of Hungary's rail regulator under Directive 2012/34; it concerns railway market regulation, not environmental obligations in Belgium."
 },
 "eu:62025CJ0528_RES": {
 "v": 4,
@@ -2802,7 +2804,9 @@
 "topics": [],
 "reason": "Title gives no subject matter; a court ruling that needs a check of its content.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "EU staff case on a temporary agent's contract; no environmental subject matter and no point of law relevant to environmental obligations in Belgium."
 },
 "eu:62025TJ0674": {
 "v": 4,
@@ -2919,7 +2923,9 @@
 "topics": [],
 "reason": "Case title gives no subject matter; needs a check of the text.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "EU civil service dispute over a Commission staff member's reinstatement; no environmental obligations in Belgium are changed or clarified."
 },
 "eu:62024TJ0141": {
 "v": 4,
@@ -4155,7 +4161,9 @@
 "topics": [],
 "reason": "Subject matter not stated in title; flagged for a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "EU civil-service case on health-insurance (RCAM) reimbursement of medical costs; no environmental obligations in Belgium are changed or clarified."
 },
 "eu:62025TJ0193": {
 "v": 4,
@@ -4164,7 +4172,9 @@
 "topics": [],
 "reason": "Subject matter not stated in title; flagged for a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "EU staff-law case on annual travel allowance for officials; no environmental obligations for companies, developers or authorities in Belgium."
 },
 "eu:62025TJ0175": {
 "v": 4,
@@ -4173,7 +4183,9 @@
 "topics": [],
 "reason": "Subject matter not stated in title; flagged for a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "EU staff-law dispute over travel allowance for officials; no change to environmental obligations in Belgium."
 },
 "eu:62025TJ0152": {
 "v": 4,
@@ -4182,7 +4194,9 @@
 "topics": [],
 "reason": "Subject matter not stated in title; flagged for a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Staff-law ruling on EU officials' annual travel allowance after the Dumitrescu judgment; it has no bearing on environmental obligations in Belgium."
 },
 "eu:62025TJ0136": {
 "v": 4,
@@ -4191,7 +4205,9 @@
 "topics": [],
 "reason": "Subject matter not stated in title; flagged for a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "EU staff-law case on civil servants' annual travel allowance; no change to environmental obligations for companies, developers or authorities in Belgium."
 },
 "eu:62025TJ0132": {
 "v": 4,
@@ -4200,7 +4216,9 @@
 "topics": [],
 "reason": "Subject matter not stated in title; flagged for a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Access-to-documents ruling under Regulation 1049/2001 on corporate tax code of conduct documents; no environmental obligations are changed or clarified."
 },
 "eu:62024TJ0523": {
 "v": 4,
@@ -5041,7 +5059,9 @@
 "topics": [],
 "reason": "Preliminary ruling from a German court; title too vague to classify.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Ruling on the European account preservation order and insolvency in third countries; a civil-procedure matter with no environmental obligations."
 },
 "eu:62024CJ0505": {
 "v": 4,
@@ -5383,7 +5403,8 @@
 "topics": [],
 "reason": "Title gives no subject; General Court case needs a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-62024tj0503"
 },
 "eu:62024TJ0355": {
 "v": 4,
@@ -5417,7 +5438,9 @@
 "topics": [],
 "reason": "Title gives no subject; General Court case needs a check.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Judgment on recovery of parliamentary assistance allowances from an MEP; it has no bearing on environmental obligations in Belgium."
 },
 "eu:32026R2133R(01)": {
 "v": 4,
@@ -88841,7 +88864,8 @@
 ],
 "reason": "Corrigendum to the Packaging and Packaging Waste Regulation, a relevant act.",
 "confidence": "high",
-"at": "2026-11-27"
+"at": "2026-11-27",
+"written": "d-eu-32025r0040r-08"
 },
 "eu:32026D2611": {
 "v": 4,
@@ -89113,7 +89137,8 @@
 ],
 "reason": "Sets noise quota assessment and exemption procedure at Charleroi airport, a noise rule.",
 "confidence": "high",
-"at": "2026-11-30"
+"at": "2026-11-30",
+"written": "d-wallex-142782"
 },
 "wallex:142771": {
 "v": 4,
@@ -89156,27 +89181,27 @@
 "relevant": 645,
 "not_relevant": 7119,
 "excluded_by_rule": 972,
-"this_run": 4,
+"this_run": 0,
 "api": {
-"calls": 1,
-"input_tokens": 1125,
-"output_tokens": 960,
-"usd": 0.0006
+"calls": 0,
+"input_tokens": 0,
+"output_tokens": 0,
+"usd": 0.0
 },
 "key_present": true,
 "updated": "2026-11-30",
 "rulings_to_rescreen": 0
 },
 "writer": {
-"this_run": 0,
-"found_not_relevant_on_reading": 0,
+"this_run": 3,
+"found_not_relevant_on_reading": 11,
 "failed": 0,
-"waiting": 57,
+"waiting": 43,
 "api": {
-"calls": 0,
-"input_tokens": 0,
-"output_tokens": 0,
-"usd": 0.0
+"calls": 14,
+"input_tokens": 195352,
+"output_tokens": 9952,
+"usd": 0.4902
 },
 "updated": "2026-11-30"
 },

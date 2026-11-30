@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:09:07Z",
+ "updated": "2026-11-30T20:39:33Z",
  "items": [
   {
    "id": "d-eu-32026r1703",
@@ -44418,6 +44418,128 @@
    ],
    "inbox": [
     "eu:52026PC0100"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32025r0040r-08",
+   "d": "2026-11-27",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "circular-products"
+   ],
+   "h": "PPWR corrigendum: Annex VIII point 1 now refers to a unique identification number of the packaging, not the product",
+   "a": "A corrigendum amends Annex VIII, point 1 of Regulation (EU) 2025/40 on packaging and packaging waste. The unique identification number field now refers to the packaging instead of the product.",
+   "b": "The corrigendum concerns Regulation (EU) 2025/40 on packaging and packaging waste and is relevant to operators who must complete the Annex VIII form. It corrects a single wording error on page 108, Annex VIII, point 1. The entry \"No … (unique identification number of the product)\" is replaced by \"No. … (unique identification number of the packaging)\". The change aligns the Annex with the subject of the Regulation, which is packaging. No other provision is amended. The corrigendum was published in the Official Journal on 27 November 2026 and does not state a separate date of entry into force.",
+   "nl": [
+    "PPWR-rectificatie: bijlage VIII, punt 1 verwijst naar een uniek identificatienummer van de verpakking, niet van het product",
+    "Een rectificatie wijzigt bijlage VIII, punt 1 van Verordening (EU) 2025/40 betreffende verpakkingen en verpakkingsafval. Het veld voor het unieke identificatienummer verwijst nu naar de verpakking in plaats van naar het product.",
+    "De rectificatie betreft Verordening (EU) 2025/40 betreffende verpakkingen en verpakkingsafval en is relevant voor marktdeelnemers die het formulier van bijlage VIII moeten invullen. Ze herstelt één verschrijving op bladzijde 108, bijlage VIII, punt 1. De vermelding \"Nr. … (uniek identificatienummer van het product)\" wordt vervangen door \"Nr. … (uniek identificatienummer van de verpakking)\". De wijziging brengt de bijlage in lijn met het onderwerp van de verordening, namelijk verpakkingen. Geen enkele andere bepaling wordt gewijzigd. De rectificatie is op 27 november 2026 in het Publicatieblad bekendgemaakt en vermeldt geen afzonderlijke datum van inwerkingtreding."
+   ],
+   "fr": [
+    "Rectificatif REUP : l'annexe VIII, point 1 vise un numéro d'identification unique de l'emballage et non du produit",
+    "Un rectificatif modifie l'annexe VIII, point 1 du règlement (UE) 2025/40 relatif aux emballages et aux déchets d'emballages. Le champ du numéro d'identification unique renvoie désormais à l'emballage et non plus au produit.",
+    "Le rectificatif concerne le règlement (UE) 2025/40 relatif aux emballages et aux déchets d'emballages et intéresse les opérateurs qui doivent remplir le formulaire de l'annexe VIII. Il corrige une seule erreur de rédaction à la page 108, annexe VIII, point 1. La mention « N° … (numéro d'identification unique du produit) » est remplacée par « N° … (numéro d'identification unique de l'emballage) ». La modification aligne l'annexe sur l'objet du règlement, à savoir les emballages. Aucune autre disposition n'est modifiée. Le rectificatif a été publié au Journal officiel le 27 novembre 2026 et ne mentionne pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Rectificatie van Verordening (EU) 2025/40 (verpakkingen en verpakkingsafval), bijlage VIII, punt 1",
+   "dates": {
+    "published": "2026-11-27"
+   },
+   "u": [
+    [
+     "Rectificatie van Verordening (EU) 2025/40 van het Europees Parlement en de Raad van 19 december 2024 betreffende verpakkingen en verpakkings",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0040R(08)"
+    ]
+   ],
+   "inbox": [
+    "eu:32025R0040R(08)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62024tj0503",
+   "d": "2026-11-04",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "environmental-law"
+   ],
+   "h": "General Court dismisses challenge to glyphosate renewal and restates limits of Aarhus internal review",
+   "a": "The General Court rejected an NGO's action against the Commission's refusal to carry out an internal review of the glyphosate renewal (Implementing Regulation 2023/2660). It confirmed that a review request must be specific and that the court action cannot rely on new evidence, and that the precautionary principle does not require proof of zero risk.",
+   "b": "The judgment concerns NGOs that use the internal review procedure of the Aarhus Regulation (1367/2006), the Commission as risk manager under the Plant Protection Products Regulation (1107/2009), and approval holders. The Court recalls that the arguments and evidence put to it must already appear in the review request, so that the Commission could answer them. A mere elaboration of an argument already raised is allowed, but studies cited for the first time in court are inadmissible. Only pleas aimed at errors in the review decision are admissible, not pleas aimed at the underlying act. The Commission has a wide discretion, which the Court reviews only for procedural rules, factual accuracy and manifest error. The Commission is not required to ensure the absence of all risk, but must manage risks identified in a scientific assessment that is as complete as possible. The applicant identified no harmful effect other than carcinogenicity and gave no precise grounds in its review request on the animal species used in testing, so the Commission's general reply was not faulted. The action was dismissed as partly inadmissible and partly unfounded, including the consequential claim against Regulation 2023/2660, which renews the glyphosate approval until 15 December 2033. The judgment is dated 4 November 2026; the review decision dates from 26 June 2024. The applicant bears its own costs and those of the Commission.",
+   "nl": [
+    "Gerecht verwerpt beroep tegen hernieuwing van glyfosaat en herhaalt grenzen van de interne herziening onder Aarhus",
+    "Het Gerecht heeft het beroep van een ngo verworpen tegen de weigering van de Commissie om de hernieuwing van glyfosaat (Uitvoeringsverordening 2023/2660) intern te herzien. Het bevestigt dat een verzoek om interne herziening concreet moet zijn en dat in het beroep geen nieuw bewijs kan worden ingebracht, en dat het voorzorgsbeginsel geen bewijs van afwezigheid van elk risico vereist.",
+    "Het arrest betreft ngo's die de procedure van interne herziening van de Aarhusverordening (1367/2006) gebruiken, de Commissie als risicobeheerder onder de Verordening gewasbeschermingsmiddelen (1107/2009) en houders van goedkeuringen. Het Gerecht herinnert eraan dat de argumenten en het bewijs die voor het Gerecht worden aangevoerd reeds in het verzoek om herziening moeten voorkomen, zodat de Commissie erop kon antwoorden. Een loutere uitbreiding van een reeds aangevoerd argument is toegelaten, maar studies die voor het eerst voor het Gerecht worden aangehaald zijn niet-ontvankelijk. Alleen middelen gericht tegen fouten in de herzieningsbeslissing zijn ontvankelijk, niet middelen gericht tegen de onderliggende handeling. De Commissie beschikt over een ruime beoordelingsmarge, die het Gerecht slechts toetst op procedureregels, feitelijke juistheid en kennelijke beoordelingsfouten. De Commissie hoeft niet elk risico uit te sluiten, maar moet risico's beheren die zijn vastgesteld in een zo volledig mogelijke wetenschappelijke beoordeling. De verzoeker noemde geen andere schadelijke effecten dan carcinogeniteit en voerde in zijn verzoek om herziening geen precieze gronden aan over de gebruikte proefdiersoorten, zodat het algemene antwoord van de Commissie niet werd afgekeurd. Het beroep werd deels niet-ontvankelijk en deels ongegrond verklaard, ook wat de verzoeken tegen Verordening 2023/2660 betreft, die de goedkeuring van glyfosaat hernieuwt tot 15 december 2033. Het arrest is van 4 november 2026; de herzieningsbeslissing dateert van 26 juni 2024. De verzoeker draagt zijn eigen kosten en die van de Commissie."
+   ],
+   "fr": [
+    "Le Tribunal rejette le recours contre le renouvellement du glyphosate et rappelle les limites du réexamen interne d'Aarhus",
+    "Le Tribunal a rejeté le recours d'une ONG contre le refus de la Commission de réexaminer le renouvellement du glyphosate (règlement d'exécution 2023/2660). Il confirme qu'une demande de réexamen interne doit être précise et que le recours ne peut invoquer de nouveaux éléments de preuve, et que le principe de précaution n'exige pas la preuve de l'absence de tout risque.",
+    "L'arrêt concerne les ONG recourant à la procédure de réexamen interne du règlement Aarhus (1367/2006), la Commission en tant que gestionnaire des risques au titre du règlement sur les produits phytopharmaceutiques (1107/2009) et les titulaires d'approbations. Le Tribunal rappelle que les arguments et les preuves présentés devant lui doivent figurer dans la demande de réexamen, afin que la Commission ait pu y répondre. La simple ampliation d'un argument déjà soulevé est admise, mais les études citées pour la première fois devant le Tribunal sont irrecevables. Seuls sont recevables les moyens visant des erreurs entachant la décision de réexamen, et non ceux visant l'acte sous-jacent. La Commission dispose d'un large pouvoir d'appréciation, que le Tribunal contrôle uniquement quant aux règles de procédure, à l'exactitude matérielle des faits et à l'erreur manifeste d'appréciation. La Commission n'est pas tenue de s'assurer de l'absence de tout risque, mais doit gérer les risques identifiés lors d'une évaluation scientifique aussi exhaustive que possible. La requérante n'a identifié aucun effet nocif autre que la cancérogénicité et n'a pas présenté, dans sa demande de réexamen, de motifs précis sur les espèces animales utilisées pour les essais ; la réponse générale de la Commission n'a donc pas été censurée. Le recours a été rejeté comme partiellement irrecevable et partiellement non fondé, y compris la demande visant par voie de conséquence le règlement d'exécution 2023/2660, qui renouvelle l'approbation du glyphosate jusqu'au 15 décembre 2033. L'arrêt date du 4 novembre 2026 ; la décision de réexamen date du 26 juin 2024. La requérante supporte ses propres dépens et ceux de la Commission."
+   ],
+   "scope": "Arrêt du Tribunal (T-503/24) : règlement (CE) n° 1367/2006, art. 10 et 12 (réexamen interne) ; règlement (CE) n° 1107/2009 (principe de précaution, art. 8 et 33) ; règlement d'exécution (UE) 2023/2660 (glyphosate)",
+   "dates": {
+    "adopted": "2026-11-04"
+   },
+   "u": [
+    [
+     "Judgment of the General Court (Third Chamber) of 4 November 2026.#Antidote Europe v European Commission.#Case T-503/24.",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0503"
+    ]
+   ],
+   "inbox": [
+    "eu:62024TJ0503"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-wallex-142782",
+   "d": "2026-10-22",
+   "j": [
+    "WAL"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "permitting"
+   ],
+   "h": "Wallonia sets noise-quota monitoring, review and exemption rules for Charleroi airport",
+   "a": "A Walloon Government decree sets out how the global noise quota (QC global) at Charleroi airport is allocated, monitored monthly, reviewed every three years and suspended in exceptional situations. It also creates a monitoring committee.",
+   "b": "The decree applies to airport users at Charleroi, the airport operator, the airport commander and the Walloon authorities, and implements Article 1 bis of the Decree of 23 June 1994. Each user receives the global quota for a calendar year, capped at QCmax = X/22 x 3500 points, where X is its average number of based aircraft. The operator follows consumption monthly: by the 7th of each month it estimates based aircraft from flight schedules and checks the previous month's actual figure. Any positive or negative balance carries over to the next month, the user is warned directly if its effective monthly points fall below a carried-over negative balance, and the operator notifies the user and the monitoring committee. The airport commander ensures that no user consumes more points than it is entitled to. The six-member committee meets once a year and reports annually to the Government with an analysis of each user's consumption and a projection for the coming year. The Government evaluates the global quota and the per-movement quotas (QM) every three years, taking technological developments into account, and decides whether to keep or lower them; if it lowers them, each user's QCmax is adjusted. On a proposal of the Minister, the Government may exempt users from point consumption for a fixed period, with possible retroactive effect, in three situations: geopolitical disruption, air traffic control constraints managed by Eurocontrol, or a major disaster disrupting air traffic. The decree was adopted on 22 October 2026, published in the Moniteur belge on 9 November 2026 and in force from 19 November 2026.",
+   "nl": [
+    "Wallonië legt regels vast voor opvolging, evaluatie en vrijstelling van geluidsquota op luchthaven Charleroi",
+    "Een besluit van de Waalse Regering bepaalt hoe het globale geluidsquotum (QC global) op de luchthaven van Charleroi wordt toegekend, maandelijks opgevolgd, om de drie jaar geëvalueerd en in uitzonderlijke situaties opgeschort. Het besluit richt ook een opvolgingscomité op.",
+    "Het besluit geldt voor de luchthavengebruikers in Charleroi, de luchthavenexploitant, de luchthavencommandant en de Waalse overheid, en voert artikel 1 bis van het decreet van 23 juni 1994 uit. Elke gebruiker krijgt het globale quotum voor een kalenderjaar, begrensd tot QCmax = X/22 x 3500 punten, waarbij X het gemiddelde aantal gestationeerde vliegtuigen van de gebruiker is. De exploitant volgt het verbruik maandelijks op: uiterlijk op de 7e van elke maand raamt hij het aantal gestationeerde vliegtuigen op basis van de vluchtplanningen en controleert hij het werkelijke aantal van de vorige maand. Een positief of negatief saldo wordt naar de volgende maand overgedragen, de gebruiker wordt rechtstreeks gewaarschuwd wanneer zijn effectieve maandelijkse punten lager liggen dan een overgedragen negatief saldo, en de exploitant brengt de gebruiker en het opvolgingscomité op de hoogte. De luchthavencommandant ziet erop toe dat geen enkele gebruiker meer punten verbruikt dan waarop hij recht heeft. Het comité, met zes leden, vergadert eenmaal per jaar en brengt jaarlijks verslag uit aan de Regering, met een analyse van het verbruik per gebruiker en een projectie voor het komende jaar. De Regering evalueert het globale quotum en de quota per beweging (QM) om de drie jaar, rekening houdend met technologische ontwikkelingen, en beslist of ze behouden of verlaagd worden; bij een verlaging wordt de QCmax van elke gebruiker aangepast. Op voorstel van de Minister kan de Regering gebruikers voor een bepaalde duur vrijstellen van het verbruik van punten, eventueel met terugwerkende kracht, in drie situaties: geopolitieke verstoring, beperkingen van de luchtverkeersleiding onder Eurocontrol of een grote ramp die het luchtverkeer verstoort. Het besluit werd aangenomen op 22 oktober 2026, bekendgemaakt in het Belgisch Staatsblad op 9 november 2026 en is van kracht sinds 19 november 2026."
+   ],
+   "fr": [
+    "La Wallonie fixe le suivi, l'évaluation et l'exemption des quotas de bruit à l'aéroport de Charleroi",
+    "Un arrêté du Gouvernement wallon détermine comment le quota global de bruit (QC global) est octroyé à l'aéroport de Charleroi, suivi mensuellement, évalué tous les trois ans et suspendu dans des situations exceptionnelles. Il institue aussi un comité de suivi.",
+    "L'arrêté s'applique aux usagers de l'aéroport de Charleroi, à l'exploitant, au commandant de l'aéroport et aux autorités wallonnes, et met en oeuvre l'article 1er bis du décret du 23 juin 1994. Chaque usager reçoit le QC global pour une année civile, plafonné à QCmax = X/22 x 3500 points, X étant le nombre moyen d'avions basés de l'usager. L'exploitant suit la consommation chaque mois : au plus tard le 7 de chaque mois, il estime le nombre d'avions basés sur la base des plannings de vols et vérifie le nombre réel du mois précédent. Un solde positif ou négatif est reporté sur le mois suivant, l'usager est directement averti si ses points effectifs du mois sont inférieurs à un solde négatif reporté, et l'exploitant notifie l'usager et le comité de suivi. Le commandant de l'aéroport veille à ce qu'aucun usager ne consomme plus de points que ceux auxquels il a droit. Le comité, composé de six membres, se réunit une fois par an et remet chaque année au Gouvernement un rapport comportant l'analyse de la consommation de chaque usager et une projection pour l'année à venir. Le Gouvernement évalue le QC global et les quotas par mouvement (QM) tous les trois ans, en tenant compte des évolutions technologiques, et décide de les maintenir ou de les baisser ; en cas de baisse, le QCmax de chaque usager est adapté. Sur proposition de la Ministre, le Gouvernement peut exempter les usagers de la consommation de points pour une durée déterminée, avec effet rétroactif possible, dans trois situations : dysfonctionnement géopolitique, contraintes du contrôle aérien géré par Eurocontrol ou catastrophe majeure perturbant le trafic aérien. L'arrêté a été adopté le 22 octobre 2026, publié au Moniteur belge le 9 novembre 2026 et est en vigueur depuis le 19 novembre 2026."
+   ],
+   "scope": "Arrêté du Gouvernement wallon du 22 octobre 2026, articles 1 à 7 (quotas de bruit à l'aéroport de Charleroi, décret du 23 juin 1994, art. 1er bis)",
+   "dates": {
+    "adopted": "2026-10-22",
+    "published": "2026-11-09",
+    "in_force": "2026-11-19"
+   },
+   "u": [
+    [
+     "Arrêté du Gouvernement wallon déterminant la procédure d'évaluation et les modalités d'exemption des quotas de bruit à l'aéroport de Charler",
+     "https://wallex.wallonie.be/eli/arrete/2026/10/22/2026008122/2026/11/19"
+    ]
+   ],
+   "inbox": [
+    "wallex:142782"
    ],
    "by": "claude-sonnet-5-5",
    "written": "2026-11-30"

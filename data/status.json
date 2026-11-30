@@ -1,11 +1,11 @@
 {
- "ran": "2026-11-30T20:00:19+00:00",
+ "ran": "2026-11-30T20:27:13+00:00",
  "sources": {
   "eurlex": {
    "ok": true,
    "matched": 829,
    "backfilled_to": "2026-11-01",
-   "seconds": 128.0
+   "seconds": 99.6
   },
   "gwh": {
    "ok": true,
@@ -16,7 +16,7 @@
     "2025": 178,
     "2026": 145
    },
-   "seconds": 9.8
+   "seconds": 12.5
   },
   "codex": {
    "ok": true,
@@ -24,16 +24,16 @@
    "read": 4000,
    "matched": 2688,
    "oldest_date_seen": "2024-01-01",
-   "seconds": 31.9
+   "seconds": 29.6
   },
   "wallex": {
-   "ok": true,
+   "ok": false,
    "probed": 180,
-   "matched": 4,
-   "errors": 51,
+   "matched": 0,
+   "errors": 63,
    "next_new_id": 142449,
    "known_ids_left": 0,
-   "seconds": 298.6
+   "seconds": 355.2
   },
   "staatsblad": {
    "ok": true,
@@ -41,12 +41,12 @@
    "read": 0,
    "backfilled_to": "2026-11-30",
    "newest_day_with_items": "2026-11-23",
-   "seconds": 9.7
+   "seconds": 11.4
   },
   "council": {
    "ok": true,
    "matched": 1,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   "rvvb": {
    "ok": true,
@@ -60,7 +60,7 @@
     "finished": false,
     "updated": "2026-11-30T19:52:32Z"
    },
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "rvs": {
    "ok": true,
@@ -76,21 +76,21 @@
     "last_error": "",
     "updated": "2026-11-30T00:32:33Z"
    },
-   "seconds": 1.1
+   "seconds": 0.7
   },
   "cass": {
    "ok": true,
    "listed": 145,
    "new": 0,
-   "seconds": 0.9
+   "seconds": 1.3
   },
   "editorial": {
    "ok": true,
    "sites": 7,
-   "reachable": 6,
+   "reachable": 7,
    "articles": 4,
    "new": 0,
-   "seconds": 41.9
+   "seconds": 30.5
   }
  },
  "not_collected": {
@@ -101,7 +101,7 @@
  },
  "texts": {
   "eurlex": {
-   "saved": 0,
+   "saved": 40,
    "failed": 0
   },
   "codex": {
@@ -117,19 +117,19 @@
    "failed": 0
   },
   "wallex": {
-   "saved": 0,
+   "saved": 3,
    "failed": 0
   },
   "cass": {
    "saved": 0,
    "failed": 0
   },
-  "given_up": 91
+  "given_up": 1
  },
- "texts_on_file": 5732,
- "backlog": false,
+ "texts_on_file": 5775,
+ "backlog": true,
  "items_total": 12430,
- "items_new": 4,
+ "items_new": 0,
  "items_by_source": {
   "eurlex": 4671,
   "council": 2,
