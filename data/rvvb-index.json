@@ -16118,44 +16118,28 @@
 "why": "before the scope date"
 },
 "RVVB.2627.0173.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0173.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0173.pdf"
 },
 "RVVB.2627.0172.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0172.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0172.pdf"
 },
 "RVVB.2627.0171.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0171.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0171.pdf"
 },
 "RVVB.2627.0170.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0170.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0170.pdf"
 },
 "RVVB.2627.0169.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0169.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0169.pdf"
 },
 "RVVB.2627.0168.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0168.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0168.pdf"
 },
 "RVVB.2627.0167.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0167.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0167.pdf"
 },
 "RVVB.2627.0166.pdf": {
-"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0166.pdf",
-"kept": 0,
-"why": "read by the digest stage"
+"url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0166.pdf"
 },
 "RVVB.2627.0165.pdf": {
 "url": "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0165.pdf",
@@ -20245,17 +20229,17 @@
 }
 },
 "list": {
-"page": 998,
-"jump": 1,
-"done": true,
+"page": 151,
+"jump": 0,
+"done": false,
 "walk": 0
 },
 "summary": {
 "names": 3537,
-"read": 3537,
+"read": 3529,
 "kept": 854,
-"list_done": true,
-"finished": true,
-"updated": "2026-11-23T01:32:04Z"
+"list_done": false,
+"finished": false,
+"updated": "2026-11-30T19:52:32Z"
 }
 }
