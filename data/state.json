@@ -7,7 +7,7 @@
   "2026": 145
  },
  "wallex_lo": 141430,
- "wallex_hi": 142783,
+ "wallex_hi": 143126,
  "wallex_old": [],
  "wallex_known_left": 0,
  "text_failed": [
@@ -17,7 +17,7 @@
  "text_v": 6,
  "eu_wide": 1,
  "sb_next": "2026-11-30",
- "wallex_turn": 1,
+ "wallex_turn": 0,
  "text_tries": {},
  "text_eu_method": 2
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:07:50Z",
+ "updated": "2026-11-30T21:27:21Z",
  "items": [
   {
    "id": "d-eu-32026r1703",
@@ -45227,6 +45227,490 @@
    ],
    "inbox": [
     "eu:32026R0078R(02)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-rvvb-rvvb-2627-0188",
+   "d": "2026-10-29",
+   "j": [
+    "VL"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting"
+   ],
+   "h": "RvVb: repeated completeness requests allowed; administrative loop applied to Antwerp road works permit",
+   "a": "The Council for Permit Disputes holds that the permitting authority may ask an applicant several times to complete a file, and that the decision periods run from receipt of the documents or from expiry of the completion period. It applies the administrative loop to a permit for sewer and paving works in Deurne and Borgerhout, because the effects of discharging dewatering water were insufficiently assessed.",
+   "b": "The ruling concerns applicants and authorities in the ordinary environmental permit procedure in Flanders, here for sewer, paving, cycle path and tram turning loop works around the Boekenberglei in Deurne and Borgerhout. The Council finds that Article 19 of the Environmental Permit Decree sets no limit on the number of requests to complete a file and does not confine such requests to minor gaps. A request sent through the Omgevingsloket counts as a secured sending, so a registered letter is not required. Where documents are requested, the 30-day completeness period of Article 21 starts on receipt of the documents or, if they are late, when the completion period expires. The decision period of Article 32 then starts the next day after the file is declared complete. It is 105 days, extended once by 60 days where the application involves a municipal road under the council's authority. On that basis the permit of 14 May 2025 was issued in time. The Council also excludes from the debate expert reports filed with the reply memorandum, because the applicants could have obtained them before filing the appeal. It rejects the other pleas but finds an irregularity in the assessment of the effects of discharging dewatering water. It applies the administrative loop of Article 34 of the DBRC Decree, holding that supplementary research may be requested from the permit holder and that the content of the decision may change. The authority has 60 days from notification of the ruling to submit a repair decision, and the parties then have 30 days from notification of that decision to respond. Costs are deferred.",
+   "nl": [
+    "RvVb: herhaalde aanvullingsverzoeken toegelaten; bestuurlijke lus toegepast op vergunning wegenwerken Antwerpen",
+    "De Raad voor Vergunningsbetwistingen oordeelt dat de vergunningverlenende overheid een aanvrager meermaals mag vragen het dossier aan te vullen en dat de beslissingstermijnen lopen vanaf de ontvangst van de stukken of het verstrijken van de aanvullingstermijn. Hij past de bestuurlijke lus toe op een vergunning voor riolerings- en bestratingswerken in Deurne en Borgerhout, omdat de effecten van de lozing van bemalingswater onvoldoende zijn beoordeeld.",
+    "Het arrest betreft aanvragers en overheden in de gewone omgevingsvergunningsprocedure in Vlaanderen, hier voor riolerings-, bestratings-, fietspad- en keerlus­werken rond de Boekenberglei in Deurne en Borgerhout. De Raad oordeelt dat artikel 19 van het Omgevingsvergunningsdecreet het aantal verzoeken tot aanvulling van een dossier niet beperkt en die verzoeken niet beperkt tot kleine tekorten. Een verzoek via het Omgevingsloket geldt als beveiligde zending, zodat een aangetekend schrijven niet vereist is. Als stukken worden opgevraagd, start de termijn van dertig dagen uit artikel 21 bij ontvangst van de stukken of, bij laattijdige indiening, bij het verstrijken van de aanvullingstermijn. De beslissingstermijn van artikel 32 start daarna de dag na de volledig- en ontvankelijkverklaring. Hij bedraagt 105 dagen en wordt eenmalig met 60 dagen verlengd als de aanvraag een gemeenteweg omvat waarover de gemeenteraad beslissingsbevoegdheid heeft. Op die basis is de vergunning van 14 mei 2025 tijdig verleend. De Raad weert ook de deskundigenverslagen die samen met de wederantwoordnota zijn ingediend, omdat de verzoekers ze al voor de indiening van het beroep hadden kunnen laten opstellen. Hij verwerpt de overige middelen, maar stelt een onregelmatigheid vast in de beoordeling van de effecten van de lozing van bemalingswater. Hij past de bestuurlijke lus van artikel 34 DBRC-decreet toe: aanvullend onderzoek mag bij de vergunninghouder worden opgevraagd en de inhoud van de beslissing kan wijzigen. De verwerende partij heeft 60 dagen na de betekening van het arrest om een herstelbeslissing te bezorgen en de partijen hebben vervolgens dertig dagen na de betekening van die beslissing om te reageren. De uitspraak over de kosten wordt uitgesteld."
+   ],
+   "fr": [
+    "CCE flamand : demandes de complément répétées admises ; boucle administrative appliquée à un permis de voirie à Anvers",
+    "Le Conseil du contentieux des autorisations (RvVb) juge que l'autorité délivrante peut demander plusieurs fois au demandeur de compléter son dossier et que les délais de décision courent à partir de la réception des pièces ou de l'expiration du délai de complément. Il applique la boucle administrative à un permis pour des travaux d'égouttage et de pavage à Deurne et Borgerhout, les effets du rejet des eaux de pompage n'ayant pas été suffisamment évalués.",
+    "L'arrêt concerne les demandeurs et les autorités dans la procédure ordinaire du permis d'environnement en Flandre, ici pour des travaux d'égouttage, de pavage, de pistes cyclables et de boucle de tram autour de la Boekenberglei à Deurne et Borgerhout. Le Conseil juge que l'article 19 du décret relatif au permis d'environnement ne limite ni le nombre de demandes de complément ni leur usage aux seules lacunes mineures. Une demande transmise via l'Omgevingsloket vaut envoi sécurisé, de sorte qu'un courrier recommandé n'est pas requis. Lorsque des pièces sont demandées, le délai de trente jours de l'article 21 court à partir de leur réception ou, en cas de remise tardive, de l'expiration du délai de complément. Le délai de décision de l'article 32 court ensuite à partir du lendemain de la déclaration de dossier complet et recevable. Il est de 105 jours et est prolongé une seule fois de 60 jours lorsque la demande porte sur une voirie communale relevant du conseil communal. Sur cette base, le permis du 14 mai 2025 a été délivré dans le délai. Le Conseil écarte aussi des débats les rapports d'experts déposés avec le mémoire en réplique, les requérants ayant pu les faire établir avant l'introduction du recours. Il rejette les autres moyens mais constate une irrégularité dans l'évaluation des effets du rejet des eaux de pompage. Il applique la boucle administrative de l'article 34 du décret DBRC : une étude complémentaire peut être demandée au titulaire du permis et le contenu de la décision peut changer. L'autorité défenderesse dispose de 60 jours à compter de la notification de l'arrêt pour transmettre une décision de réparation, et les parties disposent ensuite de trente jours à compter de la notification de cette décision pour réagir. Les dépens sont réservés."
+   ],
+   "scope": "Omgevingsvergunningsdecreet, artikelen 19, 21 en 32; DBRC-decreet, artikel 34 (bestuurlijke lus); Procedurebesluit, artikelen 16, 77 en 86",
+   "dates": {
+    "adopted": "2026-10-29"
+   },
+   "u": [
+    [
+     "Raad voor Vergunningsbetwistingen, arrest RVVB.2627.0188. vernietiging van de beslissing van de verwerende partij van 14 mei 2025 , waarmee ",
+     "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0188.pdf"
+    ]
+   ],
+   "inbox": [
+    "rvvb:RVVB.2627.0188"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-rvvb-rvvb-2627-0180",
+   "d": "2026-10-29",
+   "j": [
+    "VL"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting",
+    "environmental-law"
+   ],
+   "h": "RvVb: deputation cannot rule on appeal where a municipality screened its own project; permit revoked",
+   "a": "The Council for Permit Disputes held that, in a municipal project subject to EIA screening, the deputation could not rule on the merits on appeal. It had to find that it lacked competence, because the municipal environmental officer was not sufficiently autonomous under Article 9bis of the EIA Directive. The Council annulled the deputation's refusal and itself revoked the permit granted by the municipal college.",
+   "b": "The ruling concerns municipalities that apply for a permit for their own project subject to project-EIA screening, and the deputation that handles administrative appeals in such files. The case involved an urban development project in Hasselt where the municipal environmental officer assessed the screening note and the municipal college granted the permit. The Council relies on Constitutional Court judgment 122/2025, which found Article 15/1, third paragraph, of the Environmental Permit Decree contrary to Article 9bis of the EIA Directive. That court held that municipal environmental officers lack the required real autonomy, so the municipal competence rested on a legal basis that was later annulled. According to the Council, this illegality could not be repaired in either administrative instance. The deputation therefore had to examine its own competence and refrain from a substantive assessment. Referral under Article 22 of the Decree is provided only for the first instance, and the Decree contains no way to redo the first-instance screening before an autonomous body. The Council annulled the deputation's refusal of 2 October 2025 and, because the deputation's competence was fully bound, substituted its own judgment, revoking the permit granted by the college on 25 April 2025. It rejected the challenge to the earlier decision declaring the appeal admissible and complete, and accepted that the applicants retain an interest in annulling the refusal reasons, since these may weigh on later applications. The costs fall on the deputation. The ruling is dated 29 October 2026 and takes effect from that date.",
+   "nl": [
+    "RvVb: deputatie kan in beroep niet ten gronde oordelen als gemeente eigen project screende; vergunning opgeheven",
+    "De Raad voor Vergunningsbetwistingen oordeelt dat de deputatie bij een gemeentelijk project met project-MER-screening in beroep niet ten gronde mocht beslissen en haar onbevoegdheid moest vaststellen. De gemeentelijke omgevingsambtenaar beschikt volgens artikel 9bis van de project-MER-richtlijn niet over voldoende autonomie. De Raad vernietigt de weigering van de deputatie en heft zelf de door het college verleende vergunning op.",
+    "Het arrest betreft gemeenten die een vergunning aanvragen voor hun eigen project dat aan project-MER-screening onderworpen is, en de deputatie die in administratief beroep uitspraak doet. In de zaak, een stadsontwikkelingsproject in Hasselt, beoordeelde de gemeentelijke omgevingsambtenaar de screeningsnota en verleende het college van burgemeester en schepenen de vergunning. De Raad steunt op arrest nr. 122/2025 van het Grondwettelijk Hof, dat artikel 15/1, derde lid, van het Omgevingsvergunningsdecreet strijdig achtte met artikel 9bis van de project-MER-richtlijn. Gemeentelijke omgevingsambtenaren beschikken volgens dat arrest niet over de vereiste werkelijke autonomie, zodat de gemeentelijke bevoegdheid op een nadien vernietigde rechtsgrond steunde. Volgens de Raad kon die onwettigheid in geen van beide administratieve aanleggen worden hersteld. De deputatie moest daarom haar eigen bevoegdheid onderzoeken en zich van een inhoudelijke beoordeling onthouden. Doorsturen op grond van artikel 22 van het decreet is enkel voorzien in eerste aanleg, en het decreet biedt geen mogelijkheid om de screening in eerste aanleg door een autonome instantie te laten overdoen. De Raad vernietigt de weigering van de deputatie van 2 oktober 2025 en stelt, omdat de bevoegdheid van de deputatie volledig gebonden was, zijn arrest in de plaats van de nieuwe beslissing: de door het college op 25 april 2025 verleende vergunning wordt opgeheven. Het beroep tegen de eerdere beslissing waarbij het beroep ontvankelijk en volledig werd verklaard, wordt verworpen. De Raad aanvaardt ook dat de verzoekende partijen belang behouden bij de vernietiging van de weigeringsmotieven, omdat die latere aanvragen kunnen beïnvloeden. De kosten komen ten laste van de deputatie. Het arrest is uitgesproken op 29 oktober 2026 en geldt vanaf die datum."
+   ],
+   "fr": [
+    "CCA : la députation ne peut statuer au fond en recours si la commune a elle-même examiné son projet ; permis retiré",
+    "Le Conseil pour les contestations des autorisations (RvVb) juge que, pour un projet communal soumis au screening projet-MER, la députation ne pouvait statuer au fond en recours et devait constater son incompétence. Le fonctionnaire communal de l'environnement ne dispose pas de l'autonomie suffisante au sens de l'article 9bis de la directive EIE. Le Conseil annule le refus de la députation et retire lui-même le permis délivré par le collège.",
+    "L'arrêt concerne les communes qui demandent un permis pour leur propre projet soumis au screening projet-MER, ainsi que la députation qui statue en recours administratif. Dans l'affaire, un projet de développement urbain à Hasselt, le fonctionnaire communal de l'environnement avait évalué la note de screening et le collège des bourgmestre et échevins avait délivré le permis. Le Conseil se fonde sur l'arrêt n° 122/2025 de la Cour constitutionnelle, qui a jugé l'article 15/1, alinéa 3, du décret relatif au permis d'environnement contraire à l'article 9bis de la directive EIE. Selon cet arrêt, les fonctionnaires communaux de l'environnement ne disposent pas de l'autonomie réelle requise, de sorte que la compétence communale reposait sur une base légale annulée par la suite. Selon le Conseil, cette illégalité ne pouvait être réparée ni au premier degré ni en recours. La députation devait donc examiner sa propre compétence et s'abstenir de toute appréciation au fond. La transmission prévue à l'article 22 du décret ne vaut qu'au premier degré, et le décret ne permet pas de faire refaire le screening de première instance par une instance autonome. Le Conseil annule le refus de la députation du 2 octobre 2025 et, la compétence de la députation étant entièrement liée, substitue son arrêt à la nouvelle décision : le permis délivré par le collège le 25 avril 2025 est retiré. Le recours dirigé contre la décision antérieure déclarant le recours recevable et complet est rejeté. Le Conseil admet aussi que les parties requérantes conservent un intérêt à l'annulation des motifs de refus, ceux-ci pouvant peser sur des demandes ultérieures. Les dépens sont mis à charge de la députation. L'arrêt a été prononcé le 29 octobre 2026 et produit ses effets à cette date."
+   ],
+   "scope": "Arrest RvVb RVVB.2627.0180 – artikelen 15/1 en 22 Omgevingsvergunningsdecreet; artikel 9bis project-MER-richtlijn 2011/92/EU; GwH 122/2025",
+   "dates": {
+    "adopted": "2026-10-29"
+   },
+   "u": [
+    [
+     "Raad voor Vergunningsbetwistingen, arrest RVVB.2627.0180.",
+     "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0180.pdf"
+    ]
+   ],
+   "inbox": [
+    "rvvb:RVVB.2627.0180"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-rvvb-rvvb-2627-0179",
+   "d": "2026-10-29",
+   "j": [
+    "VL"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting"
+   ],
+   "h": "RvVb: notice that the deputation lacks competence is no appealable decision under Article 105 Environmental Permit Decree",
+   "a": "The Council for Permit Disputes rules that a deputation's notice that it is not competent for an environmental permit application and that it forwards the file to the municipal executive is a first-instance decision. It is not a decision taken in last administrative instance and cannot be challenged before the Council.",
+   "b": "The ruling concerns environmental permit applications by a municipality for projects subject only to project EIA screening, and the allocation of competence between municipal executive and deputation. A notice from the provincial environment desk said that, under Article 15/1 of the Environmental Permit Decree, the deputation has no competence for such projects and the file went back to the municipal executive. The Council holds that this is a first-instance decision and not a decision in last administrative instance within the meaning of Article 105, §1 of the Decree, so the annulment appeal is dismissed. Forwarding under Articles 22 and 41 is placed in the admissibility and completeness section, but it does not end the procedure. It has its own legal effect, namely that the file passes to the competent authority, and it is therefore not an inadmissibility, discontinuation or final decision. It is also not comparable with decisions on inadmissibility or on rejection of a project EIA. Decision periods only start once the authority receiving the application forwards it to the authority it considers competent, so no new procedure or hidden refusal arises. The Council notes that since 1 December 2025 Article 15/1, first paragraph, makes the deputation competent where a project EIA or project EIA screening is prepared and the municipal executive is initiator and applicant. Complaints that this conflicts with EU law are directed at the decree, and any liability of the authority is for another court. The costs, a roll fee of EUR 400 and a legal procedure allowance of EUR 910, are charged to the applicants.",
+   "nl": [
+    "RvVb: bericht dat de deputatie onbevoegd is, is geen bestreden beslissing in de zin van artikel 105 Omgevingsvergunningsdecreet",
+    "De Raad voor Vergunningsbetwistingen oordeelt dat het bericht van een deputatie dat zij onbevoegd is voor een omgevingsvergunningsaanvraag en het dossier doorstuurt naar het college van burgemeester en schepenen, een beslissing in eerste administratieve aanleg is. Het is geen beslissing in laatste administratieve aanleg en kan niet bij de Raad worden bestreden.",
+    "Het arrest betreft omgevingsvergunningsaanvragen van een gemeente voor projecten die enkel project-m.e.r.-screeningsplichtig zijn, en de bevoegdheidsverdeling tussen college van burgemeester en schepenen en deputatie. Een bericht van de omgevingsdesk stelde dat de deputatie op grond van artikel 15/1 van het Omgevingsvergunningsdecreet niet bevoegd is voor zulke projecten, waarna het dossier terugging naar het college. De Raad oordeelt dat dit een beslissing in eerste administratieve aanleg is en geen beslissing in laatste administratieve aanleg in de zin van artikel 105, §1 van het decreet, zodat het vernietigingsberoep wordt verworpen. Het doorsturen op grond van de artikelen 22 en 41 staat weliswaar onder het onderdeel ontvankelijkheids- en volledigheidsonderzoek, maar beëindigt de procedure niet. Het heeft een eigen rechtsgevolg, namelijk dat het dossier naar de bevoegde overheid gaat, en is dus geen onontvankelijkheids-, stopzettings- of eindbeslissing. Het is evenmin vergelijkbaar met beslissingen over onontvankelijkheid of over de afkeuring van een project-MER. De beslissingstermijnen beginnen pas te lopen wanneer de overheid bij wie de aanvraag is ingediend, die doorstuurt naar de overheid die zij bevoegd acht, zodat er geen nieuwe procedure of verkapte weigering ontstaat. De Raad merkt op dat sinds 1 december 2025 artikel 15/1, eerste lid, de deputatie bevoegd maakt wanneer een milieueffectrapport of project-m.e.r.-screening wordt opgesteld en het college van burgemeester en schepenen initiatiefnemer en aanvrager is. Kritiek dat dit strijdig is met het Unierecht richt zich tegen het decreet, en een eventuele aansprakelijkheid van de overheid behoort tot een andere rechter. De kosten, een rolrecht van 400 euro en een rechtsplegingsvergoeding van 910 euro, komen ten laste van de verzoekende partijen."
+   ],
+   "fr": [
+    "CCAP : l'avis d'incompétence de la députation n'est pas une décision attaquable au sens de l'article 105 du décret sur le permis d'environnement",
+    "Le Conseil du contentieux des autorisations (RvVb) juge que l'avis par lequel une députation se déclare incompétente pour une demande de permis d'environnement et renvoie le dossier au collège des bourgmestre et échevins est une décision de première instance administrative. Il ne s'agit pas d'une décision rendue en dernière instance administrative et elle ne peut être contestée devant le Conseil.",
+    "L'arrêt concerne des demandes de permis d'environnement introduites par une commune pour des projets soumis uniquement à l'évaluation préliminaire (screening) du project-m.e.r., et la répartition des compétences entre le collège des bourgmestre et échevins et la députation. Un avis du guichet environnemental provincial indiquait que, selon l'article 15/1 du décret sur le permis d'environnement, la députation n'est pas compétente pour de tels projets, et le dossier est retourné au collège. Le Conseil juge qu'il s'agit d'une décision de première instance administrative et non d'une décision en dernière instance administrative au sens de l'article 105, §1er du décret ; le recours en annulation est donc rejeté. La transmission prévue aux articles 22 et 41 relève certes de la section consacrée à l'examen de la recevabilité et du caractère complet, mais elle ne met pas fin à la procédure. Elle a son propre effet juridique, à savoir le passage du dossier à l'autorité compétente, et n'est donc ni une décision d'irrecevabilité, ni d'arrêt de la procédure, ni une décision finale. Elle n'est pas non plus comparable aux décisions d'irrecevabilité ou de rejet d'un project-MER. Les délais de décision ne commencent à courir que lorsque l'autorité saisie transmet la demande à l'autorité qu'elle estime compétente, de sorte qu'il n'y a ni nouvelle procédure ni refus déguisé. Le Conseil relève que, depuis le 1er décembre 2025, l'article 15/1, alinéa 1er, rend la députation compétente lorsqu'un rapport d'incidences environnementales ou un screening project-m.e.r. est établi et que le collège des bourgmestre et échevins est l'initiateur et le demandeur. La critique tirée d'une contrariété avec le droit de l'Union vise le décret, et une éventuelle responsabilité de l'autorité relève d'un autre juge. Les frais, soit un droit de rôle de 400 euros et une indemnité de procédure de 910 euros, sont à charge des parties requérantes."
+   ],
+   "scope": "RvVb arrest RVVB.2627.0179 van 29 oktober 2026: artikelen 15/1, 22, 41 en 105, §1 Omgevingsvergunningsdecreet",
+   "dates": {
+    "adopted": "2026-10-29"
+   },
+   "u": [
+    [
+     "Raad voor Vergunningsbetwistingen, arrest RVVB.2627.0179.",
+     "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0179.pdf"
+    ]
+   ],
+   "inbox": [
+    "rvvb:RVVB.2627.0179"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-rvvb-rvvb-2627-0168",
+   "d": "2026-10-22",
+   "j": [
+    "VL"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting",
+    "environmental-law"
+   ],
+   "h": "Municipal projects subject to EIA screening: deputation is the first-instance permit authority (RvVb)",
+   "a": "The Council for Permit Disputes held that a permit application for a municipal project subject to project-EIA screening must go to the deputation in first instance, not to the municipal college. A municipal decision taken on that basis is made without competence, and the deputation cannot cure this on appeal.",
+   "b": "The ruling concerns municipalities that are both applicant and permit authority for projects subject to project-EIA screening, here a road construction project under category 10(e) of Annex III to the Project-MER decree, as well as other parties to such procedures. The Council holds that Article 9bis of the EIA Directive has direct effect and that the former Article 15/1 of the Omgevingsvergunningsdecreet transposed it incompletely, following the CJEU judgment C-236/24 and the Council of State. The required appropriate separation of functions is not achieved when the municipal environmental permit officer decides whether a project of which the municipality is itself the applicant needs an EIA. The application should therefore have been filed with the deputation as first-instance authority, and the municipal college lacked competence. The deputation could not lawfully hear the administrative appeal: devolutive effect cannot transfer a competence that was never held, and the amended Article 63 of the Omgevingsvergunningsdecreet offers no basis to cure the defect. The Council adds that competence is a matter of public order, so no interest in the ground needs to be shown. The impartiality guarantee of Article 9bis is an objective requirement that does not depend on proof of actual bias. The Council annulled the deputation's decision, substituted its own judgment and set aside the permit granted in first instance. The ruling is dated 22 October 2026; no transitional rules are stated.",
+   "nl": [
+    "Gemeentelijke projecten met m.e.r.-screening: de deputatie is in eerste aanleg vergunningverlenende overheid (RvVb)",
+    "De Raad voor Vergunningsbetwistingen oordeelt dat een vergunningsaanvraag voor een gemeentelijk project dat aan een project-m.e.r.-screening is onderworpen, in eerste aanleg bij de deputatie moet worden ingediend en niet bij het college van burgemeester en schepenen. Een gemeentelijke beslissing op die basis is onbevoegd genomen en de deputatie kan dit in beroep niet herstellen.",
+    "Het arrest betreft gemeenten die tegelijk aanvrager en vergunningverlenende overheid zijn voor projecten die aan een project-m.e.r.-screening zijn onderworpen, hier de aanleg van wegen onder rubriek 10, e) van bijlage III bij het Project-MER-besluit, en andere partijen bij zulke procedures. De Raad oordeelt dat artikel 9bis van de Project-MER-richtlijn rechtstreekse werking heeft en dat het toenmalige artikel 15/1 van het Omgevingsvergunningsdecreet die bepaling onvolledig heeft omgezet, in navolging van het arrest C-236/24 van het Hof van Justitie en de Raad van State. De vereiste passende scheiding van functies is niet gerealiseerd wanneer de gemeentelijke omgevingsambtenaar beslist of een project waarvan de gemeente zelf aanvrager is, aan milieueffectrapportage moet worden onderworpen. De aanvraag had dus bij de deputatie als overheid in eerste aanleg moeten worden ingediend en het college van burgemeester en schepenen was onbevoegd. De deputatie kon het administratief beroep niet wettig behandelen: de devolutieve werking kan een nooit bestaande bevoegdheid niet overdragen en het gewijzigde artikel 63 van het Omgevingsvergunningsdecreet biedt geen rechtsgrond om de onregelmatigheid te herstellen. De Raad voegt toe dat de bevoegdheid de openbare orde raakt, zodat geen belang bij het middel moet worden aangetoond. De onpartijdigheidswaarborg van artikel 9bis is een objectieve vereiste, waarvoor geen daadwerkelijke vooringenomenheid moet worden bewezen. De Raad vernietigt de beslissing van de deputatie, stelt zijn arrest in de plaats en heft de in eerste aanleg verleende vergunning op. Het arrest dateert van 22 oktober 2026; overgangsregels worden niet vermeld."
+   ],
+   "fr": [
+    "Projets communaux soumis au screening EIE : la députation est l'autorité compétente en premier ressort (RvVb)",
+    "Le Conseil du contentieux des autorisations (RvVb) juge que la demande de permis pour un projet communal soumis au screening EIE de projet doit être introduite en premier ressort auprès de la députation, et non auprès du collège des bourgmestre et échevins. Une décision communale prise dans ces conditions émane d'une autorité incompétente, et la députation ne peut y remédier en recours.",
+    "L'arrêt concerne les communes qui sont à la fois demandeuses et autorité délivrante pour des projets soumis au screening EIE de projet, ici la construction de routes (rubrique 10, e) de l'annexe III de l'arrêté Project-MER), ainsi que les autres parties à de telles procédures. Le Conseil juge que l'article 9bis de la directive EIE a un effet direct et que l'ancien article 15/1 du décret sur le permis d'environnement (Omgevingsvergunningsdecreet) l'a transposé de manière incomplète, à la suite de l'arrêt C-236/24 de la Cour de justice et du Conseil d'État. La séparation appropriée des fonctions n'est pas réalisée lorsque le fonctionnaire communal chargé de l'environnement décide si un projet dont la commune est elle-même la demandeuse doit faire l'objet d'une évaluation des incidences sur l'environnement. La demande aurait donc dû être introduite auprès de la députation en premier ressort, et le collège des bourgmestre et échevins était incompétent. La députation ne pouvait pas connaître légalement du recours administratif : l'effet dévolutif ne peut transférer une compétence qui n'a jamais existé, et l'article 63 modifié du décret sur le permis d'environnement ne fournit aucune base pour régulariser le vice. Le Conseil ajoute que la compétence relève de l'ordre public, de sorte qu'aucun intérêt au moyen ne doit être démontré. La garantie d'impartialité de l'article 9bis est une exigence objective, qui ne suppose pas la preuve d'une partialité effective. Le Conseil annule la décision de la députation, substitue son arrêt à la décision et lève le permis délivré en premier ressort. L'arrêt date du 22 octobre 2026 ; aucune règle transitoire n'est mentionnée."
+   ],
+   "scope": "Omgevingsvergunningsdecreet (art. 15/1 en 63); richtlijn 2011/92/EU (art. 9bis); DBRC-decreet (art. 35 en 37) — bevoegdheid in eerste aanleg bij project-m.e.r.-screening",
+   "dates": {
+    "adopted": "2026-10-22"
+   },
+   "u": [
+    [
+     "Raad voor Vergunningsbetwistingen, arrest RVVB.2627.0168. vernietiging van de beslissing van de verwerende partij van 18 september 2025, waa",
+     "https://www.dbrc.be/sites/default/files/2026-11/RVVB.2627.0168.pdf"
+    ]
+   ],
+   "inbox": [
+    "rvvb:RVVB.2627.0168"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32025l1892r-01",
+   "d": "2026-05-21",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "circular-products",
+    "permitting"
+   ],
+   "h": "Corrigendum to textile EPR rules: producer organisations must provide collection, not just the possibility of it",
+   "a": "A corrigendum corrects the Dutch wording of Article 22 quater(8)(a) of the Waste Framework Directive, as inserted by Directive (EU) 2025/1892. Producer responsibility organisations for textiles, textile-related products and footwear must offer the actors concerned collection itself, not merely the possibility of having items collected.",
+   "b": "The correction concerns producer responsibility organisations for used and discarded textile, textile-related and footwear products. It affects the obligation toward the actors listed in paragraph 9(a) of the same article. The original wording required the organisation to give these actors the possibility to have items collected. The corrected wording requires it to offer them the collection of those products. The other elements of the point stay as they were: the organisation must provide the practical arrangements for collection and transport and supply suitable collection and transport containers free of charge to the collection points in its system. The corrigendum was published in the Official Journal on 21 May 2026 and corrects the directive of 10 September 2025 (published 26 September 2025). It does not state a separate date of entry into force or any transitional rule.",
+   "nl": [
+    "Rectificatie textiel-UPV: producentenverantwoordelijkheidsorganisaties moeten inzameling aanbieden, niet enkel de mogelijkheid",
+    "Een rectificatie corrigeert artikel 22 quater, lid 8, punt a), van de Afvalstoffenrichtlijn, zoals ingevoegd door Richtlijn (EU) 2025/1892. Organisaties voor producentenverantwoordelijkheid voor textiel, textielgerelateerde producten en schoeisel moeten de betrokken actoren de inzameling zelf aanbieden, en niet enkel de mogelijkheid om te laten inzamelen.",
+    "De rectificatie betreft organisaties voor producentenverantwoordelijkheid voor gebruikte en afgedankte textiel-, textielgerelateerde en schoeiselproducten. Ze heeft betrekking op de verplichting tegenover de actoren bedoeld in lid 9, punt a), van hetzelfde artikel. Volgens de oorspronkelijke formulering moest de organisatie deze actoren de mogelijkheid bieden om producten te laten inzamelen. Volgens de gecorrigeerde formulering moet zij hun de inzameling van die producten aanbieden. De overige onderdelen van het punt blijven ongewijzigd: de organisatie voorziet in de praktische regelingen voor inzameling en vervoer en stelt kosteloos geschikte inzamelings- en transportcontainers ter beschikking van de inzamelpunten in haar systeem. De rectificatie is op 21 mei 2026 in het Publicatieblad verschenen en corrigeert de richtlijn van 10 september 2025 (gepubliceerd op 26 september 2025). Een afzonderlijke datum van inwerkingtreding of overgangsregeling wordt niet vermeld."
+   ],
+   "fr": [
+    "Rectificatif UPR textiles : les organisations de responsabilité des producteurs doivent proposer la collecte, et non la seule possibilité",
+    "Un rectificatif corrige l'article 22 quater, paragraphe 8, point a), de la directive-cadre relative aux déchets, tel qu'inséré par la directive (UE) 2025/1892. Les organisations de responsabilité des producteurs de textiles, de produits apparentés et de chaussures doivent offrir la collecte elle-même aux acteurs concernés, et non seulement la possibilité de faire collecter.",
+    "Le rectificatif concerne les organisations de responsabilité des producteurs de produits textiles, apparentés et de chaussures usagés et déclassés. Il porte sur l'obligation envers les acteurs visés au paragraphe 9, point a), du même article. Selon la formulation initiale, l'organisation devait donner à ces acteurs la possibilité de faire collecter les produits. Selon la formulation corrigée, elle doit leur offrir la collecte de ces produits. Les autres éléments du point restent inchangés : l'organisation prévoit les modalités pratiques de collecte et de transport et met gratuitement à disposition des conteneurs de collecte et de transport adaptés aux points de collecte de son système. Le rectificatif a été publié au Journal officiel le 21 mai 2026 et corrige la directive du 10 septembre 2025 (publiée le 26 septembre 2025). Il n'indique ni date d'entrée en vigueur distincte ni règle transitoire."
+   ],
+   "scope": "Rectificatie van Richtlijn (EU) 2025/1892 – artikel 1, punt 7), ingevoegd artikel 22 quater, lid 8, punt a), van Richtlijn 2008/98/EG",
+   "dates": {
+    "published": "2026-05-21"
+   },
+   "u": [
+    [
+     "Rectificatie van Richtlijn (EU) 2025/1892 van het Europees Parlement en de Raad van 10 september 2025 tot wijziging van Richtlijn 2008/98/EG",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L1892R(01)"
+    ]
+   ],
+   "inbox": [
+    "eu:32025L1892R(01)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-31992l0043r-08",
+   "d": "2026-03-31",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "permitting"
+   ],
+   "h": "Habitats Directive, Article 9: corrigendum fixes the committee procedure cross-reference from Article 19 to Article 21",
+   "a": "A corrigendum to the Habitats Directive 92/43/EEC corrects a cross-reference in Article 9. The Commission's periodic assessment of Natura 2000 follows the procedure of Article 21, not Article 19.",
+   "b": "The correction concerns Article 9 of the Habitats Directive, which provides for the Commission's periodic assessment of Natura 2000's contribution to the objectives of Articles 2 and 3. The wording said the Commission acts under the procedure of Article 19. It now refers to Article 21. The rest of Article 9 is unchanged, including the possibility of declassifying a special area of conservation where natural developments recorded under the Article 11 surveillance justify it. The correction concerns the procedure the Commission follows, not the obligations of Member States or project developers. It was published in the Official Journal on 31 March 2026. The corrigendum does not state a separate date of entry into force.",
+   "nl": [
+    "Habitatrichtlijn, artikel 9: rectificatie vervangt de procedureverwijzing naar artikel 19 door artikel 21",
+    "Een rectificatie op Habitatrichtlijn 92/43/EEG corrigeert een verwijzing in artikel 9. De periodieke evaluatie van Natura 2000 door de Commissie verloopt volgens de procedure van artikel 21 en niet van artikel 19.",
+    "De rectificatie betreft artikel 9 van de Habitatrichtlijn, dat voorziet in de periodieke evaluatie door de Commissie van de bijdrage van Natura 2000 aan de doelstellingen van de artikelen 2 en 3. In de tekst stond dat de Commissie handelt volgens de procedure van artikel 19. Dat wordt nu artikel 21. De rest van artikel 9 blijft ongewijzigd, ook de mogelijkheid om een speciale beschermingszone te declasseren wanneer de natuurlijke ontwikkeling die bij de monitoring op grond van artikel 11 wordt vastgesteld dat rechtvaardigt. De correctie heeft betrekking op de procedure van de Commissie en niet op de verplichtingen van lidstaten of projectontwikkelaars. De rectificatie is op 31 maart 2026 in het Publicatieblad verschenen. Een afzonderlijke datum van inwerkingtreding wordt niet vermeld."
+   ],
+   "fr": [
+    "Directive Habitats, article 9: un rectificatif remplace le renvoi à l'article 19 par l'article 21",
+    "Un rectificatif à la directive Habitats 92/43/CEE corrige un renvoi à l'article 9. L'évaluation périodique de Natura 2000 par la Commission suit la procédure de l'article 21 et non celle de l'article 19.",
+    "Le rectificatif concerne l'article 9 de la directive Habitats, qui prévoit l'évaluation périodique par la Commission de la contribution de Natura 2000 aux objectifs des articles 2 et 3. Le texte indiquait que la Commission agit selon la procédure de l'article 19. Il renvoie désormais à l'article 21. Le reste de l'article 9 est inchangé, y compris la possibilité de déclasser une zone spéciale de conservation lorsque l'évolution naturelle relevée au titre de la surveillance prévue à l'article 11 le justifie. La correction porte sur la procédure suivie par la Commission et non sur les obligations des États membres ou des porteurs de projet. Le rectificatif a été publié au Journal officiel le 31 mars 2026. Aucune date d'entrée en vigueur distincte n'est mentionnée."
+   ],
+   "scope": "Rectificatif à la directive 92/43/CEE (Habitats), article 9: renvoi à la procédure de l'article 21 au lieu de l'article 19",
+   "dates": {
+    "published": "2026-03-31"
+   },
+   "u": [
+    [
+     "Rectificatif à la directive 92/43/CEE du Conseil du 21 mai 1992 concernant la conservation des habitats naturels ainsi que de la faune et de",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31992L0043R(08)"
+    ]
+   ],
+   "inbox": [
+    "eu:31992L0043R(08)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32025r0656r-01",
+   "d": "2026-03-10",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "Corrigendum to Delegated Regulation 2025/656: AFIR Annex II wording changed to 'light vehicles'",
+   "a": "A corrigendum to the French text of Delegated Regulation 2025/656 amends Annex II of the AFIR (Regulation 2023/1804). The term 'light commercial vehicles' is replaced by 'light vehicles', and the references to light and heavy electric commercial vehicles are reworded.",
+   "b": "The corrigendum concerns the technical specifications in Annex II of Regulation 2023/1804 (AFIR), as amended by Delegated Regulation 2025/656 on wireless charging, electric road systems, vehicle-to-grid communication and hydrogen supply for road vehicles. It affects operators, manufacturers and authorities that apply these specifications. In points 1.1, 1.2, 1.7 and 3.1 of Annex II, 'véhicules utilitaires légers' becomes 'véhicules légers'. In points 1.6, 1.14 and 2.1, the references to light and heavy electric commercial vehicles become 'light electric vehicles and heavy-duty electric commercial vehicles'. As a result, the light-vehicle category in these points is no longer limited to commercial vehicles. The corrigendum was published in the Official Journal on 10 March 2026 and does not state a separate entry into force. The original regulation was published on 18 June 2025.",
+   "nl": [
+    "Rectificatie op Gedelegeerde Verordening 2025/656: bijlage II AFIR spreekt van 'lichte voertuigen'",
+    "Een rectificatie op de Franse tekst van Gedelegeerde Verordening 2025/656 wijzigt bijlage II van de AFIR (Verordening 2023/1804). 'Lichte bedrijfsvoertuigen' wordt vervangen door 'lichte voertuigen' en de verwijzingen naar lichte en zware elektrische bedrijfsvoertuigen worden herformuleerd.",
+    "De rectificatie heeft betrekking op de technische specificaties in bijlage II van Verordening 2023/1804 (AFIR), zoals gewijzigd bij Gedelegeerde Verordening 2025/656 over draadloos opladen, elektrische wegsystemen, communicatie tussen voertuig en net en waterstofbevoorrading voor voertuigen voor wegvervoer. Ze treft exploitanten, fabrikanten en overheden die deze specificaties toepassen. In de punten 1.1, 1.2, 1.7 en 3.1 van bijlage II wordt 'véhicules utilitaires légers' vervangen door 'véhicules légers'. In de punten 1.6, 1.14 en 2.1 worden de verwijzingen naar lichte en zware elektrische bedrijfsvoertuigen vervangen door 'lichte elektrische voertuigen en zware elektrische bedrijfsvoertuigen'. Daardoor is de categorie lichte voertuigen in deze punten niet langer beperkt tot bedrijfsvoertuigen. De rectificatie is op 10 maart 2026 in het Publicatieblad verschenen en vermeldt geen afzonderlijke datum van inwerkingtreding. De oorspronkelijke verordening is op 18 juni 2025 gepubliceerd."
+   ],
+   "fr": [
+    "Rectificatif au règlement délégué 2025/656: l'annexe II de l'AFIR vise les « véhicules légers »",
+    "Un rectificatif au texte français du règlement délégué 2025/656 modifie l'annexe II de l'AFIR (règlement 2023/1804). Les « véhicules utilitaires légers » deviennent des « véhicules légers », et les mentions des véhicules utilitaires électriques légers et lourds sont reformulées.",
+    "Le rectificatif concerne les spécifications techniques de l'annexe II du règlement 2023/1804 (AFIR), telles que modifiées par le règlement délégué 2025/656 sur la recharge sans fil, le réseau routier électrique, la communication de véhicule à réseau et l'alimentation en hydrogène des véhicules de transport routier. Il touche les opérateurs, les constructeurs et les autorités qui appliquent ces spécifications. Aux points 1.1, 1.2, 1.7 et 3.1 de l'annexe II, « véhicules utilitaires légers » devient « véhicules légers ». Aux points 1.6, 1.14 et 2.1, les mentions des véhicules utilitaires électriques légers et lourds deviennent « véhicules légers électriques et véhicules utilitaires lourds électriques ». La catégorie des véhicules légers n'est donc plus limitée, dans ces points, aux véhicules utilitaires. Le rectificatif a été publié au Journal officiel le 10 mars 2026 et ne prévoit pas de date d'entrée en vigueur distincte. Le règlement initial a été publié le 18 juin 2025."
+   ],
+   "scope": "Rectificatif au règlement délégué (UE) 2025/656 – annexe II du règlement (UE) 2023/1804, points 1.1 à 1.4, 1.6, 1.7, 1.14, 2.1 et 3.1",
+   "dates": {
+    "published": "2026-03-10"
+   },
+   "u": [
+    [
+     "Rectificatif au règlement délégué (UE) 2025/656 de la Commission du 2 avril 2025 modifiant le règlement (UE) 2023/1804 du Parlement européen",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0656R(01)"
+    ]
+   ],
+   "inbox": [
+    "eu:32025R0656R(01)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62024cj0613",
+   "d": "2026-03-05",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "permitting"
+   ],
+   "h": "CJEU: SAC designation must specify habitat types and species; Portugal fined €10 million plus daily penalty",
+   "a": "The Court of Justice held that designating Sites of Community Importance as Special Areas of Conservation without specifying the protected habitat types and species does not meet Article 4(4) of the Habitats Directive. It also held that generic conservation measures do not meet Article 6(1), and imposed a €10 million lump sum and a daily penalty on Portugal for not complying with an earlier judgment.",
+   "b": "The judgment is aimed at Member States and the authorities responsible for Natura 2000 sites. It interprets Articles 4(4) and 6(1) of the Habitats Directive in a Article 260(2) TFEU case on non-compliance with an earlier judgment. A bare designation of Sites of Community Importance as Special Areas of Conservation, without stating the Annex I habitat types and Annex II species present on each site, is insufficient. Designation, conservation objectives and priorities must all be set within six years of a site's selection. Conservation measures under Article 6(1) may take the form of site-specific or integrated management plans or of regulatory, administrative or contractual measures, but they must be complete, clear and precise. Generic, guidance-level measures and reliance on existing general protection legislation do not suffice, and a Member State cannot invoke internal difficulties such as public procurement delays. Compliance is assessed at the expiry of the deadline set in the letter of formal notice, here 2 February 2022. The Court ordered a lump sum of €10 million (the Commission had sought about €8.2 million). It also ordered a daily penalty of €41,250 from the date of judgment, reduced by €750 per day for each site brought into compliance once the Commission is fully informed. The Court based this on 55 of 61 sites still lacking protection and on the network effect of Natura 2000.",
+   "nl": [
+    "HvJ: aanwijzing als speciale beschermingszone moet habitattypen en soorten vermelden; Portugal betaalt 10 miljoen euro plus dwangsom",
+    "Het Hof van Justitie oordeelde dat de aanwijzing van gebieden van communautair belang als speciale beschermingszones zonder vermelding van de beschermde habitattypen en soorten niet voldoet aan artikel 4, lid 4, van de Habitatrichtlijn. Generieke instandhoudingsmaatregelen voldoen evenmin aan artikel 6, lid 1. Portugal kreeg wegens niet-uitvoering van een eerder arrest een forfaitaire som van 10 miljoen euro en een dagelijkse dwangsom opgelegd.",
+    "Het arrest richt zich tot de lidstaten en de overheden die verantwoordelijk zijn voor Natura 2000-gebieden. Het legt artikel 4, lid 4, en artikel 6, lid 1, van de Habitatrichtlijn uit in een zaak op grond van artikel 260, lid 2, VWEU over de niet-uitvoering van een eerder arrest. Een loutere aanwijzing van gebieden van communautair belang als speciale beschermingszones, zonder vermelding van de aanwezige habitattypen van bijlage I en soorten van bijlage II per gebied, is onvoldoende. De aanwijzing, de instandhoudingsdoelstellingen en de prioriteiten moeten binnen zes jaar na de selectie van een gebied zijn vastgesteld. De instandhoudingsmaatregelen van artikel 6, lid 1, kunnen bestaan uit gebiedsspecifieke of geïntegreerde beheerplannen of uit passende regelgevende, administratieve of contractuele maatregelen, maar ze moeten volledig, duidelijk en nauwkeurig zijn. Generieke maatregelen die slechts richting geven en verwijzing naar bestaande algemene beschermingswetgeving volstaan niet, en een lidstaat kan zich niet beroepen op interne moeilijkheden zoals vertragingen bij overheidsopdrachten. De naleving wordt beoordeeld op het einde van de termijn die in de ingebrekestelling is gesteld, hier 2 februari 2022. Het Hof legde een forfaitaire som van 10 miljoen euro op (de Commissie vroeg ongeveer 8,2 miljoen euro). Het legde ook een dagelijkse dwangsom van 41.250 euro op vanaf de datum van het arrest, die met 750 euro per dag daalt voor elk gebied dat in overeenstemming wordt gebracht, nadat de Commissie volledig is geïnformeerd. Het Hof steunde zich daarvoor op de vaststelling dat 55 van de 61 gebieden nog niet beschermd waren en op het netwerkeffect van Natura 2000."
+   ],
+   "fr": [
+    "CJUE : la désignation en ZSC doit préciser habitats et espèces ; le Portugal paie 10 millions d'euros et une astreinte",
+    "La Cour de justice a jugé que la désignation de sites d'importance communautaire comme zones spéciales de conservation, sans préciser les types d'habitats naturels et les espèces protégés, ne satisfait pas à l'article 4, paragraphe 4, de la directive « habitats ». Des mesures de conservation génériques ne satisfont pas non plus à l'article 6, paragraphe 1. Le Portugal est condamné, pour inexécution d'un arrêt antérieur, à une somme forfaitaire de 10 millions d'euros et à une astreinte journalière.",
+    "L'arrêt concerne les États membres et les autorités responsables des sites Natura 2000. Il interprète l'article 4, paragraphe 4, et l'article 6, paragraphe 1, de la directive « habitats » dans une affaire fondée sur l'article 260, paragraphe 2, TFUE relative à l'inexécution d'un arrêt antérieur. La simple désignation de sites d'importance communautaire comme zones spéciales de conservation, sans indication des types d'habitats de l'annexe I et des espèces de l'annexe II présents sur chaque site, est insuffisante. La désignation, les objectifs de conservation et les priorités doivent être établis dans un délai maximal de six ans à compter de la sélection du site. Les mesures de conservation visées à l'article 6, paragraphe 1, peuvent prendre la forme de plans de gestion spécifiques aux sites ou intégrés dans d'autres plans, ou de mesures réglementaires, administratives ou contractuelles appropriées, mais elles doivent être complètes, claires et précises. Des mesures génériques d'orientation et le renvoi à une législation générale de protection préexistante ne suffisent pas, et un État membre ne peut invoquer des difficultés internes, telles que les retards de passation de marchés publics. Le respect de l'arrêt s'apprécie à l'expiration du délai fixé dans la lettre de mise en demeure, soit ici le 2 février 2022. La Cour a infligé une somme forfaitaire de 10 millions d'euros (la Commission demandait environ 8,2 millions d'euros). Elle a aussi infligé une astreinte journalière de 41 250 euros à compter du prononcé de l'arrêt, réduite de 750 euros par jour pour chaque site mis en conformité, après information complète et précise de la Commission. La Cour s'est fondée sur le fait que 55 des 61 sites n'étaient toujours pas protégés et sur l'effet de réseau de Natura 2000."
+   ],
+   "scope": "Arrêt C-613/24 de la Cour de justice (article 260, paragraphe 2, TFUE) : directive 92/43/CEE, article 4, paragraphe 4, et article 6, paragraphe 1",
+   "dates": {
+    "adopted": "2026-03-05"
+   },
+   "u": [
+    [
+     "Judgment of the Court (Eighth Chamber) of 5 March 2026.#European Commission v Portuguese Republic.#Failure of a Member State to fulfil oblig",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0613"
+    ]
+   ],
+   "inbox": [
+    "eu:62024CJ0613"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32023r2533r-01",
+   "d": "2026-02-26",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "circular-products"
+   ],
+   "h": "Corrigendum fixes definition 12 of tumble dryer ecodesign Regulation (EU) 2023/2533: 'product database'",
+   "a": "A corrigendum corrects Article 2, first paragraph, point 12 of the ecodesign Regulation for domestic tumble dryers. The definition is now of a 'product database' rather than a 'competent authority', still by reference to Article 2, point 25 of Regulation (EU) 2017/1369.",
+   "b": "The corrigendum concerns Regulation (EU) 2023/2533, which sets ecodesign requirements for domestic tumble dryers, so it is relevant to manufacturers, importers and authorised representatives of these appliances and to the authorities that apply the Regulation. Only one definition is corrected. Article 2, first paragraph, point 12 had defined 'competent authority' by reference to Article 2, point 25 of Regulation (EU) 2017/1369. It now defines 'product database' by the same reference. No other provision of the Regulation is amended. The corrigendum was published in the Official Journal on 26 February 2026 and does not state a separate date of entry into force.",
+   "nl": [
+    "Rectificatie van ecodesignverordening (EU) 2023/2533 voor wasdrogers: definitie 12 betreft 'productendatabank'",
+    "Een rectificatie verbetert artikel 2, eerste alinea, punt 12 van de ecodesignverordening voor huishoudelijke trommelwasdrogers. De definitie betreft nu een 'productendatabank' in plaats van een 'bevoegde autoriteit', nog steeds met verwijzing naar artikel 2, punt 25 van Verordening (EU) 2017/1369.",
+    "De rectificatie betreft Verordening (EU) 2023/2533, die ecodesignvereisten vastlegt voor huishoudelijke trommelwasdrogers, en is dus relevant voor fabrikanten, importeurs en gemachtigden van deze toestellen en voor de autoriteiten die de verordening toepassen. Slechts één definitie wordt verbeterd. Artikel 2, eerste alinea, punt 12 definieerde 'bevoegde autoriteit' door te verwijzen naar artikel 2, punt 25 van Verordening (EU) 2017/1369. Het definieert nu 'productendatabank' met dezelfde verwijzing. Geen enkele andere bepaling van de verordening wordt gewijzigd. De rectificatie werd op 26 februari 2026 in het Publicatieblad bekendgemaakt en vermeldt geen afzonderlijke datum van inwerkingtreding."
+   ],
+   "fr": [
+    "Rectificatif au règlement écoconception (UE) 2023/2533 sur les sèche-linge : le point 12 vise la « base de données sur les produits »",
+    "Un rectificatif corrige l'article 2, premier alinéa, point 12 du règlement sur l'écoconception des sèche-linge domestiques à tambour. La définition porte désormais sur la « base de données sur les produits » et non plus sur l'« autorité compétente », toujours par renvoi à l'article 2, point 25 du règlement (UE) 2017/1369.",
+    "Le rectificatif concerne le règlement (UE) 2023/2533, qui fixe les exigences d'écoconception applicables aux sèche-linge domestiques à tambour ; il intéresse donc les fabricants, importateurs et mandataires de ces appareils ainsi que les autorités qui appliquent le règlement. Une seule définition est corrigée. L'article 2, premier alinéa, point 12 définissait l'« autorité compétente » par renvoi à l'article 2, point 25 du règlement (UE) 2017/1369. Il définit désormais la « base de données sur les produits » avec le même renvoi. Aucune autre disposition du règlement n'est modifiée. Le rectificatif a été publié au Journal officiel le 26 février 2026 et ne mentionne pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Règlement (UE) 2023/2533 (écoconception des sèche-linge domestiques à tambour), article 2, premier alinéa, point 12 (rectificatif)",
+   "dates": {
+    "published": "2026-02-26"
+   },
+   "u": [
+    [
+     "Rectificatif au règlement (UE) 2023/2533 de la Commission du 17 novembre 2023 portant exécution de la directive 2009/125/CE du Parlement eur",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2533R(01)"
+    ]
+   ],
+   "inbox": [
+    "eu:32023R2533R(01)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32020l2184r-06",
+   "d": "2026-01-29",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "permitting"
+   ],
+   "h": "Corrigendum to Drinking Water Directive 2020/2184: Article 8(5) now refers to paragraphs 2 and 3",
+   "a": "A corrigendum fixes a cross-reference in Article 8(5), first subparagraph, of Directive (EU) 2020/2184 on drinking water quality. Water suppliers and competent authorities must have access to the information in paragraphs 2 and 3, not paragraphs 1 and 2.",
+   "b": "The corrigendum concerns Member States, water suppliers and the competent authorities under the Drinking Water Directive. Article 8(5) requires Member States to ensure that water suppliers and competent authorities have access to certain information. The first subparagraph previously pointed to the information in paragraphs 1 and 2 of Article 8. It now points to paragraphs 2 and 3. The second sentence is unchanged: the water suppliers concerned still have access to the results of the monitoring referred to in paragraph 2, first subparagraph, point (c). The corrigendum was published in the Official Journal on 29 January 2026. It does not state a separate date of entry into force.",
+   "nl": [
+    "Rectificatie van Richtlijn (EU) 2020/2184 drinkwater: artikel 8, lid 5 verwijst nu naar de leden 2 en 3",
+    "Een rectificatie corrigeert een kruisverwijzing in artikel 8, lid 5, eerste alinea, van Richtlijn (EU) 2020/2184 betreffende de kwaliteit van voor menselijke consumptie bestemd water. Watervoorzieners en bevoegde autoriteiten moeten toegang hebben tot de informatie van de leden 2 en 3, niet van de leden 1 en 2.",
+    "De rectificatie betreft de lidstaten, de watervoorzieners en de bevoegde autoriteiten onder de Drinkwaterrichtlijn. Artikel 8, lid 5, verplicht de lidstaten ervoor te zorgen dat watervoorzieners en bevoegde autoriteiten toegang hebben tot bepaalde informatie. De eerste alinea verwees eerder naar de informatie van de leden 1 en 2 van artikel 8. Zij verwijst nu naar de leden 2 en 3. De tweede zin blijft ongewijzigd: de betrokken watervoorzieners hebben nog steeds toegang tot de resultaten van de monitoring bedoeld in lid 2, eerste alinea, punt c). De rectificatie is op 29 januari 2026 in het Publicatieblad bekendgemaakt. Een afzonderlijke datum van inwerkingtreding wordt niet vermeld."
+   ],
+   "fr": [
+    "Rectificatif à la directive (UE) 2020/2184 eau potable : l'article 8, paragraphe 5, renvoie aux paragraphes 2 et 3",
+    "Un rectificatif corrige un renvoi à l'article 8, paragraphe 5, premier alinéa, de la directive (UE) 2020/2184 relative à la qualité des eaux destinées à la consommation humaine. Les fournisseurs d'eau et les autorités compétentes doivent avoir accès aux informations visées aux paragraphes 2 et 3, et non aux paragraphes 1 et 2.",
+    "Le rectificatif concerne les États membres, les fournisseurs d'eau et les autorités compétentes au titre de la directive sur l'eau potable. L'article 8, paragraphe 5, impose aux États membres de veiller à ce que les fournisseurs d'eau et les autorités compétentes aient accès à certaines informations. Le premier alinéa renvoyait auparavant aux informations visées aux paragraphes 1 et 2 de l'article 8. Il renvoie désormais aux paragraphes 2 et 3. La seconde phrase reste inchangée : les fournisseurs d'eau concernés ont toujours accès aux résultats de la surveillance visée au paragraphe 2, premier alinéa, point c). Le rectificatif a été publié au Journal officiel le 29 janvier 2026. Il ne mentionne pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Directive (UE) 2020/2184, article 8, paragraphe 5, premier alinéa (rectificatif)",
+   "dates": {
+    "published": "2026-01-29"
+   },
+   "u": [
+    [
+     "Rectificatif à la directive (UE) 2020/2184 du Parlement européen et du Conseil du 16 décembre 2020 relative à la qualité des eaux destinées ",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020L2184R(06)"
+    ]
+   ],
+   "inbox": [
+    "eu:32020L2184R(06)"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-62023cj0206",
+   "d": "2026-01-22",
+   "j": [
+    "EU"
+   ],
+   "t": "case",
+   "s": "Ruling",
+   "k": [
+    "energy-climate"
+   ],
+   "h": "CJEU fines Bulgaria €1.5m plus daily penalty for failing to transpose the Renewable Energy Directive",
+   "a": "The Court of Justice found that Bulgaria failed to transpose and notify Directive 2018/2001 on renewable energy and rejected its force majeure defence. It ordered a lump sum of EUR 1,500,000 and a daily penalty of EUR 9,000 under Article 260(3) TFEU.",
+   "b": "The judgment concerns the obligation of Member States under Article 36 of Directive (EU) 2018/2001 on renewable energy to bring transposition measures into force by 30 June 2021 and to notify them to the Commission. It was brought against Bulgaria but applies principles relevant to every Member State, including Belgium and its regional authorities. The Court found that Bulgaria had not adopted or notified the necessary measures when the two-month period in the Commission's reasoned opinion of 2 December 2021 expired, and that the failure persisted when the Court assessed the facts. National rules listed to the Commission only in February 2023, without a correspondence table, were held not to amount to the positive act of transposition required, because the directive demands a reference to itself. The Court also rejected force majeure based on COVID-19 and on five parliamentary elections between April 2021 and April 2023. Under Article 260(3) TFEU it ordered a lump sum of EUR 1,500,000, against a Commission minimum of EUR 504,000 for Bulgaria. It also ordered a daily penalty of EUR 9,000 (below the EUR 9,720 requested) from the date of judgment until the failure ends, plus costs.",
+   "nl": [
+    "HvJ legt Bulgarije 1,5 miljoen euro en dwangsom op wegens niet-omzetting van de richtlijn hernieuwbare energie",
+    "Het Hof van Justitie oordeelde dat Bulgarije richtlijn 2018/2001 inzake hernieuwbare energie niet heeft omgezet en meegedeeld, en verwierp het beroep op overmacht. Het legde op grond van artikel 260, lid 3, VWEU een forfaitaire som van 1.500.000 euro en een dwangsom van 9.000 euro per dag op.",
+    "Het arrest betreft de verplichting van de lidstaten op grond van artikel 36 van richtlijn (EU) 2018/2001 inzake hernieuwbare energie om uiterlijk 30 juni 2021 omzettingsmaatregelen in werking te laten treden en aan de Commissie mee te delen. Het werd gewezen tegen Bulgarije, maar bevat beginselen die gelden voor alle lidstaten, ook België en zijn gewestelijke overheden. Het Hof stelde vast dat Bulgarije bij het verstrijken van de termijn van twee maanden uit het met redenen omklede advies van de Commissie van 2 december 2021 de nodige maatregelen niet had vastgesteld of meegedeeld, en dat die tekortkoming voortduurde op het ogenblik waarop het Hof de feiten beoordeelde. Nationale regels die pas in februari 2023 en zonder concordantietabel aan de Commissie werden meegedeeld, golden niet als de vereiste positieve omzettingsmaatregel, aangezien de richtlijn een verwijzing naar zichzelf voorschrijft. Het Hof verwierp ook overmacht op grond van COVID-19 en van vijf parlementsverkiezingen tussen april 2021 en april 2023. Op grond van artikel 260, lid 3, VWEU legde het een forfaitaire som van 1.500.000 euro op, tegenover een minimum van 504.000 euro dat de Commissie voor Bulgarije hanteert. Daarnaast legde het vanaf de uitspraak tot de beëindiging van de tekortkoming een dwangsom van 9.000 euro per dag op (lager dan de gevraagde 9.720 euro), en de kosten."
+   ],
+   "fr": [
+    "La CJUE condamne la Bulgarie à 1,5 million d'euros et à une astreinte pour non-transposition de la directive sur les énergies renouvelables",
+    "La Cour de justice a constaté que la Bulgarie n'a ni transposé ni communiqué la directive 2018/2001 sur les énergies renouvelables, et a écarté l'argument de force majeure. Elle l'a condamnée, sur la base de l'article 260, paragraphe 3, TFUE, à une somme forfaitaire de 1 500 000 euros et à une astreinte de 9 000 euros par jour.",
+    "L'arrêt concerne l'obligation des États membres, au titre de l'article 36 de la directive (UE) 2018/2001 relative aux énergies renouvelables, de mettre en vigueur des mesures de transposition au plus tard le 30 juin 2021 et de les communiquer à la Commission. Il porte sur la Bulgarie, mais énonce des principes valables pour tous les États membres, dont la Belgique et ses autorités régionales. La Cour a constaté que la Bulgarie n'avait ni adopté ni communiqué les mesures nécessaires à l'expiration du délai de deux mois fixé dans l'avis motivé de la Commission du 2 décembre 2021, et que ce manquement persistait lors de l'examen des faits par la Cour. Les règles nationales dont la liste n'a été transmise à la Commission qu'en février 2023, sans tableau de correspondance, ne constituent pas l'acte positif de transposition requis, la directive exigeant une référence à elle-même. La Cour a aussi écarté la force majeure invoquée au titre de la COVID-19 et de cinq élections législatives entre avril 2021 et avril 2023. Sur la base de l'article 260, paragraphe 3, TFUE, elle a prononcé une somme forfaitaire de 1 500 000 euros, contre un minimum de 504 000 euros retenu par la Commission pour la Bulgarie. Elle a en outre infligé une astreinte de 9 000 euros par jour (contre 9 720 euros demandés) à compter du prononcé de l'arrêt jusqu'à la cessation du manquement, ainsi que les dépens."
+   ],
+   "scope": "Arrêt de la Cour (huitième chambre), affaire C-206/23, Commission/Bulgarie : article 36 de la directive (UE) 2018/2001 ; articles 258 et 260, paragraphe 3, TFUE",
+   "dates": {
+    "adopted": "2026-01-22"
+   },
+   "u": [
+    [
+     "Judgment of the Court (Eighth Chamber) of 22 January 2026.#European Commission v Republic of Bulgaria.#Case C-206/23.",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0206"
+    ]
+   ],
+   "inbox": [
+    "eu:62023CJ0206"
+   ],
+   "by": "claude-sonnet-5-5",
+   "written": "2026-11-30"
+  },
+  {
+   "id": "d-eu-32024r1834r-02",
+   "d": "2026-01-21",
+   "j": [
+    "EU"
+   ],
+   "t": "law",
+   "s": "In force",
+   "k": [
+    "circular-products",
+    "energy-climate"
+   ],
+   "h": "Corrigendum to Fan Ecodesign Regulation 2024/1834: exemptions require all criteria to be met",
+   "a": "A corrigendum to Regulation (EU) 2024/1834 on ecodesign requirements for fans (125 W to 500 kW) corrects Annex II so that a fan is exempt only if it meets all the listed criteria, not any one of them. It also corrects a formula in Annex III, point 6.1.",
+   "b": "The corrigendum concerns manufacturers and importers of motor-driven fans with an electric input power between 125 W and 500 kW, and the authorities that check them. In Annex II, the introductory sentence now says that fans must meet ecodesign points 1 to 5 unless they meet all of the exemption criteria, where the published text said any of them. This narrows the exemption, because a fan that meets only some of the criteria is not exempt. In Annex III, point 6.1, the guard factor for an opening of 20 < e ≤ 30 mm is corrected to 1 + (30 – e) × 0.004, where the published text had \"30e\". The exponent formatting in the Cc formula for fans with a VSD and Pe < 5 kW is also corrected. The corrigendum was published on 21 January 2026 and does not state a separate date of entry into force.",
+   "nl": [
+    "Rectificatie Ecodesignverordening ventilatoren 2024/1834: vrijstelling enkel als aan alle criteria is voldaan",
+    "Een rectificatie van Verordening (EU) 2024/1834 over ecologisch ontwerp van ventilatoren (125 W tot 500 kW) corrigeert bijlage II: een ventilator is enkel vrijgesteld als hij aan alle opgesomde criteria voldoet, niet aan één ervan. Ook een formule in bijlage III, punt 6.1, wordt verbeterd.",
+    "De rectificatie betreft fabrikanten en importeurs van door motoren aangedreven ventilatoren met een elektrisch ingangsvermogen tussen 125 W en 500 kW, en de autoriteiten die hen controleren. In bijlage II luidt de inleidende zin nu dat ventilatoren aan de eisen inzake ecologisch ontwerp van de punten 1 tot en met 5 moeten voldoen, tenzij zij aan alle vrijstellingscriteria voldoen, terwijl de gepubliceerde tekst 'de volgende criteria' zonder die precisering vermeldde en zo een vrijstelling bij elk van de criteria mogelijk maakte. Daardoor wordt de vrijstelling beperkt: een ventilator die slechts aan een deel van de criteria voldoet, is niet vrijgesteld. In bijlage III, punt 6.1, wordt de factor voor een afscherming met een opening van 20 < e ≤ 30 mm gecorrigeerd tot 1 + (30 – e) × 0,004, waar de gepubliceerde tekst '30e' vermeldde. Ook de opmaak van de exponent in de formule voor Cc bij ventilatoren met een VSD en Pe < 5 kW wordt hersteld. De rectificatie is gepubliceerd op 21 januari 2026 en vermeldt geen afzonderlijke datum van inwerkingtreding."
+   ],
+   "fr": [
+    "Rectificatif au règlement écoconception ventilateurs 2024/1834 : exemption si tous les critères sont remplis",
+    "Un rectificatif au règlement (UE) 2024/1834 sur l'écoconception des ventilateurs (125 W à 500 kW) corrige l'annexe II : un ventilateur n'est exempté que s'il remplit tous les critères énumérés, et non l'un d'entre eux. Une formule de l'annexe III, point 6.1, est également corrigée.",
+    "Le rectificatif concerne les fabricants et importateurs de ventilateurs à moteur d'une puissance électrique d'entrée comprise entre 125 W et 500 kW, ainsi que les autorités qui les contrôlent. À l'annexe II, la phrase introductive précise désormais que les ventilateurs doivent satisfaire aux exigences d'écoconception des points 1 à 5, sauf s'ils remplissent tous les critères d'exemption, alors que le texte publié visait « les critères suivants » sans cette précision, ce qui permettait une exemption dès qu'un seul critère était rempli. L'exemption est ainsi restreinte : un ventilateur qui ne remplit qu'une partie des critères n'est pas exempté. À l'annexe III, point 6.1, le facteur applicable à une protection dont l'ouverture est comprise entre 20 et 30 mm (20 < e ≤ 30) est corrigé en 1 + (30 – e) × 0,004, alors que le texte publié indiquait « 30e ». La mise en forme de l'exposant dans la formule de Cc pour les ventilateurs avec VSD et Pe < 5 kW est également rectifiée. Le rectificatif a été publié le 21 janvier 2026 et ne mentionne pas de date d'entrée en vigueur distincte."
+   ],
+   "scope": "Verordening (EU) 2024/1834 (ecologisch ontwerp van ventilatoren): bijlage II, inleidende zin; bijlage III, punt 6.1",
+   "dates": {
+    "published": "2026-01-21"
+   },
+   "u": [
+    [
+     "Rectificatie van Verordening (EU) 2024/1834 van de Commissie van 3 juli 2024 tot uitvoering van Richtlijn 2009/125/EG van het Europees Parle",
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1834R(02)"
+    ]
+   ],
+   "inbox": [
+    "eu:32024R1834R(02)"
    ],
    "by": "claude-sonnet-5-5",
    "written": "2026-11-30"

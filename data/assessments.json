@@ -30806,7 +30806,8 @@
 "reason": "Corrigendum to Waste Framework Directive amendment on EPR and waste.",
 "confidence": "high",
 "at": "2026-11-23",
-"write_error": "missing b"
+"write_error": "missing b",
+"written": "d-eu-32025l1892r-01"
 },
 "eu:32019R0807R(01)": {
 "v": 4,
@@ -38501,7 +38502,8 @@
 ],
 "reason": "Corrigendum to the Habitats Directive, a nature and biodiversity rule.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-31992l0043r-08"
 },
 "codex:1041907": {
 "v": 4,
@@ -40981,7 +40983,9 @@
 "topics": [],
 "reason": "Commission infringement case against Bulgaria; subject unclear from title.",
 "confidence": "low",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Infringement ruling against Bulgaria on late transposition of the accessibility directive; no environmental subject matter and no Belgian obligations affected."
 },
 "eu:62024CJ0589_RES": {
 "v": 4,
@@ -43023,7 +43027,8 @@
 ],
 "reason": "Corrigendum to AFIR delegated standards on charging and hydrogen infrastructure.",
 "confidence": "medium",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32025r0656r-01"
 },
 "eu:32023R2854R(05)": {
 "v": 4,
@@ -43584,7 +43589,8 @@
 ],
 "reason": "Enforcement ruling on Habitats Directive 92/43/EEC, Natura 2000 sites, Article 260(2) TFEU.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-62024cj0613"
 },
 "eu:62024CJ0564_RES": {
 "v": 4,
@@ -45274,7 +45280,8 @@
 ],
 "reason": "Corrigendum to the ecodesign regulation for household tumble dryers.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32023r2533r-01"
 },
 "eu:62025TJ0485_INF": {
 "v": 4,
@@ -49926,7 +49933,8 @@
 ],
 "reason": "Corrigendum to the Drinking Water Directive 2020/2184, a relevant water quality act.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32020l2184r-06"
 },
 "codex:1041752": {
 "v": 4,
@@ -50233,7 +50241,9 @@
 ],
 "reason": "Corrigendum to the EU construction products regulation, which includes environmental sustainability requirements.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "no",
+"second_look": "Corrigendum to a recital's wording in the Dutch version (aanvraag to toepassing); no change to obligations on environmental matters."
 },
 "codex:1041740": {
 "v": 4,
@@ -51226,7 +51236,8 @@
 ],
 "reason": "Bulgaria's failure to transpose the Renewable Energy Directive; penalties imposed.",
 "confidence": "medium",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-62023cj0206"
 },
 "eu:52026PC0015": {
 "v": 4,
@@ -51649,7 +51660,8 @@
 ],
 "reason": "Corrigendum to ecodesign requirements for motor-driven fans.",
 "confidence": "high",
-"at": "2026-11-23"
+"at": "2026-11-23",
+"written": "d-eu-32024r1834r-02"
 },
 "eu:32024L1069R(02)": {
 "v": 4,
@@ -89227,37 +89239,327 @@
 "reason": "Creates an authentic data source for a payment body, unrelated to environmental rules.",
 "confidence": "high",
 "at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0188": {
+"v": 4,
+"rv": 2,
+"verdict": "relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [
+"permitting"
+],
+"ground": "B",
+"provision": "Artikelen 19, 21 en 32 Omgevingsvergunningsdecreet",
+"reason": "Court rules that a late completion submission starts the art. 21 thirty-day period when the completion deadline expires, and that art. 19 sets no limit on the number of completion requests.",
+"confidence": "medium",
+"at": "2026-11-30",
+"written": "d-rvvb-rvvb-2627-0188"
+},
+"rvvb:RVVB.2627.0186": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Single permit for a housing project. Pleas on dewatering, nitrogen and VEN assessment apply settled case law; no new general interpretation is visible, and the climate-test plea outcome is not shown.",
+"confidence": "medium",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0185": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [
+"permitting",
+"environmental-law"
+],
+"ground": "",
+"provision": "",
+"reason": "Single permit annulment-style ruling; pleas rest on settled principles and the screening-note holding is file-specific, not a new general interpretation.",
+"confidence": "low",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0184": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Annulment for insufficient reasoning on a single permit; restates settled principles on motivation duty and discretionary goede ruimtelijke ordening review. Beleidsvisie not annulled nor new interpret",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0183": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Permit annulment-type ruling applying settled principles to one site: planologisch attest scope, reasoning, early renewal under art. 70 §2; no general instrument annulled, no new interpretation.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0182": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Annuls one turbine permit and applies settled principles (standing, equality, watertoets, MER screening) and the Raad van State's April 2026 ruling. Nothing new or of general application.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0181": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Rejects a challenge to a notified temporary care dwelling on settled principles: civil-law plea outside jurisdiction, pleas unsubstantiated, inadequate pleading. No new general rule.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0180": {
+"v": 4,
+"rv": 2,
+"verdict": "relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [
+"permitting",
+"environmental-law"
+],
+"ground": "B",
+"provision": "Artikel 15/1 en 63 Omgevingsvergunningsdecreet (na Grondwettelijk Hof 122/2025 en HvJ C-236/24, art. 9bis MER-richtlijn)",
+"reason": "Applies the CJEU and Constitutional Court answer: after annulment of art. 15/1 third paragraph, the deputation must check its own competence on appeal and cannot assess the merits of a municipality's ",
+"confidence": "medium",
+"at": "2026-11-30",
+"written": "d-rvvb-rvvb-2627-0180"
+},
+"rvvb:RVVB.2627.0179": {
+"v": 4,
+"rv": 2,
+"verdict": "relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [
+"permitting"
+],
+"ground": "B",
+"provision": "Article 105, §1 and articles 22 and 41 Omgevingsvergunningsdecreet (Flemish environmental permit decree)",
+"reason": "The Council holds that a first-instance decision declaring itself incompetent and forwarding the application under art. 22/41 is no appealable decision in last administrative instance, and differs fro",
+"confidence": "medium",
+"at": "2026-11-30",
+"written": "d-rvvb-rvvb-2627-0179"
+},
+"rvvb:RVVB.2627.0178": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Applies the CJEU (C-236/24) and Council of State (265.582) rulings on art. 9bis project-EIA directive and art. 15/1 permit decree to one permit; the Council's own answer is not new.",
+"confidence": "medium",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0177": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Rejects one refusal to register a building as deemed permitted; restates settled case law on burden of proof, active investigation and reasons.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0176": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Rejects one permit on hinder and good spatial planning using settled review standards; the conflict-of-interest screening plea under art. 9bis project-MER is not resolved in the visible text.",
+"confidence": "medium",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0175": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [
+"permitting"
+],
+"ground": "",
+"provision": "",
+"reason": "Restates settled case law on pleading burden and motivation duty for a single cohousing permit; applies established principles, no new general rule.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0174": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [
+"permitting"
+],
+"ground": "",
+"provision": "",
+"reason": "Annulment for failure to apply art. 64 Omgevingsvergunningsdecreet and insufficient reasoning in one permit; applies settled principles to specific facts.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0173": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Suspension of one permit for heritage and procedural reasons; applies settled case law on UDN and on Article 6.4.6 advice duty without new general interpretation.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0169": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Annulment of a single permit for insufficient assessment of school-site impact on parking access; applies settled principles of duty of care and reasoning, no new general rule.",
+"confidence": "high",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0168": {
+"v": 4,
+"rv": 2,
+"verdict": "relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [
+"permitting",
+"environmental-law"
+],
+"ground": "B",
+"provision": "Artikel 15/1 Omgevingsvergunningsdecreet and article 63 Omgevingsvergunningsdecreet, in light of article 9bis Project-MER-richtlijn",
+"reason": "Council rules that municipal projects subject to m.e.r.-screening must be filed with the deputatie; the municipal decision is ultra vires, and devolutive effect or article 63 cannot cure it.",
+"confidence": "medium",
+"at": "2026-11-30",
+"written": "d-rvvb-rvvb-2627-0168"
+},
+"rvvb:RVVB.2627.0167": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Single sewer and road permit upheld; the court merely applies the plain text of art. 7 §2 Omgevingsvergunningsdecreet on dewatering and settled screening and reasoning principles, with no new interpre",
+"confidence": "medium",
+"at": "2026-11-30"
+},
+"rvvb:RVVB.2627.0166": {
+"v": 4,
+"rv": 2,
+"verdict": "not relevant",
+"by": "claude-sonnet-5-5",
+"basis": "full text",
+"topics": [],
+"ground": "",
+"provision": "",
+"reason": "Annuls one permit because the MER screening ignored known dewatering effects; applies established CJEU and Council of State case law on total-project assessment, with no new interpretation.",
+"confidence": "medium",
+"at": "2026-11-30"
+},
+"wallex:143125": {
+"v": 4,
+"verdict": "relevant",
+"by": "claude-haiku-5-5",
+"topics": [
+"energy-climate"
+],
+"reason": "Amends general Walloon energy-audit and energy-saving renovation premium rules, affecting building energy efficiency reporting.",
+"confidence": "medium",
+"at": "2026-11-30"
+},
+"wallex:143026": {
+"v": 4,
+"verdict": "relevant",
+"by": "claude-haiku-5-5",
+"topics": [
+"permitting"
+],
+"reason": "General temporary public access ban in Hautes Fagnes nature reserves and forests; nature rule with area-wide effect.",
+"confidence": "medium",
+"at": "2026-11-30"
 }
 },
 "summary": {
 "scope_from": "2026-01-01",
-"in_scope": 8738,
-"assessed": 8738,
+"in_scope": 8759,
+"assessed": 8759,
 "waiting": 0,
-"relevant": 645,
-"not_relevant": 7121,
+"relevant": 651,
+"not_relevant": 7136,
 "excluded_by_rule": 972,
-"this_run": 0,
+"this_run": 21,
 "api": {
-"calls": 0,
-"input_tokens": 0,
-"output_tokens": 0,
-"usd": 0.0
+"calls": 28,
+"input_tokens": 400895,
+"output_tokens": 13310,
+"usd": 0.3015
 },
 "key_present": true,
 "updated": "2026-11-30",
 "rulings_to_rescreen": 0
 },
 "writer": {
-"this_run": 11,
+"this_run": 12,
 "found_not_relevant_on_reading": 2,
-"failed": 1,
-"waiting": 16,
+"failed": 0,
+"waiting": 8,
 "api": {
 "calls": 14,
-"input_tokens": 91548,
-"output_tokens": 35604,
-"usd": 0.5391
+"input_tokens": 126445,
+"output_tokens": 35794,
+"usd": 0.6108
 },
 "updated": "2026-11-30"
 },
