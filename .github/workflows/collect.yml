@@ -14,7 +14,7 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: collect
+  group: collect-copy
   cancel-in-progress: false
 jobs:
   collect:
