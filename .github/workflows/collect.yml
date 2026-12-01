@@ -1,3 +1,4 @@
+# Copy maintained by TmPshsn; runs every two hours and on changes under pipeline/.
 name: Collect official sources
 on:
   schedule:
