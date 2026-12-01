@@ -20,7 +20,7 @@
 "https://sustainablefutures.linklaters.com": {
 "checked": "2026-12-01",
 "ok": true,
-"listed": 16,
+"listed": 15,
 "matched": 0,
 "how": "page",
 "last_ok": "2026-12-01"
@@ -44,7 +44,7 @@
 "https://www.lexgo.be": {
 "checked": "2026-12-01",
 "ok": true,
-"listed": 50,
+"listed": 49,
 "matched": 0,
 "how": "feed",
 "last_ok": "2026-12-01"
@@ -52,7 +52,7 @@
 "https://www.uvcw.be": {
 "checked": "2026-12-01",
 "ok": true,
-"listed": 3359,
+"listed": 3362,
 "matched": 3,
 "how": "feed",
 "last_ok": "2026-12-01"

@@ -89580,20 +89580,20 @@
 },
 "summary": {
 "scope_from": "2026-01-01",
-"in_scope": 8763,
+"in_scope": 8773,
 "assessed": 8763,
-"waiting": 0,
+"waiting": 10,
 "relevant": 653,
 "not_relevant": 7138,
 "excluded_by_rule": 972,
-"this_run": 3,
+"this_run": 0,
 "api": {
-"calls": 1,
-"input_tokens": 1013,
-"output_tokens": 776,
-"usd": 0.0005
+"calls": 0,
+"input_tokens": 0,
+"output_tokens": 0,
+"usd": 0.0
 },
-"key_present": true,
+"key_present": false,
 "updated": "2026-12-01",
 "rulings_to_rescreen": 0
 },
