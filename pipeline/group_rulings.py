@@ -67,7 +67,7 @@ def main():
     inbox = assess.load("inbox.json", [])
     inbox = inbox if isinstance(inbox, list) else inbox.get("items", [])
     log = assess.load("assessments.json", {"items": {}})
-    client = llm.Client(cap_usd=1.0)
+    client = llm.Client(cap_usd=0.25)
     out, changed = group(inbox, log, client, dt.date.today().isoformat())
     if changed:
         (DATA / "ruling-groups.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), "utf-8")

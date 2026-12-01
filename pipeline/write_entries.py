@@ -105,7 +105,7 @@ def main():
     inbox = inbox if isinstance(inbox, list) else inbox.get("items", [])
     log = assess.load("assessments.json", {"version": assess.VERSION, "items": {}})
     digest = assess.load("digest.json", {"items": []})
-    client = llm.Client(cap_usd=6.0)
+    client = llm.Client(cap_usd=1.0)
     if not client.available():
         print(json.dumps({"skipped": "no API key"}))
         return

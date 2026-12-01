@@ -239,7 +239,7 @@ def main():
     inbox = inbox if isinstance(inbox, list) else inbox.get("items", [])
     log = load("assessments.json", {"version": VERSION, "items": {}})
     log["version"] = VERSION
-    client = llm.Client(cap_usd=6.0)
+    client = llm.Client(cap_usd=1.0)
     today = dt.date.today().isoformat()
     done, left = assess(inbox, log, client, today)
     scope = [i for i in inbox if i["d"] >= SCOPE_START]
