@@ -89549,39 +89549,66 @@
 "confidence": "high",
 "at": "2026-11-30",
 "written": "d-wallex-143192"
+},
+"codex:1042522": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Budget reallocation of a provisional credit; no environmental rule for companies or authorities.",
+"confidence": "medium",
+"at": "2026-12-01"
+},
+"codex:1042523": {
+"v": 4,
+"verdict": "not relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Welfare, public health and family policy decree; outside environmental compliance.",
+"confidence": "high",
+"at": "2026-12-01"
+},
+"codex:1042524": {
+"v": 4,
+"verdict": "relevant",
+"by": "claude-haiku-5-5",
+"topics": [],
+"reason": "Title does not show its subject; needs a check of whether it touches environmental rules.",
+"confidence": "low",
+"at": "2026-12-01"
 }
 },
 "summary": {
 "scope_from": "2026-01-01",
-"in_scope": 8760,
-"assessed": 8760,
+"in_scope": 8763,
+"assessed": 8763,
 "waiting": 0,
-"relevant": 652,
-"not_relevant": 7136,
+"relevant": 653,
+"not_relevant": 7138,
 "excluded_by_rule": 972,
-"this_run": 0,
+"this_run": 3,
 "api": {
-"calls": 0,
-"input_tokens": 0,
-"output_tokens": 0,
-"usd": 0.0
+"calls": 1,
+"input_tokens": 1013,
+"output_tokens": 776,
+"usd": 0.0005
 },
 "key_present": true,
-"updated": "2026-11-30",
+"updated": "2026-12-01",
 "rulings_to_rescreen": 0
 },
 "writer": {
 "this_run": 0,
 "found_not_relevant_on_reading": 0,
 "failed": 0,
-"waiting": 2,
+"waiting": 3,
 "api": {
 "calls": 0,
 "input_tokens": 0,
 "output_tokens": 0,
 "usd": 0.0
 },
-"updated": "2026-11-30"
+"updated": "2026-12-01"
 },
 "writer_v": 2,
 "rulings_reset": 228

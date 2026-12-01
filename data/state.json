@@ -1,6 +1,6 @@
 {
  "rules": 3,
- "eu_next": "2026-11-01",
+ "eu_next": "2026-12-01",
  "gwh_next": {
   "2024": 160,
   "2025": 178,
@@ -16,8 +16,8 @@
  "sb_rules": 4,
  "text_v": 6,
  "eu_wide": 1,
- "sb_next": "2026-11-30",
- "wallex_turn": 1,
+ "sb_next": "2026-12-01",
+ "wallex_turn": 2,
  "text_tries": {},
  "text_eu_method": 2
 }
