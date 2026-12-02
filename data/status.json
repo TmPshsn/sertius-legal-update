@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-01T13:16:42+00:00",
+ "ran": "2026-12-02T09:02:19+00:00",
  "sources": {
   "eurlex": {
    "ok": true,
-   "matched": 456,
+   "matched": 516,
    "backfilled_to": "2026-12-01",
-   "seconds": 54.5
+   "seconds": 178.7
   },
   "gwh": {
    "ok": true,
@@ -16,37 +16,37 @@
     "2025": 178,
     "2026": 145
    },
-   "seconds": 8.0
+   "seconds": 9.4
   },
   "codex": {
    "ok": true,
-   "total_in_codex": 39983,
+   "total_in_codex": 39985,
    "read": 4000,
-   "matched": 2691,
+   "matched": 2693,
    "oldest_date_seen": "2024-01-01",
-   "seconds": 30.6
+   "seconds": 31.3
   },
   "wallex": {
    "ok": true,
    "probed": 180,
    "matched": 0,
-   "errors": 34,
+   "errors": 0,
    "next_new_id": 143193,
    "known_ids_left": 0,
-   "seconds": 201.6
+   "seconds": 39.9
   },
   "staatsblad": {
    "ok": true,
    "matched": 0,
    "read": 0,
-   "backfilled_to": "2026-12-01",
+   "backfilled_to": "2026-12-02",
    "newest_day_with_items": "2026-11-23",
-   "seconds": 10.0
+   "seconds": 11.9
   },
   "council": {
    "ok": true,
    "matched": 1,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "rvvb": {
    "ok": true,
@@ -76,13 +76,13 @@
     "last_error": "<urlopen error timed out> at 268559",
     "updated": "2026-12-01T02:40:13Z"
    },
-   "seconds": 0.6
+   "seconds": 0.8
   },
   "cass": {
    "ok": true,
    "listed": 145,
    "new": 0,
-   "seconds": 0.8
+   "seconds": 1.9
   },
   "editorial": {
    "ok": true,
@@ -90,7 +90,7 @@
    "reachable": 7,
    "articles": 4,
    "new": 0,
-   "seconds": 22.6
+   "seconds": 21.2
   }
  },
  "not_collected": {
@@ -105,7 +105,7 @@
    "failed": 0
   },
   "codex": {
-   "saved": 1,
+   "saved": 0,
    "failed": 0
   },
   "gwh": {
@@ -128,12 +128,12 @@
  },
  "texts_on_file": 5837,
  "backlog": false,
- "items_total": 12467,
- "items_new": 10,
+ "items_total": 12480,
+ "items_new": 13,
  "items_by_source": {
-  "eurlex": 4681,
+  "eurlex": 4692,
+  "codex": 2693,
   "council": 2,
-  "codex": 2691,
   "gwh": 480,
   "rvs": 2295,
   "staatsblad": 611,

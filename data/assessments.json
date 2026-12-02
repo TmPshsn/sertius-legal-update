@@ -89580,9 +89580,9 @@
 },
 "summary": {
 "scope_from": "2026-01-01",
-"in_scope": 8773,
+"in_scope": 8786,
 "assessed": 8763,
-"waiting": 10,
+"waiting": 23,
 "relevant": 653,
 "not_relevant": 7138,
 "excluded_by_rule": 972,
@@ -89594,7 +89594,7 @@
 "usd": 0.0
 },
 "key_present": false,
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "rulings_to_rescreen": 0
 },
 "writer": {
